@@ -1,0 +1,40 @@
+# Raw IQ captures (GB each) and run outputs - kept on disk, not in git
+captures/
+results/
+*.cs8
+*.bin.iq
+
+# Build outputs (regenerate with CMake)
+cpp/build/
+cpp/build_dev/
+build/
+
+# Backups and editor leftovers
+*.bak*
+*backup*
+*~
+
+# Python caches
+__pycache__/
+*.pyc
+
+# LaTeX intermediate files (main.pdf is tracked)
+*.aux
+*.log
+*.blg
+*.bbl
+*.out
+*.toc
+*.synctex.gz
+*.fdb_latexmk
+*.fls
+
+# Local material that is not part of the project
+*.zip
+DOC-*.pdf
+.pocket_navdata.csv
+paper/sn-article-original.tex
+
+# Manuscript and its figures - kept locally, not published with the code
+paper/
+figures/
