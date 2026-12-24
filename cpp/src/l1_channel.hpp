@@ -8,6 +8,10 @@
 //   - overlay sync (pilot prompt signs vs the 1800-chip overlay): resolves the carrier ambiguity and
 //     gives the symbol position in the 18-s frame; data symbols then follow (NavIC data in
 //     quadrature to the pilot, GPS L1C data in phase)
+//   - side-peak monitor (bump-jump): BOC(1,1) has side peaks at +-1/2 chip where the E-L discriminator
+//     is also zero. On the main peak VE/P = VL/P ~ 0.5; on a side peak the correlator half a chip
+//     towards the main peak is ~2 x P and the other ~0.1 x P. Rule of Pocket SDR (sdr_ch.c): over 0.5 s,
+//     if |VE|^2 > 1.3 |P|^2 > 1.3^2 |VL|^2 (or the mirror), move the code phase half a chip towards it
 #pragma once
 #include "l1_codes.hpp"
 #include "l1_correlator.hpp"
@@ -30,6 +34,7 @@ struct L1EpochDump {                 // one 10-ms epoch (binary dump for compari
     float ve[2], e[2], p[2], l[2], vl[2], d[2];
 };
 
+inline bool g_l1SpMonitor = true;  // side-peak monitor on new channels (l1_rx --no-sp: off, for tests)
 inline double g_l1DllBw = 0.25;     // L1 (NavIC / L1C) DLL noise bandwidth (Hz), set by l1_rx --dll-bw (was 1 Hz until 2026-12-17)
 
 struct L1ChannelConfig {
@@ -55,6 +60,8 @@ public:
     int ovlErrRecent = 0;                      // overlay chip mismatches over the last 100 epochs
     std::vector<std::pair<int64_t, float>> symbols;    // (epoch, soft symbol, + = bit 0) after overlay sync, not yet consumed
     std::vector<std::pair<int, double>> falseLockFixes;
+    std::vector<std::pair<int, double>> sidePeakFixes;   // (epoch, code shift in chips) of each bump-jump
+    bool spMonitor = g_l1SpMonitor;                      // side-peak monitor (false: off; for tests)
     FILE* dump = nullptr;
     // transmit time: TOW at the start of epoch towRefEpoch (from a decoded frame), and the recent
     // code epochs (start sample, code rate)
@@ -169,6 +176,26 @@ public:
             codeFreq = CHIP_RATE * (1 + carrFreq / F_L1) - codeNco_;
         }
 
+        // side-peak monitor (bump-jump, decision rule of Pocket SDR sdr_ch.c bump_jump(): powers summed
+        // over 0.5 s; jump when the correlator on one side exceeds K x prompt and the prompt exceeds K x the
+        // correlator on the other side, K = 1.3)
+        if (state == L1State::TRACK && spMonitor) {
+            spVE_ += std::norm(VE); spP_ += std::norm(P); spVL_ += std::norm(VL);
+            if (++spN_ == SP_EPOCHS) {
+                double shift = 0;
+                if (spVE_ > SP_K * spP_ && spP_ > SP_K * spVL_) shift = -0.5;        // main peak at the VE offset (-1/2 chip)
+                else if (spVL_ > SP_K * spP_ && spP_ > SP_K * spVE_) shift = +0.5;   // main peak at the VL offset (+1/2 chip)
+                if (shift != 0) {
+                    remCode += shift;                    // code phase of the next block: replica moved onto the main peak
+                    oldCodeErr_ = 0;
+                    sidePeakFixes.push_back({int(epoch), shift});
+                    std::printf("  %c%02d side peak: VE/P %.2f VL/P %.2f (0.5-s amplitude ratios) -> code phase %+.1f chip\n", sysChar(), prn,
+                                std::sqrt(spVE_ / spP_), std::sqrt(spVL_ / spP_), shift);
+                }
+                spVE_ = spP_ = spVL_ = 0; spN_ = 0;
+            }
+        }
+
         // lock metrics (moment C/N0 and PLI over 100 epochs)
         Zsum_ += std::norm(P); Z2sum_ += std::norm(P) * std::norm(P);
         pliNum_ += P.real() * P.real() - P.imag() * P.imag(); pliDen_ += std::norm(P);
@@ -230,6 +257,8 @@ private:
     double Zsum_ = 0, Z2sum_ = 0, pliNum_ = 0, pliDen_ = 0; int nM_ = 0;
     double lastVE_ = 0, lastVL_ = 0, lastAbsP_ = 0;
     int lowCn0_ = 0;
+    static constexpr double SP_K = 1.3; static constexpr int SP_EPOCHS = 50;   // Pocket SDR BUMP_K, T_CN0
+    double spVE_ = 0, spP_ = 0, spVL_ = 0; int spN_ = 0;
     double sumD_ = 0; int nD_ = 0;
     struct EpRec { int64_t epoch; double start, codeFreq; int64_t pos; double adr, carrFreq; };
     std::deque<EpRec> hist_;

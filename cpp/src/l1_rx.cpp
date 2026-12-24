@@ -8,6 +8,7 @@
 //   l1_rx --file rec.cs8 [--fs 8e6] [--skip s] [--dur s] [--realtime]
 //   l1_rx --live [--fs 8e6] [--lna 32] [--vga 30] [--amp] [--bias] [--dur s]
 //   common: [--navic 1-14] [--gps 1-32] [--out dir] [--dump] [--acq-threads 2] [--status 1]
+//   tests:  [--no-sp] (side-peak monitor off) [--force-code PRN,chips,t] (move a NavIC channel's code phase at t s)
 #include "l1_acquisition.hpp"
 #include "l1_channel.hpp"
 #include "l1_nav.hpp"
@@ -26,6 +27,7 @@
 using namespace navic;
 
 static std::atomic<bool> g_stop{false};
+static int forcePrn = 0; static double forceChips = 0, forceT = -1;   // --force-code test
 static void on_sigint(int) { g_stop = true; }
 
 static std::vector<int> parse_list(const std::string& s) {   // "1-14" or "10,12" or "" (none)
@@ -132,6 +134,8 @@ int main(int argc, char** argv) {
         else if (a == "--vga") hc.vga = std::stoi(nx());
         else if (a == "--amp") hc.amp = true;
         else if (a == "--bias") hc.bias = true;
+        else if (a == "--force-code") { std::sscanf(nx().c_str(), "%d,%lf,%lf", &forcePrn, &forceChips, &forceT); }
+        else if (a == "--no-sp") g_l1SpMonitor = false;
         else if (a == "--navic") navicPrns = parse_list(nx());
         else if (a == "--gps") gpsPrns = parse_list(nx());
         else if (a == "--out") outDir = nx();
@@ -257,7 +261,7 @@ int main(int argc, char** argv) {
     std::fprintf(caEphLog, "t_s,prn,week,iodc,iode,toe,toc,af0,af1,af2,tgd,sqrta,ecc,i0,omega0,w,m0,deltan,omegadot,idot,cuc,cus,crc,crs,cic,cis,health,ura\n");
 
     FILE* csv = std::fopen((outDir + "/channels.csv").c_str(), "w");
-    std::fprintf(csv, "t_s,sys,prn,state,cn0_dbhz,pli,doppler_hz,code_freq,ovl_sync,ovl_index,ve_p,vl_p,false_lock_fixes,backlog_s\n");
+    std::fprintf(csv, "t_s,sys,prn,state,cn0_dbhz,pli,doppler_hz,code_freq,ovl_sync,ovl_index,ve_p,vl_p,false_lock_fixes,backlog_s,side_peak_fixes\n");
     std::map<int, FILE*> symf;
     std::map<int, NavState> nav;
     FILE* navLog = std::fopen((outDir + "/nav_frames.csv").c_str(), "w");
@@ -282,6 +286,13 @@ int main(int argc, char** argv) {
 
         // track: every channel as far as the window allows
         for (auto& kv : ch) while (kv.second->step(src)) ++epochsDone;
+        if (forceT >= 0 && double(src.end()) / fs >= forceT) {   // test: push one NavIC channel's code phase (--force-code PRN,chips,t)
+            for (auto& kv : ch) if (kv.second->sys == L1Sys::NAVIC && kv.second->prn == forcePrn) {
+                kv.second->remCode += forceChips;
+                std::printf("*** test: I%02d code phase moved by %+.2f chip at stream %.1f s ***\n", forcePrn, forceChips, forceT);
+            }
+            forceT = -1;
+        }
         for (auto& kv : ca) while (kv.second->step(caSrc)) ++epochsDone;
 
         // ---- C/A: lost channels, ephemeris log, batch acquisition, L1C channels started from C/A time
@@ -684,12 +695,12 @@ int main(int argc, char** argv) {
                 char navs[96] = "";
                 if (ns.frames) std::snprintf(navs, sizeof navs, " nav %d fr SF2 %d SF3 %d%s%s", ns.frames, ns.sf2ok, ns.sf3ok,
                                              ns.nullData ? " (null data)" : "", ns.timeOk ? " TIME" : "");
-                std::printf("  %c%02d %-4s C/N0 %5.1f PLI %5.2f f %+8.1f Hz ovl %4s %4d VE/P %.2f VL/P %.2f FL %zu%s\n",
+                std::printf("  %c%02d %-4s C/N0 %5.1f PLI %5.2f f %+8.1f Hz ovl %4s %4d VE/P %.2f VL/P %.2f FL %zu SP %zu%s\n",
                             c.sysChar(), c.prn, c.stateName(), c.cn0, c.pli, c.carrFreq,
-                            c.ovlSync ? "sync" : "-", c.ovlSync ? c.overlayIndex(c.epoch) : -1, c.veOverP(), c.vlOverP(), c.falseLockFixes.size(), navs);
-                std::fprintf(csv, "%.2f,%c,%d,%s,%.2f,%.3f,%.2f,%.3f,%d,%d,%.3f,%.3f,%zu,%.3f\n", tStream, c.sysChar(), c.prn, c.stateName(),
+                            c.ovlSync ? "sync" : "-", c.ovlSync ? c.overlayIndex(c.epoch) : -1, c.veOverP(), c.vlOverP(), c.falseLockFixes.size(), c.sidePeakFixes.size(), navs);
+                std::fprintf(csv, "%.2f,%c,%d,%s,%.2f,%.3f,%.2f,%.3f,%d,%d,%.3f,%.3f,%zu,%.3f,%zu\n", tStream, c.sysChar(), c.prn, c.stateName(),
                              c.cn0, c.pli, c.carrFreq, c.codeFreq, int(c.ovlSync), c.ovlSync ? c.overlayIndex(c.epoch) : -1,
-                             c.veOverP(), c.vlOverP(), c.falseLockFixes.size(), backlog);
+                             c.veOverP(), c.vlOverP(), c.falseLockFixes.size(), backlog, c.sidePeakFixes.size());
             }
             for (auto& kv : ca) {
                 const l1::Channel& c = *kv.second;
