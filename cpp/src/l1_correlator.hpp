@@ -29,7 +29,8 @@ constexpr int L1_Q = 8;                 // table resolution: 1/8 chip
 constexpr int L1_NCORR = 6;             // VE, E, P, L, VL (pilot), DP (data)
 constexpr int L1_SEG = 1024;            // carrier phasor restarted from the exact phase every SEG samples
 constexpr int L1_OFF8[5] = {-4, -1, 0, 1, 4};   // pilot offsets in 1/8 chip: -1/2, -1/8, 0, +1/8, +1/2
-constexpr double L1_EL = 0.125;         // early/late offset (chips)
+constexpr double L1_EL = 0.125;         // default early/late offset (chips)
+inline int g_l1El8 = 1;                 // early/late offset in 1/8 chip (l1_rx --el, for the spacing test)
 
 inline std::vector<uint8_t> pack_boc_l1(const std::vector<uint8_t>& pilot, const std::vector<uint8_t>& data) {
     const int L = int(pilot.size());
@@ -44,7 +45,8 @@ inline std::vector<uint8_t> pack_boc_l1(const std::vector<uint8_t>& pilot, const
     };
     for (int H = 0; H < nH; ++H) {
         uint8_t b = 0;
-        for (int j = 0; j < 5; ++j) if (rep_neg(pilot, H + L1_OFF8[j])) b |= uint8_t(1u << j);
+        const int off8[5] = {L1_OFF8[0], -g_l1El8, 0, g_l1El8, L1_OFF8[4]};
+        for (int j = 0; j < 5; ++j) if (rep_neg(pilot, H + off8[j])) b |= uint8_t(1u << j);
         if (rep_neg(data, H)) b |= uint8_t(1u << 5);
         t[size_t(H)] = b;
     }

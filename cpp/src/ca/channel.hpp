@@ -32,6 +32,9 @@ constexpr double VT_MIN_PLI = 0.3;
 
 struct EpochRec { int64_t epoch; double start; double codeFreq; int64_t pos; double adr; double carrFreq; };
 
+// threshold set, for matched scalar/vector comparisons (l1_rx --thr): 0 = native (each mode its own),
+// 1 = scalar thresholds in both modes, 2 = vector thresholds in both modes
+inline int g_thrMode = 0;
 inline double g_caDllBw = 0.25;     // C/A DLL noise bandwidth (Hz), set by l1_rx --ca-dll-bw (was 2 Hz until 2026-12-17)
 
 class Channel {
@@ -79,7 +82,7 @@ public:
     }
     // usable as a vector-tracking code measurement: some phase lock is needed (PLI >= 0.3), so that a
     // channel left with noise, whose C/N0 estimate can still read 28-31 dB-Hz, is not used
-    bool usableVT() const { return !sbas && state == ChState::TRACK && sfLock && eph.plausible() && eph.health == 0 && cn0 >= 28.0 && pli >= VT_MIN_PLI; }
+    bool usableVT() const { if (g_thrMode == 1) return usable(); return !sbas && state == ChState::TRACK && sfLock && eph.plausible() && eph.health == 0 && cn0 >= 28.0 && pli >= VT_MIN_PLI; }
     // SBAS
     SbasDecoder sdec;
     double startS;               // stream time at which the channel started
@@ -175,6 +178,7 @@ public:
         return false;
     }
     bool usable() const {
+        if (g_thrMode == 2) return !sbas && state == ChState::TRACK && sfLock && eph.plausible() && eph.health == 0 && cn0 >= 28.0 && pli >= VT_MIN_PLI;
         return !sbas && state == ChState::TRACK && sfLock && eph.plausible() && eph.health == 0 && cn0 >= 30.0 && pli >= 0.7;
     }
     // looser limits for a satellite already in the solution (hysteresis, see main.cpp)
@@ -225,7 +229,7 @@ private:
         cn0 = 10 * std::log10(std::max(q, 1.0));
         double p = 0; for (double x : pliAcc_) p += x; pli = p / double(pliAcc_.size());
         if (state == ChState::TRACK) {
-            if (vt) {
+            if (g_thrMode == 0 ? vt : g_thrMode == 2) {
                 // vector mode: the filter steers the code, so a weak phase lock alone does not end the
                 // channel; lost after 5 s with C/N0 below 25 dB-Hz (the noise level) or 2 s without any
                 // phase lock (PLI < 0.3), as in the L5 receiver
