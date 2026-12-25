@@ -547,6 +547,23 @@ int main(int argc, char** argv) {
                                  io->alpha[2], io->alpha[3], io->beta[0], io->beta[1], io->beta[2], io->beta[3]);
                     std::fflush(ionoLog); ionoLogged = true; lastAlpha0 = io->alpha[0];
                 }
+                // NavIC gross-error gate (gate_navic): NavIC pseudoranges more than 1 km off a GPS-only fix
+                // are dropped from both measurement sets before any combined solution
+                {
+                    std::vector<PvtMeas> gm = raw;
+                    const PvtSol gref = solve_l1_pvt(gm, tRx, haveLast ? lastX : nullptr, io, doy, true);
+                    std::vector<int> gated = gate_navic(raw, gref, tRx, io, doy);
+                    const std::vector<int> g2 = gate_navic(smo, gref, tRx, io, doy);
+                    gated.insert(gated.end(), g2.begin(), g2.end());
+                    std::sort(gated.begin(), gated.end()); gated.erase(std::unique(gated.begin(), gated.end()), gated.end());
+                    static std::string lastGated;
+                    std::string gs;
+                    for (int p : gated) gs += std::string(gs.empty() ? "I" : " I") + std::to_string(p);
+                    if (gs != lastGated) {
+                        std::printf("[%7.2f s] NavIC gate: %s\n", tS, gs.empty() ? "no satellite dropped" : ("dropped (pre-fit residual > 1 km against GPS): " + gs).c_str());
+                        lastGated = gs;
+                    }
+                }
                 // raw-code combined solution (reference for the smoothing gain)
                 PvtSol r = solve_l1_pvt(raw, tRx, haveLast ? lastX : nullptr, io, doy, false);
                 if (r.ok) writePvt(pvtRawLog, tS, tRx, r);

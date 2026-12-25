@@ -157,4 +157,38 @@ inline PvtSol solve_l1_pvt(std::vector<PvtMeas>& m, double tRx, const double* x0
     return s;
 }
 
+// NavIC gross-error gate: the pre-fit residual of each NavIC pseudorange against a GPS-only fix
+// (position x, receiver clock b) is the NavIC-GPS inter-system bias (metres to tens of metres) plus
+// errors. A NavIC measurement whose residual exceeds maxAbs is removed from m, so that a satellite whose
+// broadcast orbit or range the solution cannot fit - NavIC PRN 11 on L1, broadcast orbit radius
+// 52,000-57,000 km - cannot spoil the combined fix (least squares would spread its error over all
+// satellites). Returns the PRNs removed.
+inline std::vector<int> gate_navic(std::vector<PvtMeas>& m, const PvtSol& ref, double tRx, const l1::LnavIono* iono,
+                                   double doy, double maxAbs = 1000.0) {
+    std::vector<int> out;
+    if (!ref.ok) return out;
+    const l1::Geodetic g = l1::ecef2geo(ref.x);
+    std::vector<PvtMeas> keep;
+    for (auto& mi : m) {
+        if (mi.sys != 1) { keep.push_back(mi); continue; }
+        const double tau = tRx - ref.b / C_LIGHT - mi.tTx;
+        double pos[3], c0, clk;
+        l1_sat_state(*mi.neph, mi.tTx, pos, c0);
+        l1_sat_state(*mi.neph, mi.tTx - c0, pos, clk);
+        clk += -mi.neph->TGD + (mi.neph->rsf == 1 ? mi.neph->ISC1 : 0.0);
+        const double th = OMEGA_E * tau;
+        const double sv[3] = {std::cos(th) * pos[0] + std::sin(th) * pos[1], -std::sin(th) * pos[0] + std::cos(th) * pos[1], pos[2]};
+        const double d[3] = {sv[0] - ref.x[0], sv[1] - ref.x[1], sv[2] - ref.x[2]};
+        const double r = std::sqrt(d[0] * d[0] + d[1] * d[1] + d[2] * d[2]);
+        double az, el; l1::az_el(ref.x, sv, az, el);
+        const double e = std::max(el, 0.05);
+        const double io = (iono && iono->valid) ? C_LIGHT * l1::klobuchar(iono->alpha, iono->beta, g.lat, g.lon, az, e, tRx) : 0.0;
+        const double res = C_LIGHT * (tRx - mi.tTx) - (r + ref.b - C_LIGHT * clk + io + l1::mops_tropo(g.lat, g.h, e, doy));
+        if (std::isfinite(res) && std::fabs(res) <= maxAbs) keep.push_back(mi);
+        else out.push_back(mi.prn);
+    }
+    if (!out.empty()) m.swap(keep);
+    return out;
+}
+
 }  // namespace navic
