@@ -1,0 +1,2 @@
+start 2026-12-18T19:41:34+05:30 cmd: l1_rx --live --lna 32 --vga 30 --amp --no-vt --dur 7200 --out results/live_relocated_20261218_1941  (antenna RELOCATED; --ref still old surveyed point, correct in post)
+exit 0 at 2026-12-18T21:41:35+05:30

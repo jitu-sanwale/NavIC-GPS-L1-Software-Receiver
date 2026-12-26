@@ -1,0 +1,2 @@
+start 2026-12-19T21:49:11+05:30 cmd: l1_rx --live --lna 32 --vga 30 --amp --no-vt --dur 900 --out results/live_l1clk_20261219_2149  (antenna at moved position; L1 vs L5 broadcast clock comparison with results/l1l5_live_L5_20261219_2013 of the L5 receiver)
+exit 0 at 2026-12-19T22:04:11+05:30

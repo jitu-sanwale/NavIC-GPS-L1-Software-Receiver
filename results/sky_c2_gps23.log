@@ -1,0 +1,7 @@
+acq gps PRN23: metric 16.2 snr 18.7 dB dopp +300 code start sample 29906
+  t=  5.0s f= +360.46 Hz |P|=  168862 ang=  -0.3 [36s]
+  t= 10.0s f= +357.60 Hz |P|=  181039 ang=+174.8 [70s]
+  t= 15.0s f= +355.23 Hz |P|=  173368 ang=+171.5 [107s]
+  t= 20.0s f= +354.75 Hz |P|=  180771 ang=+176.9 [145s]
+false-lock corrections: []
+saved results/sky_c2_gps23.npz: 2499 epochs in 179s

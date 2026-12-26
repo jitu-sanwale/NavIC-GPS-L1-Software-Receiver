@@ -1,0 +1,13 @@
+acq gps PRN23: metric 37.1 snr 22.2 dB dopp +715 code start sample 43277
+  t=  5.0s f= +708.80 Hz |P|=  194269 ang=+178.6 [47s]
+  t= 10.0s f= +706.11 Hz |P|=  171197 ang=+175.3 [94s]
+  t= 15.0s f= +704.78 Hz |P|=  179887 ang=+177.2 [142s]
+  t= 20.0s f= +716.19 Hz |P|=    9001 ang=-143.6 [185s]
+  t= 25.0s f= +708.54 Hz |P|=    8014 ang=  -7.9 [231s]
+  t= 30.0s f= +678.92 Hz |P|=   15548 ang=+120.7 [282s]
+  t= 35.0s f= +690.38 Hz |P|=   10728 ang=-137.6 [331s]
+  t= 40.0s f= +746.37 Hz |P|=   12183 ang=+124.2 [378s]
+  t= 45.0s f= +790.61 Hz |P|=    5481 ang= +22.8 [429s]
+  t= 50.0s f= +771.79 Hz |P|=    9391 ang= -80.9 [480s]
+  t= 55.0s f= +711.93 Hz |P|=    2816 ang= +98.3 [528s]
+saved results/sky_b_gps23.npz: 5999 epochs in 553s

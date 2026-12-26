@@ -1,0 +1,254 @@
+HackRF One: tuned to 1575.420000 MHz (carrier 1575.420 MHz at IF 0 MHz), fs 8.000 MHz, LNA 32 dB, VGA 30 dB, amp on, antenna power off
+l1_rx: HackRF One live, fs 8.000 MHz, NavIC PRNs 14, GPS L1C PRNs 32, 2 acquisition thread(s)
+HackRF USB thread priority raised (time critical)
+---- t 1.0 s (wall 1.0 s, x0.98), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 12
+---- t 2.0 s (wall 2.0 s, x0.99), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 12
+---- t 3.0 s (wall 3.0 s, x0.99), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 12
+---- t 4.0 s (wall 4.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 12
+---- t 5.0 s (wall 5.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 12
+[   5.30 s] I01 not found (metric 1.4, SNR 10.5 dB, snapshot 0.02 s)
+[   5.76 s] I02 not found (metric 1.3, SNR 10.6 dB, snapshot 0.02 s)
+---- t 6.0 s (wall 6.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 10
+---- t 7.0 s (wall 7.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 10
+---- t 8.0 s (wall 8.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 10
+[   8.26 s] I03 not found (metric 1.2, SNR 10.2 dB, snapshot 0.04 s)
+[   8.78 s] I04 not found (metric 1.6, SNR 10.5 dB, snapshot 0.04 s)
+---- t 9.0 s (wall 9.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 8
+---- t 10.0 s (wall 10.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 8
+[  10.90 s] I05 not found (metric 1.3, SNR 10.0 dB, snapshot 5.28 s)
+---- t 11.0 s (wall 11.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 7
+[  11.44 s] I06 not found (metric 1.1, SNR 10.2 dB, snapshot 5.74 s)
+---- t 12.0 s (wall 12.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 6
+---- t 13.0 s (wall 13.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 6
+[  13.60 s] I07 not found (metric 1.0, SNR 10.1 dB, snapshot 8.24 s)
+---- t 14.0 s (wall 14.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 5
+[  14.06 s] I08 not found (metric 1.6, SNR 10.1 dB, snapshot 8.76 s)
+---- t 15.0 s (wall 15.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 4
+---- t 16.0 s (wall 16.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 4
+[  16.24 s] I09 not found (metric 1.2, SNR 10.0 dB, snapshot 10.88 s)
+[  16.78 s] I10 not found (metric 1.4, SNR 10.8 dB, snapshot 11.42 s)
+---- t 17.0 s (wall 17.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 2
+---- t 18.0 s (wall 18.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 2
+[  18.92 s] I11 not found (metric 1.1, SNR 10.3 dB, snapshot 13.58 s)
+---- t 19.0 s (wall 19.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 1
+[  19.46 s] I12 not found (metric 1.0, SNR 9.9 dB, snapshot 14.04 s)
+---- t 20.0 s (wall 20.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+---- t 21.0 s (wall 21.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+[  21.50 s] I13 not found (metric 1.1, SNR 10.2 dB, snapshot 16.22 s)
+[  21.86 s] I14 not found (metric 1.5, SNR 10.3 dB, snapshot 16.76 s)
+---- t 22.0 s (wall 22.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+---- t 23.0 s (wall 23.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+---- t 24.0 s (wall 24.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+---- t 25.0 s (wall 25.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+---- t 26.0 s (wall 26.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+---- t 27.0 s (wall 27.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+[  27.58 s] I01 not found (metric 1.0, SNR 10.2 dB, snapshot 25.28 s)
+---- t 28.0 s (wall 28.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+[  28.04 s] I02 not found (metric 1.3, SNR 10.3 dB, snapshot 25.74 s)
+---- t 29.0 s (wall 29.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+---- t 30.0 s (wall 30.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+[  30.50 s] I03 not found (metric 1.1, SNR 10.6 dB, snapshot 28.24 s)
+---- t 31.0 s (wall 31.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+[  31.16 s] I04 not found (metric 1.0, SNR 9.7 dB, snapshot 28.76 s)
+---- t 32.0 s (wall 32.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+---- t 33.0 s (wall 33.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+[  33.20 s] I05 not found (metric 1.0, SNR 10.2 dB, snapshot 30.88 s)
+[  33.82 s] I06 not found (metric 1.5, SNR 10.3 dB, snapshot 31.42 s)
+---- t 34.0 s (wall 34.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+---- t 35.0 s (wall 35.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+---- t 36.0 s (wall 36.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+[  36.50 s] I07 not found (metric 1.2, SNR 10.3 dB, snapshot 33.58 s)
+---- t 37.0 s (wall 37.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 1
+[  37.44 s] I08 not found (metric 1.1, SNR 9.8 dB, snapshot 34.04 s)
+---- t 38.0 s (wall 38.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+---- t 39.0 s (wall 39.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 1
+---- t 40.0 s (wall 40.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 2
+[  40.36 s] I09 not found (metric 1.0, SNR 10.3 dB, snapshot 36.22 s)
+[  40.98 s] I10 not found (metric 1.4, SNR 10.7 dB, snapshot 36.76 s)
+---- t 41.0 s (wall 41.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+---- t 42.0 s (wall 42.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 2
+[  42.88 s] I11 not found (metric 1.1, SNR 10.3 dB, snapshot 38.90 s)
+---- t 43.0 s (wall 43.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 1
+[  43.50 s] I12 not found (metric 1.3, SNR 10.2 dB, snapshot 39.44 s)
+---- t 44.0 s (wall 44.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+---- t 45.0 s (wall 45.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+[  45.58 s] I13 not found (metric 1.1, SNR 10.3 dB, snapshot 41.48 s)
+---- t 46.0 s (wall 46.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+[  46.12 s] I14 not found (metric 1.4, SNR 10.1 dB, snapshot 41.84 s)
+---- t 47.0 s (wall 47.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+---- t 48.0 s (wall 48.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+---- t 49.0 s (wall 49.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+[  49.96 s] I01 not found (metric 1.0, SNR 10.0 dB, snapshot 47.56 s)
+---- t 50.0 s (wall 50.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+[  50.36 s] I02 not found (metric 1.3, SNR 10.4 dB, snapshot 48.02 s)
+---- t 51.0 s (wall 51.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+---- t 52.0 s (wall 52.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+[  52.76 s] I03 not found (metric 1.3, SNR 10.6 dB, snapshot 50.48 s)
+---- t 53.0 s (wall 53.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+[  53.38 s] I04 not found (metric 1.1, SNR 9.9 dB, snapshot 51.14 s)
+---- t 54.0 s (wall 54.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+---- t 55.0 s (wall 55.1 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+[  55.56 s] I05 not found (metric 1.4, SNR 10.8 dB, snapshot 53.18 s)
+---- t 56.0 s (wall 56.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+[  56.06 s] I06 not found (metric 1.2, SNR 9.9 dB, snapshot 53.80 s)
+---- t 57.0 s (wall 57.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+---- t 58.0 s (wall 58.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+[  58.56 s] I07 not found (metric 1.2, SNR 10.0 dB, snapshot 56.48 s)
+---- t 59.0 s (wall 59.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+[  59.44 s] I08 not found (metric 1.3, SNR 10.1 dB, snapshot 57.42 s)
+---- t 60.0 s (wall 60.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+---- t 61.0 s (wall 61.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+---- t 62.0 s (wall 62.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+[  62.62 s] I09 not found (metric 1.2, SNR 10.1 dB, snapshot 60.34 s)
+---- t 63.0 s (wall 63.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+[  63.56 s] I10 not found (metric 1.1, SNR 10.2 dB, snapshot 60.96 s)
+---- t 64.0 s (wall 64.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+---- t 65.0 s (wall 65.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+[  65.54 s] I11 not found (metric 1.4, SNR 10.8 dB, snapshot 62.86 s)
+---- t 66.0 s (wall 66.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+[  66.28 s] I12 not found (metric 1.1, SNR 10.3 dB, snapshot 63.48 s)
+---- t 67.0 s (wall 67.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+[  67.98 s] I13 not found (metric 1.2, SNR 10.7 dB, snapshot 65.56 s)
+---- t 68.0 s (wall 68.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+[  68.52 s] I14 not found (metric 1.1, SNR 10.1 dB, snapshot 66.10 s)
+---- t 69.0 s (wall 69.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+---- t 70.0 s (wall 70.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+---- t 71.0 s (wall 71.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+---- t 72.0 s (wall 72.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+---- t 73.0 s (wall 73.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 1
+[  73.70 s] I01 not found (metric 1.4, SNR 10.0 dB, snapshot 69.96 s)
+---- t 74.0 s (wall 74.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 1
+[  74.30 s] I02 not found (metric 1.4, SNR 10.2 dB, snapshot 70.34 s)
+---- t 75.0 s (wall 75.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+---- t 76.0 s (wall 76.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 1
+[  76.32 s] I03 not found (metric 1.1, SNR 10.5 dB, snapshot 72.74 s)
+[  76.86 s] I04 not found (metric 1.3, SNR 10.2 dB, snapshot 73.36 s)
+---- t 77.0 s (wall 77.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+---- t 78.0 s (wall 78.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+[  79.00 s] I05 not found (metric 1.5, SNR 10.3 dB, snapshot 75.54 s)
+---- t 79.0 s (wall 79.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+[  79.40 s] I06 not found (metric 1.3, SNR 10.5 dB, snapshot 76.04 s)
+---- t 80.0 s (wall 80.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+---- t 81.0 s (wall 81.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+[  81.48 s] I07 not found (metric 1.6, SNR 10.3 dB, snapshot 78.54 s)
+[  81.76 s] I08 not found (metric 1.3, SNR 10.1 dB, snapshot 79.42 s)
+---- t 82.0 s (wall 82.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+---- t 83.0 s (wall 83.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+---- t 84.0 s (wall 84.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+[  84.68 s] I09 not found (metric 1.3, SNR 10.2 dB, snapshot 82.60 s)
+---- t 85.0 s (wall 85.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+[  85.60 s] I10 not found (metric 1.1, SNR 10.4 dB, snapshot 83.54 s)
+---- t 86.0 s (wall 86.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+---- t 87.0 s (wall 87.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+[  87.80 s] I11 not found (metric 1.0, SNR 10.4 dB, snapshot 85.52 s)
+---- t 88.0 s (wall 88.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+[  88.74 s] I12 not found (metric 1.4, SNR 10.4 dB, snapshot 86.26 s)
+---- t 89.0 s (wall 89.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+---- t 90.0 s (wall 90.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+[  90.54 s] I13 not found (metric 1.1, SNR 10.0 dB, snapshot 87.96 s)
+[  90.96 s] I14 not found (metric 1.2, SNR 10.1 dB, snapshot 88.50 s)
+---- t 91.0 s (wall 91.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+---- t 92.0 s (wall 92.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+---- t 93.0 s (wall 93.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+---- t 94.0 s (wall 94.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+---- t 95.0 s (wall 95.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+[  96.00 s] I01 not found (metric 1.2, SNR 10.5 dB, snapshot 93.68 s)
+---- t 96.0 s (wall 96.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+[  96.66 s] I02 not found (metric 1.2, SNR 10.8 dB, snapshot 94.28 s)
+---- t 97.0 s (wall 97.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+---- t 98.0 s (wall 98.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+[  98.70 s] I03 not found (metric 1.6, SNR 10.1 dB, snapshot 96.30 s)
+---- t 99.0 s (wall 99.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+[  99.08 s] I04 not found (metric 1.2, SNR 10.5 dB, snapshot 96.84 s)
+---- t 100.0 s (wall 100.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+---- t 101.0 s (wall 101.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+[ 101.36 s] I05 not found (metric 1.3, SNR 11.0 dB, snapshot 98.98 s)
+[ 101.78 s] I06 not found (metric 1.0, SNR 9.8 dB, snapshot 99.38 s)
+---- t 102.0 s (wall 102.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+---- t 103.0 s (wall 103.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+---- t 104.0 s (wall 104.1 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+[ 104.66 s] I07 not found (metric 1.0, SNR 10.0 dB, snapshot 101.46 s)
+[ 104.86 s] I08 not found (metric 1.3, SNR 10.8 dB, snapshot 101.74 s)
+---- t 105.0 s (wall 105.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+---- t 106.0 s (wall 106.1 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+---- t 107.0 s (wall 107.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+[ 107.58 s] I09 not found (metric 1.0, SNR 10.2 dB, snapshot 104.66 s)
+---- t 108.0 s (wall 108.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+[ 108.76 s] I10 not found (metric 1.3, SNR 10.5 dB, snapshot 105.58 s)
+---- t 109.0 s (wall 109.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+---- t 110.0 s (wall 110.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+[ 110.36 s] I11 not found (metric 1.1, SNR 10.0 dB, snapshot 107.78 s)
+---- t 111.0 s (wall 111.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 1
+[ 111.24 s] I12 not found (metric 1.0, SNR 10.3 dB, snapshot 108.72 s)
+---- t 112.0 s (wall 112.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+---- t 113.0 s (wall 113.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+[ 113.02 s] I13 not found (metric 1.0, SNR 10.0 dB, snapshot 110.52 s)
+[ 113.46 s] I14 not found (metric 1.2, SNR 9.8 dB, snapshot 110.94 s)
+---- t 114.0 s (wall 114.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+---- t 115.0 s (wall 115.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+---- t 116.0 s (wall 116.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+---- t 117.0 s (wall 117.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+---- t 118.0 s (wall 118.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+[ 118.20 s] I01 not found (metric 1.1, SNR 9.9 dB, snapshot 115.98 s)
+[ 118.88 s] I02 not found (metric 1.6, SNR 10.5 dB, snapshot 116.64 s)
+---- t 119.0 s (wall 119.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+---- t 120.0 s (wall 120.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+---- t 121.0 s (wall 121.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+[ 121.12 s] I03 not found (metric 1.0, SNR 10.1 dB, snapshot 118.68 s)
+[ 121.44 s] I04 not found (metric 1.1, SNR 10.2 dB, snapshot 119.06 s)
+---- t 122.0 s (wall 122.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+---- t 123.0 s (wall 123.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+[ 123.74 s] I05 not found (metric 1.3, SNR 10.5 dB, snapshot 121.34 s)
+---- t 124.0 s (wall 124.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+[ 124.06 s] I06 not found (metric 1.0, SNR 10.2 dB, snapshot 121.76 s)
+---- t 125.0 s (wall 125.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+---- t 126.0 s (wall 126.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+---- t 127.0 s (wall 127.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+[ 127.12 s] I07 not found (metric 1.4, SNR 10.0 dB, snapshot 124.64 s)
+[ 127.26 s] I08 not found (metric 1.0, SNR 10.1 dB, snapshot 124.84 s)
+---- t 128.0 s (wall 128.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+---- t 129.0 s (wall 129.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+[ 129.38 s] I09 not found (metric 1.1, SNR 10.1 dB, snapshot 127.56 s)
+---- t 130.0 s (wall 130.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+[ 130.76 s] I10 not found (metric 1.2, SNR 9.9 dB, snapshot 128.74 s)
+---- t 131.0 s (wall 131.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+---- t 132.0 s (wall 132.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+[ 132.62 s] I11 not found (metric 1.2, SNR 10.2 dB, snapshot 130.34 s)
+---- t 133.0 s (wall 133.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+[ 133.52 s] I12 not found (metric 1.3, SNR 10.5 dB, snapshot 131.22 s)
+---- t 134.0 s (wall 134.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+---- t 135.0 s (wall 135.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+[ 135.52 s] I13 not found (metric 1.2, SNR 10.3 dB, snapshot 133.00 s)
+[ 135.92 s] I14 not found (metric 1.3, SNR 9.8 dB, snapshot 133.44 s)
+---- t 136.0 s (wall 136.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+---- t 137.0 s (wall 137.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+---- t 138.0 s (wall 138.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+---- t 139.0 s (wall 139.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+---- t 140.0 s (wall 140.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+[ 140.90 s] I01 not found (metric 1.0, SNR 10.0 dB, snapshot 138.18 s)
+---- t 141.0 s (wall 141.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+[ 141.64 s] I02 not found (metric 1.1, SNR 10.1 dB, snapshot 138.86 s)
+---- t 142.0 s (wall 142.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+---- t 143.0 s (wall 143.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+[ 143.60 s] I03 not found (metric 1.5, SNR 10.6 dB, snapshot 141.10 s)
+---- t 144.0 s (wall 144.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+[ 144.02 s] I04 not found (metric 1.3, SNR 10.4 dB, snapshot 141.42 s)
+---- t 145.0 s (wall 145.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+---- t 146.0 s (wall 146.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+[ 146.26 s] I05 not found (metric 1.1, SNR 10.1 dB, snapshot 143.72 s)
+[ 146.46 s] I06 not found (metric 1.1, SNR 10.2 dB, snapshot 144.04 s)
+---- t 147.0 s (wall 147.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+---- t 148.0 s (wall 148.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+---- t 149.0 s (wall 149.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+---- t 150.0 s (wall 150.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 1
+[ 150.02 s] I07 not found (metric 1.1, SNR 10.4 dB, snapshot 147.10 s)
+[ 150.34 s] I08 not found (metric 1.7, SNR 10.7 dB, snapshot 147.24 s)
+---- t 151.0 s (wall 151.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+---- t 152.0 s (wall 152.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+[ 152.56 s] I09 not found (metric 1.3, SNR 11.0 dB, snapshot 149.36 s)
+---- t 153.0 s (wall 153.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+[ 153.70 s] I10 not found (metric 1.4, SNR 10.6 dB, snapshot 150.74 s)
+---- t 154.0 s (wall 154.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+---- t 155.0 s (wall 155.0 s, x1.00), backlog 0.00 s, ring overflows 0, HackRF drops 0, acq queue 0
+[ 155.28 s] I11 not found (metric 1.1, SNR 10.3 dB, snapshot 152.60 s)
+done: 155.5 s of signal in 156.2 s wall, 0 channel-epochs

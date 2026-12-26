@@ -1,0 +1,753 @@
+l1_rx: captures/sky_L1_8M_60s_c.cs8, fs 8.000 MHz, NavIC PRNs 14, GPS L1C PRNs 32, 2 acquisition thread(s)
+[   0.02 s] C/A G10 acquired: 8.8 dB, Doppler +1557 Hz
+[   0.02 s] C/A G15 acquired: 13.9 dB, Doppler -810 Hz
+[   0.02 s] C/A G18 acquired: 14.0 dB, Doppler +1218 Hz
+[   0.02 s] C/A G23 acquired: 12.5 dB, Doppler +368 Hz
+[   0.02 s] C/A G24 acquired: 9.2 dB, Doppler +1515 Hz
+[   0.02 s] C/A G29 acquired: 13.9 dB, Doppler -724 Hz
+[   0.04 s] I02 not found (metric 1.7, SNR 10.1 dB, snapshot 0.02 s)
+[   0.04 s] I01 not found (metric 1.4, SNR 10.6 dB, snapshot 0.02 s)
+[   0.04 s] I03 not found (metric 1.1, SNR 10.1 dB, snapshot 0.02 s)
+[   0.04 s] I04 not found (metric 1.5, SNR 10.3 dB, snapshot 0.02 s)
+[   0.04 s] I05 not found (metric 1.4, SNR 9.7 dB, snapshot 0.02 s)
+[   0.04 s] I06 not found (metric 1.2, SNR 10.0 dB, snapshot 0.02 s)
+[   0.04 s] I07 not found (metric 1.5, SNR 9.9 dB, snapshot 0.02 s)
+[   0.04 s] I08 not found (metric 1.3, SNR 10.6 dB, snapshot 0.02 s)
+[   0.04 s] I09 not found (metric 1.5, SNR 10.2 dB, snapshot 0.02 s)
+[   0.04 s] acquired I10: Doppler    -50 Hz, metric 7.8, SNR 18.0 dB, start 0.02 s
+[   0.04 s] I11 not found (metric 1.3, SNR 10.0 dB, snapshot 0.02 s)
+[   0.04 s] acquired I12: Doppler   -600 Hz, metric 28.8, SNR 23.8 dB, start 0.02 s
+[   0.04 s] I13 not found (metric 1.6, SNR 11.0 dB, snapshot 0.02 s)
+[   0.04 s] I14 not found (metric 1.3, SNR 10.1 dB, snapshot 0.02 s)
+---- t 1.0 s (wall 19.7 s, x0.05), backlog 0.01 s, ring overflows 0, acq queue 0
+  I10 PULL C/N0   0.0 PLI  0.00 f    -20.4 Hz ovl    -   -1 VE/P 0.49 VL/P 0.44 FL 0
+  I12 PULL C/N0   0.0 PLI  0.00 f   -599.1 Hz ovl    -   -1 VE/P 0.54 VL/P 0.40 FL 0
+  C/A G10 TRACK    C/N0  40.2 PLI  0.86 f  +1572.6 Hz  subframes ok 0 fail 0
+  C/A G15 TRACK    C/N0  45.2 PLI  0.96 f   -810.6 Hz  subframes ok 0 fail 0
+  C/A G18 TRACK    C/N0  44.7 PLI  0.96 f  +1228.4 Hz  subframes ok 0 fail 0
+  C/A G23 TRACK    C/N0  45.1 PLI  0.96 f   +361.6 Hz  subframes ok 0 fail 0
+  C/A G24 TRACK    C/N0  32.1 PLI -0.04 f  +1362.0 Hz  subframes ok 0 fail 0
+  C/A G29 TRACK    C/N0  46.2 PLI  0.97 f   -722.5 Hz  subframes ok 0 fail 0
+[   1.92 s] C/A G24 lost
+---- t 2.0 s (wall 19.9 s, x0.10), backlog 0.01 s, ring overflows 0, acq queue 0
+  I10 TRK  C/N0  41.6 PLI -0.37 f    -18.7 Hz ovl    -   -1 VE/P 0.46 VL/P 0.48 FL 0
+  I12 TRK  C/N0  41.1 PLI -0.33 f   -598.5 Hz ovl    -   -1 VE/P 0.46 VL/P 0.48 FL 0
+  C/A G10 TRACK    C/N0  39.6 PLI  0.90 f  +1577.3 Hz  subframes ok 0 fail 0
+  C/A G15 TRACK    C/N0  45.6 PLI  0.97 f   -811.6 Hz  subframes ok 0 fail 0
+  C/A G18 TRACK    C/N0  44.6 PLI  0.96 f  +1224.1 Hz  subframes ok 0 fail 0
+  C/A G23 TRACK    C/N0  44.8 PLI  0.96 f   +359.9 Hz  subframes ok 0 fail 0
+  C/A G29 TRACK    C/N0  45.8 PLI  0.97 f   -729.1 Hz  subframes ok 0 fail 0
+---- t 3.0 s (wall 20.1 s, x0.15), backlog 0.01 s, ring overflows 0, acq queue 0
+  I10 TRK  C/N0  41.5 PLI  0.94 f    -21.6 Hz ovl    -   -1 VE/P 0.56 VL/P 0.43 FL 0
+  I12 TRK  C/N0  45.1 PLI  0.96 f   -599.0 Hz ovl    -   -1 VE/P 0.55 VL/P 0.43 FL 0
+  C/A G10 BITSYNC  C/N0  39.7 PLI  0.89 f  +1567.2 Hz  subframes ok 0 fail 0
+  C/A G15 BITSYNC  C/N0  46.1 PLI  0.97 f   -809.6 Hz  subframes ok 0 fail 0
+  C/A G18 BITSYNC  C/N0  44.4 PLI  0.96 f  +1229.8 Hz  subframes ok 0 fail 0
+  C/A G23 BITSYNC  C/N0  45.0 PLI  0.96 f   +354.2 Hz  subframes ok 0 fail 0
+  C/A G29 BITSYNC  C/N0  45.4 PLI  0.96 f   -728.0 Hz  subframes ok 0 fail 0
+---- t 4.0 s (wall 20.3 s, x0.20), backlog 0.01 s, ring overflows 0, acq queue 0
+  I10 TRK  C/N0  40.9 PLI  0.99 f    -19.0 Hz ovl    -   -1 VE/P 0.49 VL/P 0.49 FL 0
+  I12 TRK  C/N0  46.3 PLI  0.99 f   -598.8 Hz ovl    -   -1 VE/P 0.52 VL/P 0.45 FL 0
+  C/A G10 BITSYNC  C/N0  40.3 PLI  0.88 f  +1581.4 Hz  subframes ok 0 fail 0
+  C/A G15 BITSYNC  C/N0  46.1 PLI  0.97 f   -815.0 Hz  subframes ok 0 fail 0
+  C/A G18 BITSYNC  C/N0  43.9 PLI  0.95 f  +1232.3 Hz  subframes ok 0 fail 0
+  C/A G23 BITSYNC  C/N0  44.2 PLI  0.95 f   +369.5 Hz  subframes ok 0 fail 0
+  C/A G29 BITSYNC  C/N0  45.9 PLI  0.97 f   -730.4 Hz  subframes ok 0 fail 0
+---- t 5.0 s (wall 20.5 s, x0.24), backlog 0.01 s, ring overflows 0, acq queue 0
+  I10 TRK  C/N0  41.7 PLI  0.98 f    -20.4 Hz ovl    -   -1 VE/P 0.44 VL/P 0.54 FL 0
+  I12 TRK  C/N0  45.6 PLI  0.99 f   -598.6 Hz ovl    -   -1 VE/P 0.51 VL/P 0.53 FL 0
+  C/A G10 BITSYNC  C/N0  39.8 PLI  0.87 f  +1559.4 Hz  subframes ok 0 fail 0
+  C/A G15 BITSYNC  C/N0  46.3 PLI  0.97 f   -815.6 Hz  subframes ok 0 fail 0
+  C/A G18 BITSYNC  C/N0  44.5 PLI  0.96 f  +1219.9 Hz  subframes ok 0 fail 0
+  C/A G23 BITSYNC  C/N0  44.4 PLI  0.96 f   +357.5 Hz  subframes ok 0 fail 0
+  C/A G29 BITSYNC  C/N0  45.3 PLI  0.97 f   -726.2 Hz  subframes ok 0 fail 0
+---- t 6.0 s (wall 20.6 s, x0.29), backlog 0.01 s, ring overflows 0, acq queue 0
+  I10 TRK  C/N0  41.2 PLI  0.98 f    -19.6 Hz ovl    -   -1 VE/P 0.51 VL/P 0.52 FL 0
+  I12 TRK  C/N0  46.9 PLI  0.99 f   -599.0 Hz ovl    -   -1 VE/P 0.52 VL/P 0.49 FL 0
+  C/A G10 BITSYNC  C/N0  39.6 PLI  0.87 f  +1566.5 Hz  subframes ok 0 fail 0
+  C/A G15 BITSYNC  C/N0  45.9 PLI  0.97 f   -814.1 Hz  subframes ok 0 fail 0
+  C/A G18 BITSYNC  C/N0  44.8 PLI  0.95 f  +1222.9 Hz  subframes ok 0 fail 0
+  C/A G23 BITSYNC  C/N0  43.5 PLI  0.95 f   +358.4 Hz  subframes ok 0 fail 0
+  C/A G29 BITSYNC  C/N0  45.6 PLI  0.97 f   -730.4 Hz  subframes ok 0 fail 0
+[   6.92 s] C/A G24 acquired: 7.7 dB, Doppler +2015 Hz
+---- t 7.0 s (wall 20.9 s, x0.33), backlog 0.01 s, ring overflows 0, acq queue 0
+  I10 SYNC C/N0  42.1 PLI  0.98 f    -18.7 Hz ovl sync  722 VE/P 0.52 VL/P 0.47 FL 0
+  I12 SYNC C/N0  46.0 PLI  0.99 f   -600.4 Hz ovl sync  722 VE/P 0.49 VL/P 0.47 FL 0
+  C/A G10 BITSYNC  C/N0  39.7 PLI  0.89 f  +1565.6 Hz  subframes ok 0 fail 0
+  C/A G15 BITSYNC  C/N0  46.3 PLI  0.97 f   -813.3 Hz  subframes ok 0 fail 0
+  C/A G18 BITSYNC  C/N0  44.2 PLI  0.95 f  +1228.2 Hz  subframes ok 0 fail 0
+  C/A G23 BITSYNC  C/N0  44.0 PLI  0.95 f   +359.9 Hz  subframes ok 0 fail 0
+  C/A G24 PULL-IN  C/N0   0.0 PLI  0.00 f  +2001.9 Hz  subframes ok 0 fail 0
+  C/A G29 BITSYNC  C/N0  46.0 PLI  0.97 f   -734.0 Hz  subframes ok 0 fail 0
+---- t 8.0 s (wall 21.1 s, x0.38), backlog 0.01 s, ring overflows 0, acq queue 0
+  I10 SYNC C/N0  41.3 PLI  0.98 f    -19.2 Hz ovl sync  822 VE/P 0.53 VL/P 0.47 FL 0
+  I12 SYNC C/N0  46.5 PLI  0.99 f   -596.8 Hz ovl sync  822 VE/P 0.55 VL/P 0.50 FL 0
+  C/A G10 BITSYNC  C/N0  40.5 PLI  0.89 f  +1556.1 Hz  subframes ok 0 fail 0
+  C/A G15 BITSYNC  C/N0  46.4 PLI  0.97 f   -820.2 Hz  subframes ok 0 fail 0
+  C/A G18 BITSYNC  C/N0  43.2 PLI  0.95 f  +1238.1 Hz  subframes ok 0 fail 0
+  C/A G23 BITSYNC  C/N0  44.0 PLI  0.95 f   +353.7 Hz  subframes ok 0 fail 0
+  C/A G24 TRACK    C/N0  39.2 PLI  0.86 f  +2005.5 Hz  subframes ok 0 fail 0
+  C/A G29 BITSYNC  C/N0  46.4 PLI  0.98 f   -724.8 Hz  subframes ok 0 fail 0
+---- t 9.0 s (wall 21.4 s, x0.42), backlog 0.01 s, ring overflows 0, acq queue 0
+  I10 SYNC C/N0  41.1 PLI  0.98 f    -19.9 Hz ovl sync  922 VE/P 0.46 VL/P 0.55 FL 0
+  I12 SYNC C/N0  46.3 PLI  0.99 f   -598.7 Hz ovl sync  922 VE/P 0.47 VL/P 0.49 FL 0
+  C/A G10 BITSYNC  C/N0  39.7 PLI  0.88 f  +1580.9 Hz  subframes ok 0 fail 0
+  C/A G15 BITSYNC  C/N0  46.5 PLI  0.97 f   -815.1 Hz  subframes ok 0 fail 0
+  C/A G18 BITSYNC  C/N0  43.9 PLI  0.95 f  +1221.6 Hz  subframes ok 0 fail 0
+  C/A G23 BITSYNC  C/N0  45.4 PLI  0.95 f   +358.6 Hz  subframes ok 0 fail 0
+  C/A G24 TRACK    C/N0  38.8 PLI  0.84 f  +2009.3 Hz  subframes ok 0 fail 0
+  C/A G29 BITSYNC  C/N0  45.9 PLI  0.97 f   -735.7 Hz  subframes ok 0 fail 0
+---- t 10.0 s (wall 21.6 s, x0.46), backlog 0.01 s, ring overflows 0, acq queue 0
+  I10 SYNC C/N0  40.6 PLI  0.98 f    -23.1 Hz ovl sync 1022 VE/P 0.45 VL/P 0.51 FL 0
+  I12 SYNC C/N0  46.5 PLI  0.99 f   -599.2 Hz ovl sync 1022 VE/P 0.42 VL/P 0.51 FL 0
+  C/A G10 BITSYNC  C/N0  40.0 PLI  0.89 f  +1571.2 Hz  subframes ok 0 fail 0
+  C/A G15 BITSYNC  C/N0  45.8 PLI  0.97 f   -812.7 Hz  subframes ok 0 fail 0
+  C/A G18 BITSYNC  C/N0  44.7 PLI  0.96 f  +1225.7 Hz  subframes ok 0 fail 0
+  C/A G23 BITSYNC  C/N0  45.2 PLI  0.96 f   +355.7 Hz  subframes ok 0 fail 0
+  C/A G24 BITSYNC  C/N0  38.6 PLI  0.86 f  +2023.3 Hz  subframes ok 0 fail 0
+  C/A G29 BITSYNC  C/N0  46.1 PLI  0.97 f   -727.7 Hz  subframes ok 0 fail 0
+---- t 11.0 s (wall 21.8 s, x0.50), backlog 0.01 s, ring overflows 0, acq queue 0
+  I10 SYNC C/N0  40.6 PLI  0.98 f    -21.4 Hz ovl sync 1122 VE/P 0.49 VL/P 0.47 FL 0
+  I12 SYNC C/N0  45.3 PLI  0.99 f   -599.1 Hz ovl sync 1122 VE/P 0.51 VL/P 0.53 FL 0
+  C/A G10 BITSYNC  C/N0  40.5 PLI  0.90 f  +1584.4 Hz  subframes ok 0 fail 0
+  C/A G15 BITSYNC  C/N0  46.1 PLI  0.97 f   -802.5 Hz  subframes ok 0 fail 0
+  C/A G18 BITSYNC  C/N0  44.8 PLI  0.95 f  +1227.7 Hz  subframes ok 0 fail 0
+  C/A G23 BITSYNC  C/N0  44.7 PLI  0.96 f   +359.9 Hz  subframes ok 0 fail 0
+  C/A G24 BITSYNC  C/N0  39.1 PLI  0.87 f  +2013.9 Hz  subframes ok 0 fail 0
+  C/A G29 BITSYNC  C/N0  46.5 PLI  0.97 f   -736.1 Hz  subframes ok 0 fail 0
+[  11.72 s] G15 L1C started from C/A time (TOW 238242.010 s, Doppler -813 Hz, expected overlay chip 1201)
+[  11.72 s] G18 L1C started from C/A time (TOW 238242.010 s, Doppler +1225 Hz, expected overlay chip 1201)
+[  11.72 s] G23 L1C started from C/A time (TOW 238242.010 s, Doppler +350 Hz, expected overlay chip 1201)
+[  11.72 s] G29 L1C started from C/A time (TOW 238242.010 s, Doppler -737 Hz, expected overlay chip 1201)
+[  11.74 s] G10 L1C started from C/A time (TOW 238242.020 s, Doppler +1569 Hz, expected overlay chip 1202)
+---- t 12.0 s (wall 22.1 s, x0.54), backlog 0.01 s, ring overflows 0, acq queue 0
+  I10 SYNC C/N0  41.1 PLI  0.98 f    -19.6 Hz ovl sync 1222 VE/P 0.43 VL/P 0.43 FL 0
+  I12 SYNC C/N0  45.3 PLI  0.99 f   -597.5 Hz ovl sync 1222 VE/P 0.48 VL/P 0.48 FL 0
+  G10 PULL C/N0   0.0 PLI  0.00 f  +1580.4 Hz ovl    -   -1 VE/P 4.23 VL/P 2.76 FL 0
+  G15 PULL C/N0   0.0 PLI  0.00 f   -877.0 Hz ovl    -   -1 VE/P 0.92 VL/P 0.85 FL 0
+  G18 PULL C/N0   0.0 PLI  0.00 f  +1225.8 Hz ovl    -   -1 VE/P 0.50 VL/P 0.50 FL 0
+  G23 PULL C/N0   0.0 PLI  0.00 f   +358.2 Hz ovl    -   -1 VE/P 0.48 VL/P 0.54 FL 0
+  G29 PULL C/N0   0.0 PLI  0.00 f   -715.5 Hz ovl    -   -1 VE/P 0.68 VL/P 2.09 FL 0
+  C/A G10 DECODE   C/N0  40.3 PLI  0.90 f  +1568.9 Hz  subframes ok 1 fail 0  TOW 238242.279
+  C/A G15 DECODE   C/N0  46.0 PLI  0.97 f   -817.3 Hz  subframes ok 1 fail 0  TOW 238242.288
+  C/A G18 DECODE   C/N0  44.0 PLI  0.96 f  +1232.3 Hz  subframes ok 1 fail 0  TOW 238242.284
+  C/A G23 DECODE   C/N0  45.0 PLI  0.96 f   +352.8 Hz  subframes ok 1 fail 0  TOW 238242.286
+  C/A G24 BITSYNC  C/N0  38.4 PLI  0.85 f  +2013.8 Hz  subframes ok 0 fail 0
+  C/A G29 DECODE   C/N0  47.0 PLI  0.98 f   -730.3 Hz  subframes ok 1 fail 0  TOW 238242.289
+---- t 13.0 s (wall 22.4 s, x0.58), backlog 0.01 s, ring overflows 0, acq queue 0
+  I10 SYNC C/N0  41.2 PLI  0.99 f    -18.7 Hz ovl sync 1322 VE/P 0.56 VL/P 0.42 FL 0
+  I12 SYNC C/N0  46.4 PLI  0.99 f   -599.9 Hz ovl sync 1322 VE/P 0.48 VL/P 0.46 FL 0
+  G10 TRK  C/N0   0.0 PLI  0.02 f  +1566.8 Hz ovl    -   -1 VE/P 2.21 VL/P 6.73 FL 0
+  G15 TRK  C/N0  19.1 PLI -0.04 f   -855.0 Hz ovl    -   -1 VE/P 1.49 VL/P 1.67 FL 0
+  G18 TRK  C/N0  43.6 PLI -0.41 f  +1224.6 Hz ovl    -   -1 VE/P 0.47 VL/P 0.47 FL 0
+  G23 TRK  C/N0  44.2 PLI -0.40 f   +356.1 Hz ovl    -   -1 VE/P 0.47 VL/P 0.60 FL 0
+  G29 TRK  C/N0   0.0 PLI -0.05 f   -721.4 Hz ovl    -   -1 VE/P 0.37 VL/P 0.74 FL 0
+  C/A G10 DECODE   C/N0  39.9 PLI  0.86 f  +1570.7 Hz  subframes ok 1 fail 0  TOW 238243.279
+  C/A G15 DECODE   C/N0  46.6 PLI  0.97 f   -819.6 Hz  subframes ok 1 fail 0  TOW 238243.288
+  C/A G18 DECODE   C/N0  43.2 PLI  0.95 f  +1228.6 Hz  subframes ok 1 fail 0  TOW 238243.284
+  C/A G23 DECODE   C/N0  44.4 PLI  0.96 f   +356.9 Hz  subframes ok 1 fail 0  TOW 238243.286
+  C/A G24 BITSYNC  C/N0  37.9 PLI  0.78 f  +2023.4 Hz  subframes ok 0 fail 0
+  C/A G29 DECODE   C/N0  46.9 PLI  0.97 f   -736.1 Hz  subframes ok 1 fail 0  TOW 238243.289
+---- t 14.0 s (wall 22.8 s, x0.61), backlog 0.01 s, ring overflows 0, acq queue 0
+  I10 SYNC C/N0  41.7 PLI  0.98 f    -21.4 Hz ovl sync 1422 VE/P 0.51 VL/P 0.36 FL 0
+  I12 SYNC C/N0  45.5 PLI  0.99 f   -597.9 Hz ovl sync 1422 VE/P 0.46 VL/P 0.54 FL 0
+  G10 TRK  C/N0   0.0 PLI  0.05 f  +1547.2 Hz ovl    -   -1 VE/P 1.63 VL/P 0.45 FL 1
+  G15 TRK  C/N0  18.9 PLI -0.11 f   -731.7 Hz ovl    -   -1 VE/P 2.20 VL/P 0.68 FL 2
+  G18 TRK  C/N0  44.1 PLI  0.96 f  +1226.4 Hz ovl    -   -1 VE/P 0.42 VL/P 0.52 FL 0
+  G23 TRK  C/N0  44.1 PLI  0.96 f   +359.7 Hz ovl    -   -1 VE/P 0.55 VL/P 0.48 FL 0
+  G29 TRK  C/N0   0.0 PLI  0.20 f   -633.3 Hz ovl    -   -1 VE/P 0.98 VL/P 3.26 FL 1
+  C/A G10 DECODE   C/N0  39.5 PLI  0.89 f  +1564.5 Hz  subframes ok 1 fail 0  TOW 238244.279
+  C/A G15 DECODE   C/N0  46.4 PLI  0.98 f   -815.6 Hz  subframes ok 1 fail 0  TOW 238244.288
+  C/A G18 DECODE   C/N0  44.2 PLI  0.95 f  +1224.0 Hz  subframes ok 1 fail 0  TOW 238244.284
+  C/A G23 DECODE   C/N0  45.1 PLI  0.96 f   +355.6 Hz  subframes ok 1 fail 0  TOW 238244.286
+  C/A G24 BITSYNC  C/N0  39.2 PLI  0.86 f  +2022.7 Hz  subframes ok 0 fail 0
+  C/A G29 DECODE   C/N0  46.6 PLI  0.97 f   -734.8 Hz  subframes ok 1 fail 0  TOW 238244.289
+---- t 15.0 s (wall 23.2 s, x0.65), backlog 0.01 s, ring overflows 0, acq queue 0
+  I10 SYNC C/N0  41.7 PLI  0.98 f    -21.1 Hz ovl sync 1522 VE/P 0.56 VL/P 0.51 FL 0
+  I12 SYNC C/N0  44.6 PLI  0.99 f   -599.7 Hz ovl sync 1522 VE/P 0.48 VL/P 0.49 FL 0
+  G10 TRK  C/N0   0.0 PLI -0.02 f  +1592.2 Hz ovl    -   -1 VE/P 0.78 VL/P 0.38 FL 2
+  G15 TRK  C/N0   0.0 PLI  0.04 f   -744.4 Hz ovl    -   -1 VE/P 2.62 VL/P 3.09 FL 2
+  G18 TRK  C/N0  44.2 PLI  0.99 f  +1225.5 Hz ovl    -   -1 VE/P 0.49 VL/P 0.43 FL 0
+  G23 TRK  C/N0  44.8 PLI  0.99 f   +357.1 Hz ovl    -   -1 VE/P 0.50 VL/P 0.43 FL 0
+  G29 TRK  C/N0  18.9 PLI  0.08 f   -595.1 Hz ovl    -   -1 VE/P 0.68 VL/P 1.29 FL 2
+  C/A G10 DECODE   C/N0  39.9 PLI  0.87 f  +1558.8 Hz  subframes ok 1 fail 0  TOW 238245.279
+  C/A G15 DECODE   C/N0  46.0 PLI  0.97 f   -817.9 Hz  subframes ok 1 fail 0  TOW 238245.288
+  C/A G18 DECODE   C/N0  44.0 PLI  0.95 f  +1231.8 Hz  subframes ok 1 fail 0  TOW 238245.284
+  C/A G23 DECODE   C/N0  44.4 PLI  0.96 f   +367.6 Hz  subframes ok 1 fail 0  TOW 238245.286
+  C/A G24 BITSYNC  C/N0  39.4 PLI  0.87 f  +2019.0 Hz  subframes ok 0 fail 0
+  C/A G29 DECODE   C/N0  45.6 PLI  0.97 f   -743.3 Hz  subframes ok 1 fail 0  TOW 238245.289
+---- t 16.0 s (wall 23.6 s, x0.68), backlog 0.01 s, ring overflows 0, acq queue 0
+  I10 SYNC C/N0  42.5 PLI  0.99 f    -20.7 Hz ovl sync 1622 VE/P 0.47 VL/P 0.46 FL 0
+  I12 SYNC C/N0  44.9 PLI  0.99 f   -600.6 Hz ovl sync 1622 VE/P 0.56 VL/P 0.50 FL 0
+  G10 TRK  C/N0   0.0 PLI -0.01 f  +1586.3 Hz ovl    -   -1 VE/P 0.22 VL/P 1.65 FL 2
+  G15 TRK  C/N0  17.2 PLI  0.01 f   -749.1 Hz ovl    -   -1 VE/P 0.55 VL/P 1.73 FL 3
+  G18 TRK  C/N0  44.6 PLI  0.99 f  +1225.3 Hz ovl    -   -1 VE/P 0.44 VL/P 0.48 FL 0
+  G23 TRK  C/N0  44.6 PLI  0.99 f   +356.0 Hz ovl    -   -1 VE/P 0.55 VL/P 0.49 FL 0
+  G29 TRK  C/N0  19.7 PLI -0.14 f   -591.8 Hz ovl    -   -1 VE/P 0.55 VL/P 1.25 FL 3
+  C/A G10 DECODE   C/N0  39.9 PLI  0.87 f  +1560.8 Hz  subframes ok 1 fail 0  TOW 238246.279
+  C/A G15 DECODE   C/N0  45.5 PLI  0.97 f   -818.8 Hz  subframes ok 1 fail 0  TOW 238246.288
+  C/A G18 DECODE   C/N0  44.0 PLI  0.95 f  +1226.6 Hz  subframes ok 1 fail 0  TOW 238246.284
+  C/A G23 DECODE   C/N0  44.9 PLI  0.96 f   +354.3 Hz  subframes ok 1 fail 0  TOW 238246.286
+  C/A G24 BITSYNC  C/N0  39.2 PLI  0.84 f  +2005.2 Hz  subframes ok 0 fail 0
+  C/A G29 DECODE   C/N0  46.3 PLI  0.97 f   -741.5 Hz  subframes ok 1 fail 0  TOW 238246.289
+---- t 17.0 s (wall 24.0 s, x0.71), backlog 0.01 s, ring overflows 0, acq queue 0
+  I10 SYNC C/N0  41.2 PLI  0.98 f    -19.7 Hz ovl sync 1722 VE/P 0.52 VL/P 0.52 FL 0
+  I12 SYNC C/N0  44.4 PLI  0.99 f   -597.3 Hz ovl sync 1722 VE/P 0.47 VL/P 0.50 FL 0
+  G10 TRK  C/N0  18.3 PLI  0.03 f  +1477.7 Hz ovl    -   -1 VE/P 6.11 VL/P 11.81 FL 4
+  G15 TRK  C/N0  20.9 PLI  0.12 f   -642.7 Hz ovl    -   -1 VE/P 3.69 VL/P 4.34 FL 5
+  G18 TRK  C/N0  44.9 PLI  0.99 f  +1226.0 Hz ovl    -   -1 VE/P 0.50 VL/P 0.46 FL 0
+  G23 TRK  C/N0  43.1 PLI  0.99 f   +355.4 Hz ovl    -   -1 VE/P 0.55 VL/P 0.47 FL 0
+  G29 TRK  C/N0   0.0 PLI  0.09 f   -587.8 Hz ovl    -   -1 VE/P 0.73 VL/P 0.54 FL 3
+  C/A G10 DECODE   C/N0  39.7 PLI  0.88 f  +1562.9 Hz  subframes ok 1 fail 0  TOW 238247.279
+  C/A G15 DECODE   C/N0  46.3 PLI  0.97 f   -825.4 Hz  subframes ok 1 fail 0  TOW 238247.288
+  C/A G18 DECODE   C/N0  44.3 PLI  0.96 f  +1232.9 Hz  subframes ok 1 fail 0  TOW 238247.284
+  C/A G23 DECODE   C/N0  44.9 PLI  0.96 f   +357.6 Hz  subframes ok 1 fail 0  TOW 238247.286
+  C/A G24 BITSYNC  C/N0  39.6 PLI  0.87 f  +2005.4 Hz  subframes ok 0 fail 0
+  C/A G29 DECODE   C/N0  45.8 PLI  0.97 f   -741.1 Hz  subframes ok 1 fail 0  TOW 238247.289
+  G18 overlay sync: chip at epoch 0 = 1201, expected from C/A time 1201 -> MATCH
+  G23 overlay sync: chip at epoch 0 = 1201, expected from C/A time 1201 -> MATCH
+[  17.74 s] G24 L1C started from C/A time (TOW 238248.020 s, Doppler +2019 Hz, expected overlay chip 2)
+[  17.74 s] G15 lost (no L1C signal: retry in 10 min)
+[  17.74 s] G29 lost (no L1C signal: retry in 10 min)
+[  17.76 s] G10 lost (no L1C signal: retry in 10 min)
+---- t 18.0 s (wall 24.3 s, x0.74), backlog 0.01 s, ring overflows 0, acq queue 0
+  I10 SYNC C/N0  41.1 PLI  0.98 f    -19.1 Hz ovl sync   22 VE/P 0.44 VL/P 0.52 FL 0
+  I12 SYNC C/N0  45.0 PLI  0.99 f   -599.5 Hz ovl sync   22 VE/P 0.52 VL/P 0.49 FL 0
+  G18 SYNC C/N0  44.1 PLI  0.99 f  +1225.9 Hz ovl sync   28 VE/P 0.51 VL/P 0.51 FL 0
+  G23 SYNC C/N0  44.9 PLI  0.99 f   +356.9 Hz ovl sync   28 VE/P 0.49 VL/P 0.50 FL 0
+  G24 PULL C/N0   0.0 PLI  0.00 f  +2046.6 Hz ovl    -   -1 VE/P 1.47 VL/P 0.75 FL 0
+  C/A G10 DECODE   C/N0  40.1 PLI  0.87 f  +1568.5 Hz  subframes ok 2 fail 0  TOW 238248.279
+  C/A G15 DECODE   C/N0  46.3 PLI  0.97 f   -813.3 Hz  subframes ok 2 fail 0  TOW 238248.288
+  C/A G18 DECODE   C/N0  44.2 PLI  0.95 f  +1231.7 Hz  subframes ok 2 fail 0  TOW 238248.284
+  C/A G23 DECODE   C/N0  45.5 PLI  0.96 f   +355.9 Hz  subframes ok 2 fail 0  TOW 238248.286
+  C/A G24 DECODE   C/N0  38.3 PLI  0.84 f  +2045.5 Hz  subframes ok 1 fail 0  TOW 238248.276
+  C/A G29 DECODE   C/N0  46.4 PLI  0.97 f   -734.8 Hz  subframes ok 2 fail 0  TOW 238248.289
+---- t 19.0 s (wall 24.6 s, x0.77), backlog 0.01 s, ring overflows 0, acq queue 0
+  I10 SYNC C/N0  41.7 PLI  0.98 f    -20.2 Hz ovl sync  122 VE/P 0.54 VL/P 0.51 FL 0
+  I12 SYNC C/N0  45.5 PLI  0.99 f   -599.4 Hz ovl sync  122 VE/P 0.55 VL/P 0.49 FL 0
+  G18 SYNC C/N0  45.0 PLI  0.99 f  +1225.8 Hz ovl sync  128 VE/P 0.49 VL/P 0.50 FL 0
+  G23 SYNC C/N0  44.8 PLI  0.99 f   +355.1 Hz ovl sync  128 VE/P 0.45 VL/P 0.50 FL 0
+  G24 TRK  C/N0  14.7 PLI  0.14 f  +2005.3 Hz ovl    -   -1 VE/P 0.23 VL/P 0.96 FL 0
+  C/A G10 DECODE   C/N0  40.2 PLI  0.88 f  +1582.0 Hz  subframes ok 2 fail 0  TOW 238249.279
+  C/A G15 DECODE   C/N0  46.1 PLI  0.97 f   -816.3 Hz  subframes ok 2 fail 0  TOW 238249.288
+  C/A G18 DECODE   C/N0  44.8 PLI  0.95 f  +1223.4 Hz  subframes ok 2 fail 0  TOW 238249.284
+  C/A G23 DECODE   C/N0  44.7 PLI  0.96 f   +355.8 Hz  subframes ok 2 fail 0  TOW 238249.286
+  C/A G24 DECODE   C/N0  39.5 PLI  0.86 f  +2014.8 Hz  subframes ok 1 fail 0  TOW 238249.276
+  C/A G29 DECODE   C/N0  45.8 PLI  0.97 f   -732.6 Hz  subframes ok 2 fail 0  TOW 238249.289
+---- t 20.0 s (wall 24.9 s, x0.80), backlog 0.01 s, ring overflows 0, acq queue 0
+  I10 SYNC C/N0  41.2 PLI  0.99 f    -17.9 Hz ovl sync  222 VE/P 0.48 VL/P 0.49 FL 0
+  I12 SYNC C/N0  46.5 PLI  0.99 f   -598.8 Hz ovl sync  222 VE/P 0.54 VL/P 0.45 FL 0
+  G18 SYNC C/N0  44.3 PLI  0.99 f  +1228.3 Hz ovl sync  228 VE/P 0.44 VL/P 0.52 FL 0
+  G23 SYNC C/N0  43.1 PLI  0.99 f   +354.4 Hz ovl sync  228 VE/P 0.43 VL/P 0.54 FL 0
+  G24 TRK  C/N0   0.0 PLI -0.03 f  +2015.9 Hz ovl    -   -1 VE/P 1.48 VL/P 1.04 FL 1
+  C/A G10 DECODE   C/N0  38.8 PLI  0.87 f  +1556.7 Hz  subframes ok 2 fail 0  TOW 238250.279
+  C/A G15 DECODE   C/N0  45.9 PLI  0.97 f   -817.1 Hz  subframes ok 2 fail 0  TOW 238250.288
+  C/A G18 DECODE   C/N0  43.8 PLI  0.95 f  +1224.0 Hz  subframes ok 2 fail 0  TOW 238250.284
+  C/A G23 DECODE   C/N0  44.8 PLI  0.96 f   +359.5 Hz  subframes ok 2 fail 0  TOW 238250.286
+  C/A G24 DECODE   C/N0  38.5 PLI  0.86 f  +2000.2 Hz  subframes ok 1 fail 0  TOW 238250.276
+  C/A G29 DECODE   C/N0  46.5 PLI  0.97 f   -737.5 Hz  subframes ok 2 fail 0  TOW 238250.289
+[  20.04 s] I01 not found (metric 1.3, SNR 9.9 dB, snapshot 20.02 s)
+[  20.04 s] I02 not found (metric 1.4, SNR 9.9 dB, snapshot 20.02 s)
+[  20.04 s] I03 not found (metric 1.4, SNR 10.5 dB, snapshot 20.02 s)
+[  20.04 s] I04 not found (metric 1.4, SNR 10.3 dB, snapshot 20.02 s)
+[  20.04 s] I05 not found (metric 1.4, SNR 9.7 dB, snapshot 20.02 s)
+[  20.04 s] I06 not found (metric 1.2, SNR 9.9 dB, snapshot 20.02 s)
+[  20.04 s] I07 not found (metric 1.4, SNR 10.3 dB, snapshot 20.02 s)
+[  20.04 s] I08 not found (metric 1.4, SNR 9.9 dB, snapshot 20.02 s)
+[  20.04 s] I09 not found (metric 1.3, SNR 9.7 dB, snapshot 20.02 s)
+[  20.04 s] I11 not found (metric 1.2, SNR 9.8 dB, snapshot 20.02 s)
+[  20.04 s] I13 not found (metric 1.5, SNR 10.0 dB, snapshot 20.02 s)
+[  20.04 s] I14 not found (metric 1.3, SNR 9.9 dB, snapshot 20.02 s)
+---- t 21.0 s (wall 39.9 s, x0.53), backlog 0.01 s, ring overflows 0, acq queue 0
+  I10 SYNC C/N0  40.9 PLI  0.98 f    -19.3 Hz ovl sync  322 VE/P 0.37 VL/P 0.59 FL 0
+  I12 SYNC C/N0  46.0 PLI  0.99 f   -598.4 Hz ovl sync  322 VE/P 0.47 VL/P 0.55 FL 0
+  G18 SYNC C/N0  45.4 PLI  0.99 f  +1226.2 Hz ovl sync  328 VE/P 0.52 VL/P 0.54 FL 0
+  G23 SYNC C/N0  43.7 PLI  0.99 f   +356.9 Hz ovl sync  328 VE/P 0.47 VL/P 0.50 FL 0
+  G24 TRK  C/N0  12.8 PLI  0.21 f  +2094.0 Hz ovl    -   -1 VE/P 1.72 VL/P 0.75 FL 2
+  C/A G10 DECODE   C/N0  39.3 PLI  0.85 f  +1555.0 Hz  subframes ok 2 fail 0  TOW 238251.279
+  C/A G15 DECODE   C/N0  45.9 PLI  0.97 f   -822.8 Hz  subframes ok 2 fail 0  TOW 238251.288
+  C/A G18 DECODE   C/N0  44.1 PLI  0.95 f  +1225.5 Hz  subframes ok 2 fail 0  TOW 238251.284
+  C/A G23 DECODE   C/N0  43.9 PLI  0.96 f   +355.7 Hz  subframes ok 2 fail 0  TOW 238251.286
+  C/A G24 DECODE   C/N0  39.2 PLI  0.86 f  +2032.8 Hz  subframes ok 1 fail 0  TOW 238251.276
+  C/A G29 DECODE   C/N0  46.0 PLI  0.97 f   -746.1 Hz  subframes ok 2 fail 0  TOW 238251.289
+---- t 22.0 s (wall 40.3 s, x0.55), backlog 0.01 s, ring overflows 0, acq queue 0
+  I10 SYNC C/N0  40.6 PLI  0.98 f    -20.9 Hz ovl sync  422 VE/P 0.50 VL/P 0.52 FL 0
+  I12 SYNC C/N0  45.0 PLI  0.99 f   -599.6 Hz ovl sync  422 VE/P 0.49 VL/P 0.56 FL 0
+  G18 SYNC C/N0  45.0 PLI  0.99 f  +1223.6 Hz ovl sync  428 VE/P 0.48 VL/P 0.50 FL 0
+  G23 SYNC C/N0  44.0 PLI  0.99 f   +354.9 Hz ovl sync  428 VE/P 0.50 VL/P 0.41 FL 0
+  G24 TRK  C/N0   0.0 PLI -0.18 f  +1987.1 Hz ovl    -   -1 VE/P 1.88 VL/P 0.41 FL 4
+  C/A G10 DECODE   C/N0  38.9 PLI  0.87 f  +1559.4 Hz  subframes ok 2 fail 0  TOW 238252.279
+  C/A G15 DECODE   C/N0  45.2 PLI  0.96 f   -824.0 Hz  subframes ok 2 fail 0  TOW 238252.288
+  C/A G18 DECODE   C/N0  44.2 PLI  0.96 f  +1221.0 Hz  subframes ok 2 fail 0  TOW 238252.284
+  C/A G23 DECODE   C/N0  45.4 PLI  0.96 f   +350.4 Hz  subframes ok 2 fail 0  TOW 238252.286
+  C/A G24 DECODE   C/N0  39.1 PLI  0.86 f  +2012.3 Hz  subframes ok 1 fail 0  TOW 238252.276
+  C/A G29 DECODE   C/N0  46.2 PLI  0.97 f   -741.7 Hz  subframes ok 2 fail 0  TOW 238252.289
+---- t 23.0 s (wall 40.6 s, x0.57), backlog 0.01 s, ring overflows 0, acq queue 0
+  I10 SYNC C/N0  41.7 PLI  0.98 f    -20.3 Hz ovl sync  522 VE/P 0.55 VL/P 0.57 FL 0
+  I12 SYNC C/N0  45.4 PLI  0.99 f   -599.8 Hz ovl sync  522 VE/P 0.53 VL/P 0.47 FL 0
+  G18 SYNC C/N0  45.2 PLI  0.99 f  +1226.4 Hz ovl sync  528 VE/P 0.52 VL/P 0.47 FL 0
+  G23 SYNC C/N0  44.1 PLI  0.99 f   +354.4 Hz ovl sync  528 VE/P 0.56 VL/P 0.46 FL 0
+  G24 TRK  C/N0   0.0 PLI  0.09 f  +2005.8 Hz ovl    -   -1 VE/P 0.96 VL/P 0.64 FL 6
+  C/A G10 DECODE   C/N0  39.1 PLI  0.86 f  +1561.8 Hz  subframes ok 2 fail 0  TOW 238253.279
+  C/A G15 DECODE   C/N0  45.0 PLI  0.97 f   -825.3 Hz  subframes ok 2 fail 0  TOW 238253.288
+  C/A G18 DECODE   C/N0  44.0 PLI  0.96 f  +1233.9 Hz  subframes ok 2 fail 0  TOW 238253.284
+  C/A G23 DECODE   C/N0  45.6 PLI  0.96 f   +357.2 Hz  subframes ok 2 fail 0  TOW 238253.286
+  C/A G24 DECODE   C/N0  39.0 PLI  0.87 f  +2010.8 Hz  subframes ok 1 fail 0  TOW 238253.276
+  C/A G29 DECODE   C/N0  46.6 PLI  0.97 f   -738.3 Hz  subframes ok 2 fail 0  TOW 238253.289
+[  23.76 s] G24 lost (no L1C signal: retry in 10 min)
+---- t 24.0 s (wall 40.9 s, x0.59), backlog 0.01 s, ring overflows 0, acq queue 0
+  I10 SYNC C/N0  41.0 PLI  0.98 f    -17.4 Hz ovl sync  622 VE/P 0.45 VL/P 0.46 FL 0
+  I12 SYNC C/N0  45.4 PLI  0.99 f   -599.1 Hz ovl sync  622 VE/P 0.53 VL/P 0.47 FL 0
+  G18 SYNC C/N0  45.8 PLI  0.99 f  +1226.8 Hz ovl sync  628 VE/P 0.50 VL/P 0.48 FL 0
+  G23 SYNC C/N0  43.9 PLI  0.99 f   +354.3 Hz ovl sync  628 VE/P 0.52 VL/P 0.49 FL 0
+  C/A G10 DECODE   C/N0  39.7 PLI  0.85 f  +1567.7 Hz  subframes ok 3 fail 0  TOW 238254.279
+  C/A G15 DECODE   C/N0  44.8 PLI  0.96 f   -827.2 Hz  subframes ok 3 fail 0  TOW 238254.288
+  C/A G18 DECODE   C/N0  44.0 PLI  0.94 f  +1227.2 Hz  subframes ok 3 fail 0  TOW 238254.284
+  C/A G23 DECODE   C/N0  45.2 PLI  0.96 f   +356.1 Hz  subframes ok 3 fail 0  TOW 238254.286
+  C/A G24 DECODE   C/N0  38.6 PLI  0.86 f  +2015.2 Hz  subframes ok 2 fail 0  TOW 238254.276
+  C/A G29 DECODE   C/N0  46.5 PLI  0.97 f   -744.2 Hz  subframes ok 3 fail 0  TOW 238254.289
+---- t 25.0 s (wall 41.2 s, x0.61), backlog 0.01 s, ring overflows 0, acq queue 0
+  I10 SYNC C/N0  42.0 PLI  0.98 f    -20.2 Hz ovl sync  722 VE/P 0.53 VL/P 0.40 FL 0
+  I12 SYNC C/N0  46.1 PLI  0.99 f   -600.8 Hz ovl sync  722 VE/P 0.49 VL/P 0.47 FL 0
+  G18 SYNC C/N0  44.0 PLI  0.99 f  +1225.7 Hz ovl sync  728 VE/P 0.57 VL/P 0.40 FL 0
+  G23 SYNC C/N0  45.2 PLI  0.99 f   +352.7 Hz ovl sync  728 VE/P 0.55 VL/P 0.48 FL 0
+  C/A G10 DECODE   C/N0  40.4 PLI  0.87 f  +1557.9 Hz  subframes ok 3 fail 0  TOW 238255.279
+  C/A G15 DECODE   C/N0  45.8 PLI  0.97 f   -821.5 Hz  subframes ok 3 fail 0  TOW 238255.288
+  C/A G18 DECODE   C/N0  44.1 PLI  0.96 f  +1219.8 Hz  subframes ok 3 fail 0  TOW 238255.284
+  C/A G23 DECODE   C/N0  44.3 PLI  0.96 f   +351.6 Hz  subframes ok 3 fail 0  TOW 238255.286
+  C/A G24 DECODE   C/N0  39.6 PLI  0.88 f  +2010.7 Hz  subframes ok 2 fail 0  TOW 238255.276
+  C/A G29 DECODE   C/N0  45.8 PLI  0.97 f   -748.8 Hz  subframes ok 3 fail 0  TOW 238255.289
+---- t 26.0 s (wall 41.4 s, x0.63), backlog 0.01 s, ring overflows 0, acq queue 0
+  I10 SYNC C/N0  42.0 PLI  0.98 f    -20.4 Hz ovl sync  822 VE/P 0.53 VL/P 0.48 FL 0
+  I12 SYNC C/N0  45.7 PLI  0.99 f   -599.9 Hz ovl sync  822 VE/P 0.49 VL/P 0.50 FL 0
+  G18 SYNC C/N0  44.3 PLI  0.99 f  +1224.7 Hz ovl sync  828 VE/P 0.44 VL/P 0.56 FL 0
+  G23 SYNC C/N0  44.6 PLI  0.99 f   +352.8 Hz ovl sync  828 VE/P 0.48 VL/P 0.53 FL 0
+  C/A G10 DECODE   C/N0  40.3 PLI  0.88 f  +1559.0 Hz  subframes ok 3 fail 0  TOW 238256.279
+  C/A G15 DECODE   C/N0  45.7 PLI  0.97 f   -822.5 Hz  subframes ok 3 fail 0  TOW 238256.288
+  C/A G18 DECODE   C/N0  44.3 PLI  0.96 f  +1214.8 Hz  subframes ok 3 fail 0  TOW 238256.284
+  C/A G23 DECODE   C/N0  45.0 PLI  0.96 f   +355.7 Hz  subframes ok 3 fail 0  TOW 238256.286
+  C/A G24 DECODE   C/N0  39.1 PLI  0.88 f  +2018.4 Hz  subframes ok 2 fail 0  TOW 238256.276
+  C/A G29 DECODE   C/N0  45.5 PLI  0.96 f   -746.6 Hz  subframes ok 3 fail 0  TOW 238256.289
+---- t 27.0 s (wall 41.7 s, x0.65), backlog 0.01 s, ring overflows 0, acq queue 0
+  I10 SYNC C/N0  42.4 PLI  0.98 f    -18.8 Hz ovl sync  922 VE/P 0.53 VL/P 0.43 FL 0
+  I12 SYNC C/N0  45.6 PLI  0.99 f   -598.6 Hz ovl sync  922 VE/P 0.51 VL/P 0.40 FL 0
+  G18 SYNC C/N0  43.9 PLI  0.99 f  +1227.1 Hz ovl sync  928 VE/P 0.46 VL/P 0.52 FL 0
+  G23 SYNC C/N0  43.9 PLI  0.99 f   +354.1 Hz ovl sync  928 VE/P 0.61 VL/P 0.46 FL 0
+  C/A G10 DECODE   C/N0  40.6 PLI  0.88 f  +1569.4 Hz  subframes ok 3 fail 0  TOW 238257.279
+  C/A G15 DECODE   C/N0  46.2 PLI  0.97 f   -822.8 Hz  subframes ok 3 fail 0  TOW 238257.288
+  C/A G18 DECODE   C/N0  43.7 PLI  0.95 f  +1223.6 Hz  subframes ok 3 fail 0  TOW 238257.284
+  C/A G23 DECODE   C/N0  44.4 PLI  0.96 f   +351.7 Hz  subframes ok 3 fail 0  TOW 238257.286
+  C/A G24 DECODE   C/N0  40.5 PLI  0.87 f  +2016.6 Hz  subframes ok 2 fail 0  TOW 238257.276
+  C/A G29 DECODE   C/N0  46.4 PLI  0.97 f   -743.4 Hz  subframes ok 3 fail 0  TOW 238257.289
+---- t 28.0 s (wall 42.0 s, x0.67), backlog 0.01 s, ring overflows 0, acq queue 0
+  I10 SYNC C/N0  41.9 PLI  0.98 f    -18.8 Hz ovl sync 1022 VE/P 0.48 VL/P 0.54 FL 0
+  I12 SYNC C/N0  45.6 PLI  0.99 f   -601.1 Hz ovl sync 1022 VE/P 0.49 VL/P 0.48 FL 0
+  G18 SYNC C/N0  44.8 PLI  0.99 f  +1225.6 Hz ovl sync 1028 VE/P 0.51 VL/P 0.43 FL 0
+  G23 SYNC C/N0  44.4 PLI  0.99 f   +354.3 Hz ovl sync 1028 VE/P 0.50 VL/P 0.52 FL 0
+  C/A G10 DECODE   C/N0  38.9 PLI  0.86 f  +1560.7 Hz  subframes ok 3 fail 0  TOW 238258.279
+  C/A G15 DECODE   C/N0  46.3 PLI  0.97 f   -828.4 Hz  subframes ok 3 fail 0  TOW 238258.288
+  C/A G18 DECODE   C/N0  43.7 PLI  0.95 f  +1222.0 Hz  subframes ok 3 fail 0  TOW 238258.284
+  C/A G23 DECODE   C/N0  43.9 PLI  0.95 f   +359.3 Hz  subframes ok 3 fail 0  TOW 238258.286
+  C/A G24 DECODE   C/N0  39.7 PLI  0.87 f  +1995.3 Hz  subframes ok 2 fail 0  TOW 238258.276
+  C/A G29 DECODE   C/N0  45.8 PLI  0.97 f   -748.9 Hz  subframes ok 3 fail 0  TOW 238258.289
+---- t 29.0 s (wall 42.3 s, x0.69), backlog 0.01 s, ring overflows 0, acq queue 0
+  I10 SYNC C/N0  42.5 PLI  0.98 f    -21.3 Hz ovl sync 1122 VE/P 0.50 VL/P 0.39 FL 0
+  I12 SYNC C/N0  45.9 PLI  0.99 f   -601.2 Hz ovl sync 1122 VE/P 0.43 VL/P 0.51 FL 0
+  G18 SYNC C/N0  44.4 PLI  0.99 f  +1226.3 Hz ovl sync 1128 VE/P 0.45 VL/P 0.56 FL 0
+  G23 SYNC C/N0  44.2 PLI  0.99 f   +352.5 Hz ovl sync 1128 VE/P 0.47 VL/P 0.49 FL 0
+  C/A G10 DECODE   C/N0  39.1 PLI  0.88 f  +1556.5 Hz  subframes ok 3 fail 0  TOW 238259.279
+  C/A G15 DECODE   C/N0  46.3 PLI  0.97 f   -822.2 Hz  subframes ok 3 fail 0  TOW 238259.288
+  C/A G18 DECODE   C/N0  44.2 PLI  0.96 f  +1231.0 Hz  subframes ok 3 fail 0  TOW 238259.284
+  C/A G23 DECODE   C/N0  44.4 PLI  0.96 f   +349.8 Hz  subframes ok 3 fail 0  TOW 238259.286
+  C/A G24 DECODE   C/N0  40.0 PLI  0.90 f  +2017.5 Hz  subframes ok 2 fail 0  TOW 238259.276
+  C/A G29 DECODE   C/N0  46.3 PLI  0.98 f   -749.9 Hz  subframes ok 3 fail 0  TOW 238259.289
+---- t 30.0 s (wall 42.6 s, x0.70), backlog 0.01 s, ring overflows 0, acq queue 0
+  I10 SYNC C/N0  41.5 PLI  0.98 f    -19.5 Hz ovl sync 1222 VE/P 0.54 VL/P 0.47 FL 0
+  I12 SYNC C/N0  45.6 PLI  0.99 f   -598.3 Hz ovl sync 1222 VE/P 0.40 VL/P 0.46 FL 0
+  G18 SYNC C/N0  43.3 PLI  0.99 f  +1226.7 Hz ovl sync 1228 VE/P 0.55 VL/P 0.55 FL 0
+  G23 SYNC C/N0  43.0 PLI  0.99 f   +352.9 Hz ovl sync 1228 VE/P 0.54 VL/P 0.50 FL 0
+  C/A G10 DECODE   C/N0  38.9 PLI  0.87 f  +1572.2 Hz  subframes ok 4 fail 0  TOW 238260.279
+  C/A G15 DECODE   C/N0  45.7 PLI  0.97 f   -831.3 Hz  subframes ok 4 fail 0  TOW 238260.288
+  C/A G18 DECODE   C/N0  43.9 PLI  0.95 f  +1231.2 Hz  subframes ok 4 fail 0  TOW 238260.284
+  C/A G23 DECODE   C/N0  44.2 PLI  0.96 f   +363.0 Hz  subframes ok 4 fail 0  TOW 238260.286
+  C/A G24 DECODE   C/N0  39.8 PLI  0.88 f  +2003.4 Hz  subframes ok 3 fail 0  TOW 238260.276
+  C/A G29 DECODE   C/N0  46.4 PLI  0.97 f   -743.4 Hz  subframes ok 4 fail 0  TOW 238260.289
+---- t 31.0 s (wall 44.6 s, x0.70), backlog 0.01 s, ring overflows 0, acq queue 0
+  I10 SYNC C/N0  42.5 PLI  0.98 f    -19.4 Hz ovl sync 1322 VE/P 0.49 VL/P 0.51 FL 0
+  I12 SYNC C/N0  45.7 PLI  0.99 f   -598.5 Hz ovl sync 1322 VE/P 0.53 VL/P 0.47 FL 0
+  G18 SYNC C/N0  45.4 PLI  0.99 f  +1225.6 Hz ovl sync 1328 VE/P 0.54 VL/P 0.51 FL 0
+  G23 SYNC C/N0  43.2 PLI  0.99 f   +352.6 Hz ovl sync 1328 VE/P 0.56 VL/P 0.49 FL 0
+  C/A G10 DECODE   C/N0  39.9 PLI  0.89 f  +1558.1 Hz  subframes ok 4 fail 0  TOW 238261.279
+  C/A G15 DECODE   C/N0  45.6 PLI  0.97 f   -832.3 Hz  subframes ok 4 fail 0  TOW 238261.288
+  C/A G18 DECODE   C/N0  44.1 PLI  0.95 f  +1222.8 Hz  subframes ok 4 fail 0  TOW 238261.284
+  C/A G23 DECODE   C/N0  44.7 PLI  0.95 f   +353.4 Hz  subframes ok 4 fail 0  TOW 238261.286
+  C/A G24 DECODE   C/N0  40.4 PLI  0.90 f  +1997.0 Hz  subframes ok 3 fail 0  TOW 238261.276
+  C/A G29 DECODE   C/N0  46.2 PLI  0.97 f   -757.2 Hz  subframes ok 4 fail 0  TOW 238261.289
+---- t 32.0 s (wall 44.9 s, x0.71), backlog 0.01 s, ring overflows 0, acq queue 0
+  I10 SYNC C/N0  42.1 PLI  0.98 f    -20.0 Hz ovl sync 1422 VE/P 0.51 VL/P 0.49 FL 0
+  I12 SYNC C/N0  46.2 PLI  0.99 f   -600.3 Hz ovl sync 1422 VE/P 0.50 VL/P 0.47 FL 0
+  G18 SYNC C/N0  43.8 PLI  0.99 f  +1226.4 Hz ovl sync 1428 VE/P 0.47 VL/P 0.50 FL 0
+  G23 SYNC C/N0  42.1 PLI  0.99 f   +350.1 Hz ovl sync 1428 VE/P 0.45 VL/P 0.44 FL 0
+  C/A G10 DECODE   C/N0  39.7 PLI  0.87 f  +1563.5 Hz  subframes ok 4 fail 0  TOW 238262.279
+  C/A G15 DECODE   C/N0  45.0 PLI  0.96 f   -832.7 Hz  subframes ok 4 fail 0  TOW 238262.288
+  C/A G18 DECODE   C/N0  43.8 PLI  0.95 f  +1223.5 Hz  subframes ok 4 fail 0  TOW 238262.284
+  C/A G23 DECODE   C/N0  44.5 PLI  0.96 f   +343.2 Hz  subframes ok 4 fail 0  TOW 238262.286
+  C/A G24 DECODE   C/N0  39.8 PLI  0.89 f  +1996.5 Hz  subframes ok 3 fail 0  TOW 238262.276
+  C/A G29 DECODE   C/N0  46.1 PLI  0.97 f   -747.2 Hz  subframes ok 4 fail 0  TOW 238262.289
+---- t 33.0 s (wall 45.1 s, x0.73), backlog 0.01 s, ring overflows 0, acq queue 0
+  I10 SYNC C/N0  42.5 PLI  0.99 f    -19.1 Hz ovl sync 1522 VE/P 0.47 VL/P 0.45 FL 0
+  I12 SYNC C/N0  45.5 PLI  0.99 f   -599.7 Hz ovl sync 1522 VE/P 0.50 VL/P 0.47 FL 0
+  G18 SYNC C/N0  44.3 PLI  0.99 f  +1226.6 Hz ovl sync 1528 VE/P 0.54 VL/P 0.43 FL 0
+  G23 SYNC C/N0  44.8 PLI  0.99 f   +352.3 Hz ovl sync 1528 VE/P 0.47 VL/P 0.50 FL 0
+  C/A G10 DECODE   C/N0  39.2 PLI  0.85 f  +1548.2 Hz  subframes ok 4 fail 0  TOW 238263.279
+  C/A G15 DECODE   C/N0  46.0 PLI  0.97 f   -825.5 Hz  subframes ok 4 fail 0  TOW 238263.288
+  C/A G18 DECODE   C/N0  44.5 PLI  0.95 f  +1219.4 Hz  subframes ok 4 fail 0  TOW 238263.284
+  C/A G23 DECODE   C/N0  44.5 PLI  0.96 f   +344.8 Hz  subframes ok 4 fail 0  TOW 238263.286
+  C/A G24 DECODE   C/N0  39.0 PLI  0.87 f  +2027.1 Hz  subframes ok 3 fail 0  TOW 238263.276
+  C/A G29 DECODE   C/N0  45.4 PLI  0.97 f   -750.3 Hz  subframes ok 4 fail 0  TOW 238263.289
+---- t 34.0 s (wall 45.4 s, x0.75), backlog 0.01 s, ring overflows 0, acq queue 0
+  I10 SYNC C/N0  41.5 PLI  0.98 f    -20.6 Hz ovl sync 1622 VE/P 0.51 VL/P 0.47 FL 0
+  I12 SYNC C/N0  47.5 PLI  0.99 f   -600.6 Hz ovl sync 1622 VE/P 0.50 VL/P 0.51 FL 0
+  G18 SYNC C/N0  44.4 PLI  0.99 f  +1225.3 Hz ovl sync 1628 VE/P 0.53 VL/P 0.50 FL 0
+  G23 SYNC C/N0  44.0 PLI  0.99 f   +352.0 Hz ovl sync 1628 VE/P 0.51 VL/P 0.48 FL 0
+  C/A G10 DECODE   C/N0  38.8 PLI  0.83 f  +1565.8 Hz  subframes ok 4 fail 0  TOW 238264.279
+  C/A G15 DECODE   C/N0  45.6 PLI  0.97 f   -824.0 Hz  subframes ok 4 fail 0  TOW 238264.288
+  C/A G18 DECODE   C/N0  44.2 PLI  0.95 f  +1231.5 Hz  subframes ok 4 fail 0  TOW 238264.284
+  C/A G23 DECODE   C/N0  44.8 PLI  0.96 f   +352.0 Hz  subframes ok 4 fail 0  TOW 238264.286
+  C/A G24 DECODE   C/N0  38.7 PLI  0.87 f  +2017.1 Hz  subframes ok 3 fail 0  TOW 238264.276
+  C/A G29 DECODE   C/N0  45.8 PLI  0.96 f   -751.4 Hz  subframes ok 4 fail 0  TOW 238264.289
+---- t 35.0 s (wall 45.7 s, x0.77), backlog 0.01 s, ring overflows 0, acq queue 0
+  I10 SYNC C/N0  42.7 PLI  0.99 f    -19.4 Hz ovl sync 1722 VE/P 0.50 VL/P 0.60 FL 0
+  I12 SYNC C/N0  44.2 PLI  0.99 f   -599.7 Hz ovl sync 1722 VE/P 0.48 VL/P 0.50 FL 0
+  G18 SYNC C/N0  43.8 PLI  0.99 f  +1224.3 Hz ovl sync 1728 VE/P 0.49 VL/P 0.48 FL 0
+  G23 SYNC C/N0  43.0 PLI  0.99 f   +351.2 Hz ovl sync 1728 VE/P 0.54 VL/P 0.49 FL 0
+  C/A G10 DECODE   C/N0  39.4 PLI  0.88 f  +1561.6 Hz  subframes ok 4 fail 0  TOW 238265.279
+  C/A G15 DECODE   C/N0  46.5 PLI  0.96 f   -827.8 Hz  subframes ok 4 fail 0  TOW 238265.288
+  C/A G18 DECODE   C/N0  43.1 PLI  0.95 f  +1226.2 Hz  subframes ok 4 fail 0  TOW 238265.284
+  C/A G23 DECODE   C/N0  44.5 PLI  0.96 f   +353.6 Hz  subframes ok 4 fail 0  TOW 238265.286
+  C/A G24 DECODE   C/N0  39.0 PLI  0.85 f  +2003.4 Hz  subframes ok 3 fail 0  TOW 238265.276
+  C/A G29 DECODE   C/N0  45.8 PLI  0.97 f   -750.6 Hz  subframes ok 4 fail 0  TOW 238265.289
+[  35.72 s] C/A G15 ephemeris: week 2449 IODE 12 toe 244800 health 0 sqrtA 5153.599 e 0.01691
+[  35.72 s] C/A G18 ephemeris: week 2449 IODE 39 toe 244800 health 0 sqrtA 5153.735 e 0.00664
+[  35.72 s] C/A G23 ephemeris: week 2449 IODE 227 toe 244800 health 0 sqrtA 5153.608 e 0.00699
+[  35.72 s] C/A G29 ephemeris: week 2449 IODE 19 toe 244800 health 0 sqrtA 5153.618 e 0.00361
+[  35.74 s] C/A G10 ephemeris: week 2449 IODE 68 toe 244800 health 0 sqrtA 5153.653 e 0.01181
+[  35.78 s] I10 frame: TOI 37 (corr +1.00) SF2 OK SF3 OK msg 5 | WN 1425 TOW 238248 toec 237600 IODEC 3 health 0 PRN-field 10 |r| 42194 km lat -1.6 lon 129.4
+[  35.78 s] I12 frame: TOI 37 (corr +1.00) SF2 OK SF3 OK msg 0 | WN 1425 TOW 238248 toec 237900 IODEC 7 health 0 PRN-field 12 |r| 42100 km lat -16.8 lon 108.1
+---- t 36.0 s (wall 46.0 s, x0.78), backlog 0.01 s, ring overflows 0, acq queue 0
+  I10 SYNC C/N0  42.1 PLI  0.98 f    -19.7 Hz ovl sync   22 VE/P 0.56 VL/P 0.43 FL 0 nav 1 fr SF2 1 SF3 1 TIME
+  I12 SYNC C/N0  44.5 PLI  0.99 f   -600.6 Hz ovl sync   22 VE/P 0.52 VL/P 0.48 FL 0 nav 1 fr SF2 1 SF3 1 TIME
+  G18 SYNC C/N0  43.6 PLI  0.99 f  +1227.0 Hz ovl sync   28 VE/P 0.44 VL/P 0.50 FL 0
+  G23 SYNC C/N0  44.3 PLI  0.99 f   +350.7 Hz ovl sync   28 VE/P 0.53 VL/P 0.43 FL 0
+  C/A G10 NAV      C/N0  39.1 PLI  0.87 f  +1570.0 Hz  subframes ok 5 fail 0  EPH  TOW 238266.279
+  C/A G15 NAV      C/N0  45.7 PLI  0.97 f   -834.4 Hz  subframes ok 5 fail 0  EPH  TOW 238266.288
+  C/A G18 NAV      C/N0  44.6 PLI  0.95 f  +1220.7 Hz  subframes ok 5 fail 0  EPH  TOW 238266.284
+  C/A G23 NAV      C/N0  44.7 PLI  0.96 f   +353.7 Hz  subframes ok 5 fail 0  EPH  TOW 238266.286
+  C/A G24 DECODE   C/N0  39.3 PLI  0.85 f  +2024.5 Hz  subframes ok 4 fail 0  TOW 238266.276
+  C/A G29 NAV      C/N0  46.2 PLI  0.97 f   -739.3 Hz  subframes ok 5 fail 0  EPH  TOW 238266.289
+---- t 37.0 s (wall 46.3 s, x0.80), backlog 0.01 s, ring overflows 0, acq queue 0
+  I10 SYNC C/N0  43.1 PLI  0.98 f    -21.1 Hz ovl sync  122 VE/P 0.49 VL/P 0.47 FL 0 nav 1 fr SF2 1 SF3 1 TIME
+  I12 SYNC C/N0  46.3 PLI  0.99 f   -597.8 Hz ovl sync  122 VE/P 0.53 VL/P 0.44 FL 0 nav 1 fr SF2 1 SF3 1 TIME
+  G18 SYNC C/N0  43.4 PLI  0.99 f  +1227.7 Hz ovl sync  128 VE/P 0.55 VL/P 0.55 FL 0
+  G23 SYNC C/N0  43.0 PLI  0.99 f   +349.1 Hz ovl sync  128 VE/P 0.50 VL/P 0.55 FL 0
+  C/A G10 NAV      C/N0  39.9 PLI  0.90 f  +1562.8 Hz  subframes ok 5 fail 0  EPH  TOW 238267.279
+  C/A G15 NAV      C/N0  45.4 PLI  0.97 f   -833.7 Hz  subframes ok 5 fail 0  EPH  TOW 238267.288
+  C/A G18 NAV      C/N0  43.7 PLI  0.96 f  +1234.1 Hz  subframes ok 5 fail 0  EPH  TOW 238267.284
+  C/A G23 NAV      C/N0  44.8 PLI  0.97 f   +349.9 Hz  subframes ok 5 fail 0  EPH  TOW 238267.286
+  C/A G24 DECODE   C/N0  38.5 PLI  0.85 f  +2006.2 Hz  subframes ok 4 fail 0  TOW 238267.276
+  C/A G29 NAV      C/N0  46.4 PLI  0.97 f   -739.4 Hz  subframes ok 5 fail 0  EPH  TOW 238267.289
+---- t 38.0 s (wall 46.6 s, x0.82), backlog 0.01 s, ring overflows 0, acq queue 0
+  I10 SYNC C/N0  41.6 PLI  0.98 f    -22.5 Hz ovl sync  222 VE/P 0.52 VL/P 0.52 FL 0 nav 1 fr SF2 1 SF3 1 TIME
+  I12 SYNC C/N0  45.3 PLI  0.99 f   -600.3 Hz ovl sync  222 VE/P 0.54 VL/P 0.46 FL 0 nav 1 fr SF2 1 SF3 1 TIME
+  G18 SYNC C/N0  44.3 PLI  0.99 f  +1225.1 Hz ovl sync  228 VE/P 0.50 VL/P 0.37 FL 0
+  G23 SYNC C/N0  43.2 PLI  0.99 f   +348.9 Hz ovl sync  228 VE/P 0.53 VL/P 0.45 FL 0
+  C/A G10 NAV      C/N0  39.5 PLI  0.88 f  +1561.2 Hz  subframes ok 5 fail 0  EPH  TOW 238268.279
+  C/A G15 NAV      C/N0  46.2 PLI  0.97 f   -832.6 Hz  subframes ok 5 fail 0  EPH  TOW 238268.288
+  C/A G18 NAV      C/N0  43.7 PLI  0.95 f  +1227.1 Hz  subframes ok 5 fail 0  EPH  TOW 238268.284
+  C/A G23 NAV      C/N0  45.3 PLI  0.96 f   +352.2 Hz  subframes ok 5 fail 0  EPH  TOW 238268.286
+  C/A G24 DECODE   C/N0  39.0 PLI  0.88 f  +2011.0 Hz  subframes ok 4 fail 0  TOW 238268.276
+  C/A G29 NAV      C/N0  45.2 PLI  0.97 f   -748.5 Hz  subframes ok 5 fail 0  EPH  TOW 238268.289
+---- t 39.0 s (wall 46.8 s, x0.83), backlog 0.01 s, ring overflows 0, acq queue 0
+  I10 SYNC C/N0  41.6 PLI  0.98 f    -20.2 Hz ovl sync  322 VE/P 0.50 VL/P 0.53 FL 0 nav 1 fr SF2 1 SF3 1 TIME
+  I12 SYNC C/N0  44.2 PLI  0.99 f   -598.4 Hz ovl sync  322 VE/P 0.49 VL/P 0.54 FL 0 nav 1 fr SF2 1 SF3 1 TIME
+  G18 SYNC C/N0  45.0 PLI  0.99 f  +1226.8 Hz ovl sync  328 VE/P 0.46 VL/P 0.48 FL 0
+  G23 SYNC C/N0  44.2 PLI  0.98 f   +350.2 Hz ovl sync  328 VE/P 0.57 VL/P 0.47 FL 0
+  C/A G10 NAV      C/N0  39.9 PLI  0.89 f  +1556.6 Hz  subframes ok 5 fail 0  EPH  TOW 238269.279
+  C/A G15 NAV      C/N0  46.0 PLI  0.97 f   -835.3 Hz  subframes ok 5 fail 0  EPH  TOW 238269.288
+  C/A G18 NAV      C/N0  43.6 PLI  0.95 f  +1209.4 Hz  subframes ok 5 fail 0  EPH  TOW 238269.284
+  C/A G23 NAV      C/N0  45.5 PLI  0.96 f   +346.5 Hz  subframes ok 5 fail 0  EPH  TOW 238269.286
+  C/A G24 DECODE   C/N0  38.7 PLI  0.86 f  +2020.5 Hz  subframes ok 4 fail 0  TOW 238269.276
+  C/A G29 NAV      C/N0  45.3 PLI  0.97 f   -755.2 Hz  subframes ok 5 fail 0  EPH  TOW 238269.289
+---- t 40.0 s (wall 47.1 s, x0.85), backlog 0.01 s, ring overflows 0, acq queue 0
+  I10 SYNC C/N0  42.3 PLI  0.98 f    -17.0 Hz ovl sync  422 VE/P 0.50 VL/P 0.43 FL 0 nav 1 fr SF2 1 SF3 1 TIME
+  I12 SYNC C/N0  45.1 PLI  0.99 f   -597.9 Hz ovl sync  422 VE/P 0.51 VL/P 0.41 FL 0 nav 1 fr SF2 1 SF3 1 TIME
+  G18 SYNC C/N0  44.2 PLI  0.99 f  +1227.1 Hz ovl sync  428 VE/P 0.40 VL/P 0.50 FL 0
+  G23 SYNC C/N0  44.1 PLI  0.99 f   +349.7 Hz ovl sync  428 VE/P 0.47 VL/P 0.48 FL 0
+  C/A G10 NAV      C/N0  39.9 PLI  0.89 f  +1553.5 Hz  subframes ok 5 fail 0  EPH  TOW 238270.279
+  C/A G15 NAV      C/N0  46.9 PLI  0.97 f   -828.6 Hz  subframes ok 5 fail 0  EPH  TOW 238270.288
+  C/A G18 NAV      C/N0  43.6 PLI  0.95 f  +1222.0 Hz  subframes ok 5 fail 0  EPH  TOW 238270.284
+  C/A G23 NAV      C/N0  44.8 PLI  0.97 f   +351.6 Hz  subframes ok 5 fail 0  EPH  TOW 238270.286
+  C/A G24 DECODE   C/N0  39.1 PLI  0.87 f  +2012.5 Hz  subframes ok 4 fail 0  TOW 238270.276
+  C/A G29 NAV      C/N0  45.8 PLI  0.97 f   -752.6 Hz  subframes ok 5 fail 0  EPH  TOW 238270.289
+[  40.04 s] I02 not found (metric 1.4, SNR 9.9 dB, snapshot 40.02 s)
+[  40.04 s] I01 not found (metric 1.4, SNR 9.7 dB, snapshot 40.02 s)
+[  40.04 s] I03 not found (metric 1.7, SNR 10.9 dB, snapshot 40.02 s)
+[  40.04 s] I04 not found (metric 1.6, SNR 10.0 dB, snapshot 40.02 s)
+[  40.04 s] I05 not found (metric 1.3, SNR 10.1 dB, snapshot 40.02 s)
+[  40.04 s] I06 not found (metric 1.3, SNR 10.6 dB, snapshot 40.02 s)
+[  40.04 s] I07 not found (metric 1.4, SNR 9.7 dB, snapshot 40.02 s)
+[  40.04 s] I08 not found (metric 1.4, SNR 9.9 dB, snapshot 40.02 s)
+[  40.04 s] I09 not found (metric 1.7, SNR 10.3 dB, snapshot 40.02 s)
+[  40.04 s] I11 not found (metric 1.3, SNR 9.9 dB, snapshot 40.02 s)
+[  40.04 s] I13 not found (metric 1.4, SNR 10.1 dB, snapshot 40.02 s)
+[  40.04 s] I14 not found (metric 1.5, SNR 10.0 dB, snapshot 40.02 s)
+---- t 41.0 s (wall 62.3 s, x0.66), backlog 0.01 s, ring overflows 0, acq queue 0
+  I10 SYNC C/N0  41.8 PLI  0.98 f    -21.2 Hz ovl sync  522 VE/P 0.48 VL/P 0.49 FL 0 nav 1 fr SF2 1 SF3 1 TIME
+  I12 SYNC C/N0  45.3 PLI  0.99 f   -601.3 Hz ovl sync  522 VE/P 0.53 VL/P 0.50 FL 0 nav 1 fr SF2 1 SF3 1 TIME
+  G18 SYNC C/N0  44.2 PLI  0.99 f  +1226.2 Hz ovl sync  528 VE/P 0.46 VL/P 0.52 FL 0
+  G23 SYNC C/N0  43.7 PLI  0.99 f   +348.4 Hz ovl sync  528 VE/P 0.45 VL/P 0.51 FL 0
+  C/A G10 NAV      C/N0  40.1 PLI  0.88 f  +1561.2 Hz  subframes ok 5 fail 0  EPH  TOW 238271.279
+  C/A G15 NAV      C/N0  46.6 PLI  0.98 f   -838.2 Hz  subframes ok 5 fail 0  EPH  TOW 238271.288
+  C/A G18 NAV      C/N0  43.9 PLI  0.95 f  +1225.8 Hz  subframes ok 5 fail 0  EPH  TOW 238271.284
+  C/A G23 NAV      C/N0  44.2 PLI  0.96 f   +347.2 Hz  subframes ok 5 fail 0  EPH  TOW 238271.286
+  C/A G24 DECODE   C/N0  38.7 PLI  0.87 f  +2015.4 Hz  subframes ok 4 fail 0  TOW 238271.276
+  C/A G29 NAV      C/N0  46.6 PLI  0.97 f   -752.4 Hz  subframes ok 5 fail 0  EPH  TOW 238271.289
+[  41.74 s] C/A G24 ephemeris: week 2449 IODE 99 toe 244800 health 0 sqrtA 5153.720 e 0.01912
+---- t 42.0 s (wall 62.6 s, x0.67), backlog 0.01 s, ring overflows 0, acq queue 0
+  I10 SYNC C/N0  42.9 PLI  0.98 f    -21.8 Hz ovl sync  622 VE/P 0.46 VL/P 0.46 FL 0 nav 1 fr SF2 1 SF3 1 TIME
+  I12 SYNC C/N0  45.9 PLI  0.99 f   -599.6 Hz ovl sync  622 VE/P 0.54 VL/P 0.53 FL 0 nav 1 fr SF2 1 SF3 1 TIME
+  G18 SYNC C/N0  44.0 PLI  0.99 f  +1224.9 Hz ovl sync  628 VE/P 0.49 VL/P 0.48 FL 0
+  G23 SYNC C/N0  44.0 PLI  0.99 f   +349.6 Hz ovl sync  628 VE/P 0.52 VL/P 0.48 FL 0
+  C/A G10 NAV      C/N0  40.4 PLI  0.90 f  +1567.9 Hz  subframes ok 6 fail 0  EPH  TOW 238272.279
+  C/A G15 NAV      C/N0  46.0 PLI  0.97 f   -839.5 Hz  subframes ok 6 fail 0  EPH  TOW 238272.288
+  C/A G18 NAV      C/N0  44.1 PLI  0.95 f  +1228.0 Hz  subframes ok 6 fail 0  EPH  TOW 238272.284
+  C/A G23 NAV      C/N0  44.6 PLI  0.96 f   +343.1 Hz  subframes ok 6 fail 0  EPH  TOW 238272.286
+  C/A G24 NAV      C/N0  39.0 PLI  0.88 f  +2013.9 Hz  subframes ok 5 fail 0  EPH  TOW 238272.276
+  C/A G29 NAV      C/N0  47.0 PLI  0.97 f   -748.8 Hz  subframes ok 6 fail 0  EPH  TOW 238272.289
+---- t 43.0 s (wall 62.8 s, x0.68), backlog 0.01 s, ring overflows 0, acq queue 0
+  I10 SYNC C/N0  42.6 PLI  0.98 f    -16.9 Hz ovl sync  722 VE/P 0.49 VL/P 0.47 FL 0 nav 1 fr SF2 1 SF3 1 TIME
+  I12 SYNC C/N0  45.8 PLI  0.99 f   -599.1 Hz ovl sync  722 VE/P 0.48 VL/P 0.45 FL 0 nav 1 fr SF2 1 SF3 1 TIME
+  G18 SYNC C/N0  43.8 PLI  0.99 f  +1226.9 Hz ovl sync  728 VE/P 0.55 VL/P 0.44 FL 0
+  G23 SYNC C/N0  44.1 PLI  0.99 f   +346.4 Hz ovl sync  728 VE/P 0.53 VL/P 0.51 FL 0
+  C/A G10 NAV      C/N0  40.7 PLI  0.90 f  +1560.5 Hz  subframes ok 6 fail 0  EPH  TOW 238273.279
+  C/A G15 NAV      C/N0  46.4 PLI  0.97 f   -836.5 Hz  subframes ok 6 fail 0  EPH  TOW 238273.288
+  C/A G18 NAV      C/N0  43.8 PLI  0.95 f  +1216.3 Hz  subframes ok 6 fail 0  EPH  TOW 238273.284
+  C/A G23 NAV      C/N0  44.2 PLI  0.95 f   +355.5 Hz  subframes ok 6 fail 0  EPH  TOW 238273.286
+  C/A G24 NAV      C/N0  39.0 PLI  0.84 f  +2022.0 Hz  subframes ok 5 fail 0  EPH  TOW 238273.276
+  C/A G29 NAV      C/N0  46.2 PLI  0.97 f   -756.2 Hz  subframes ok 6 fail 0  EPH  TOW 238273.289
+---- t 44.0 s (wall 63.1 s, x0.70), backlog 0.01 s, ring overflows 0, acq queue 0
+  I10 SYNC C/N0  40.6 PLI  0.99 f    -19.5 Hz ovl sync  822 VE/P 0.56 VL/P 0.49 FL 0 nav 1 fr SF2 1 SF3 1 TIME
+  I12 SYNC C/N0  46.9 PLI  0.99 f   -599.4 Hz ovl sync  822 VE/P 0.47 VL/P 0.49 FL 0 nav 1 fr SF2 1 SF3 1 TIME
+  G18 SYNC C/N0  43.5 PLI  0.99 f  +1226.0 Hz ovl sync  828 VE/P 0.46 VL/P 0.50 FL 0
+  G23 SYNC C/N0  43.9 PLI  0.99 f   +348.3 Hz ovl sync  828 VE/P 0.50 VL/P 0.51 FL 0
+  C/A G10 NAV      C/N0  40.2 PLI  0.89 f  +1557.6 Hz  subframes ok 6 fail 0  EPH  TOW 238274.279
+  C/A G15 NAV      C/N0  46.4 PLI  0.97 f   -842.0 Hz  subframes ok 6 fail 0  EPH  TOW 238274.288
+  C/A G18 NAV      C/N0  44.1 PLI  0.95 f  +1215.8 Hz  subframes ok 6 fail 0  EPH  TOW 238274.284
+  C/A G23 NAV      C/N0  44.6 PLI  0.96 f   +343.4 Hz  subframes ok 6 fail 0  EPH  TOW 238274.286
+  C/A G24 NAV      C/N0  38.3 PLI  0.86 f  +2024.8 Hz  subframes ok 5 fail 0  EPH  TOW 238274.276
+  C/A G29 NAV      C/N0  46.1 PLI  0.97 f   -753.4 Hz  subframes ok 6 fail 0  EPH  TOW 238274.289
+---- t 45.0 s (wall 63.4 s, x0.71), backlog 0.01 s, ring overflows 0, acq queue 0
+  I10 SYNC C/N0  41.8 PLI  0.98 f    -19.6 Hz ovl sync  922 VE/P 0.57 VL/P 0.44 FL 0 nav 1 fr SF2 1 SF3 1 TIME
+  I12 SYNC C/N0  46.0 PLI  0.99 f   -601.2 Hz ovl sync  922 VE/P 0.54 VL/P 0.49 FL 0 nav 1 fr SF2 1 SF3 1 TIME
+  G18 SYNC C/N0  43.8 PLI  0.98 f  +1224.8 Hz ovl sync  928 VE/P 0.50 VL/P 0.45 FL 0
+  G23 SYNC C/N0  45.0 PLI  0.99 f   +348.6 Hz ovl sync  928 VE/P 0.46 VL/P 0.49 FL 0
+  C/A G10 NAV      C/N0  40.5 PLI  0.89 f  +1561.2 Hz  subframes ok 6 fail 0  EPH  TOW 238275.279
+  C/A G15 NAV      C/N0  45.6 PLI  0.97 f   -837.9 Hz  subframes ok 6 fail 0  EPH  TOW 238275.288
+  C/A G18 NAV      C/N0  44.0 PLI  0.95 f  +1221.1 Hz  subframes ok 6 fail 0  EPH  TOW 238275.284
+  C/A G23 NAV      C/N0  44.1 PLI  0.96 f   +348.5 Hz  subframes ok 6 fail 0  EPH  TOW 238275.286
+  C/A G24 NAV      C/N0  39.0 PLI  0.85 f  +2027.9 Hz  subframes ok 5 fail 0  EPH  TOW 238275.276
+  C/A G29 NAV      C/N0  45.9 PLI  0.96 f   -757.9 Hz  subframes ok 6 fail 0  EPH  TOW 238275.289
+[  45.70 s] receiver time re-anchored by -7.421117 ms
+---- t 46.0 s (wall 63.7 s, x0.72), backlog 0.01 s, ring overflows 0, acq queue 0
+  I10 SYNC C/N0  42.1 PLI  0.99 f    -19.6 Hz ovl sync 1022 VE/P 0.52 VL/P 0.55 FL 0 nav 1 fr SF2 1 SF3 1 TIME
+  I12 SYNC C/N0  46.2 PLI  0.99 f   -599.4 Hz ovl sync 1022 VE/P 0.52 VL/P 0.50 FL 0 nav 1 fr SF2 1 SF3 1 TIME
+  G18 SYNC C/N0  42.8 PLI  0.99 f  +1227.9 Hz ovl sync 1028 VE/P 0.44 VL/P 0.53 FL 0
+  G23 SYNC C/N0  44.2 PLI  0.99 f   +346.4 Hz ovl sync 1028 VE/P 0.51 VL/P 0.50 FL 0
+  C/A G10 NAV      C/N0  40.3 PLI  0.90 f  +1551.7 Hz  subframes ok 6 fail 0  EPH  TOW 238276.279
+  C/A G15 NAV      C/N0  45.8 PLI  0.97 f   -846.0 Hz  subframes ok 6 fail 0  EPH  TOW 238276.288
+  C/A G18 NAV      C/N0  42.6 PLI  0.94 f  +1230.9 Hz  subframes ok 6 fail 0  EPH  TOW 238276.284
+  C/A G23 NAV      C/N0  45.0 PLI  0.97 f   +347.0 Hz  subframes ok 6 fail 0  EPH  TOW 238276.286
+  C/A G24 NAV      C/N0  39.3 PLI  0.85 f  +2004.4 Hz  subframes ok 5 fail 0  EPH  TOW 238276.276
+  C/A G29 NAV      C/N0  45.9 PLI  0.97 f   -765.5 Hz  subframes ok 6 fail 0  EPH  TOW 238276.289
+  PVT (smoothed)[ISB estimated] t 45.9 s: 20.1084911 73.9533049 537.3 m | GPS 6 + NavIC 2, ISB +1.2 m, PDOP 2.27, rms 1.20 m | err E -0.4 N -0.3 U +5.0 m | GPS-only err E -1.4 N -1.3 U +7.5 m
+---- t 47.0 s (wall 64.0 s, x0.73), backlog 0.01 s, ring overflows 0, acq queue 0
+  I10 SYNC C/N0  41.2 PLI  0.99 f    -20.5 Hz ovl sync 1122 VE/P 0.52 VL/P 0.44 FL 0 nav 1 fr SF2 1 SF3 1 TIME
+  I12 SYNC C/N0  46.0 PLI  0.99 f   -599.4 Hz ovl sync 1122 VE/P 0.48 VL/P 0.49 FL 0 nav 1 fr SF2 1 SF3 1 TIME
+  G18 SYNC C/N0  43.5 PLI  0.99 f  +1224.9 Hz ovl sync 1128 VE/P 0.46 VL/P 0.46 FL 0
+  G23 SYNC C/N0  44.1 PLI  0.99 f   +346.5 Hz ovl sync 1128 VE/P 0.59 VL/P 0.42 FL 0
+  C/A G10 NAV      C/N0  40.9 PLI  0.91 f  +1576.0 Hz  subframes ok 6 fail 0  EPH  TOW 238277.279
+  C/A G15 NAV      C/N0  46.7 PLI  0.97 f   -839.6 Hz  subframes ok 6 fail 0  EPH  TOW 238277.288
+  C/A G18 NAV      C/N0  43.8 PLI  0.95 f  +1216.3 Hz  subframes ok 6 fail 0  EPH  TOW 238277.284
+  C/A G23 NAV      C/N0  45.7 PLI  0.97 f   +341.7 Hz  subframes ok 6 fail 0  EPH  TOW 238277.286
+  C/A G24 NAV      C/N0  38.1 PLI  0.84 f  +2013.2 Hz  subframes ok 5 fail 0  EPH  TOW 238277.276
+  C/A G29 NAV      C/N0  46.2 PLI  0.97 f   -761.8 Hz  subframes ok 6 fail 0  EPH  TOW 238277.289
+  PVT (smoothed)[ISB estimated] t 46.9 s: 20.1084895 73.9533043 537.3 m | GPS 6 + NavIC 2, ISB +1.1 m, PDOP 2.27, rms 1.21 m | err E -0.5 N -0.5 U +4.9 m | GPS-only err E -1.5 N -1.5 U +7.5 m
+---- t 48.0 s (wall 64.2 s, x0.75), backlog 0.01 s, ring overflows 0, acq queue 0
+  I10 SYNC C/N0  42.6 PLI  0.98 f    -19.4 Hz ovl sync 1222 VE/P 0.54 VL/P 0.48 FL 0 nav 1 fr SF2 1 SF3 1 TIME
+  I12 SYNC C/N0  45.2 PLI  0.99 f   -600.7 Hz ovl sync 1222 VE/P 0.51 VL/P 0.47 FL 0 nav 1 fr SF2 1 SF3 1 TIME
+  G18 SYNC C/N0  44.8 PLI  0.99 f  +1224.9 Hz ovl sync 1228 VE/P 0.46 VL/P 0.51 FL 0
+  G23 SYNC C/N0  44.0 PLI  0.99 f   +343.7 Hz ovl sync 1228 VE/P 0.53 VL/P 0.44 FL 0
+  C/A G10 NAV      C/N0  40.8 PLI  0.89 f  +1569.3 Hz  subframes ok 7 fail 0  EPH  TOW 238278.279
+  C/A G15 NAV      C/N0  45.4 PLI  0.97 f   -842.1 Hz  subframes ok 7 fail 0  EPH  TOW 238278.288
+  C/A G18 NAV      C/N0  43.6 PLI  0.96 f  +1229.3 Hz  subframes ok 7 fail 0  EPH  TOW 238278.284
+  C/A G23 NAV      C/N0  45.3 PLI  0.96 f   +341.1 Hz  subframes ok 7 fail 0  EPH  TOW 238278.286
+  C/A G24 NAV      C/N0  39.1 PLI  0.87 f  +2018.5 Hz  subframes ok 6 fail 0  EPH  TOW 238278.276
+  C/A G29 NAV      C/N0  46.1 PLI  0.97 f   -755.7 Hz  subframes ok 7 fail 0  EPH  TOW 238278.289
+  PVT (smoothed)[ISB estimated] t 47.9 s: 20.1084894 73.9533020 537.7 m | GPS 6 + NavIC 2, ISB +0.7 m, PDOP 2.27, rms 1.17 m | err E -0.7 N -0.5 U +5.3 m | GPS-only err E -1.7 N -1.5 U +7.9 m
+[  48.60 s] *** vector tracking started (6 GPS + 2 NavIC, clock drift 0.5 m/s) ***
+---- t 49.0 s (wall 64.5 s, x0.76), backlog 0.01 s, ring overflows 0, acq queue 0
+  I10 SYNC C/N0  42.0 PLI  0.98 f    -19.4 Hz ovl sync 1322 VE/P 0.61 VL/P 0.40 FL 0 nav 1 fr SF2 1 SF3 1 TIME
+  I12 SYNC C/N0  44.7 PLI  0.99 f   -598.2 Hz ovl sync 1322 VE/P 0.48 VL/P 0.51 FL 0 nav 1 fr SF2 1 SF3 1 TIME
+  G18 SYNC C/N0  44.9 PLI  0.99 f  +1226.6 Hz ovl sync 1328 VE/P 0.48 VL/P 0.53 FL 0
+  G23 SYNC C/N0  43.3 PLI  0.99 f   +347.8 Hz ovl sync 1328 VE/P 0.48 VL/P 0.48 FL 0
+  C/A G10 VECTOR   C/N0  39.4 PLI  0.88 f  +1556.3 Hz  subframes ok 7 fail 0  EPH  TOW 238279.279
+  C/A G15 VECTOR   C/N0  45.4 PLI  0.96 f   -844.0 Hz  subframes ok 7 fail 0  EPH  TOW 238279.288
+  C/A G18 VECTOR   C/N0  44.3 PLI  0.96 f  +1225.5 Hz  subframes ok 7 fail 0  EPH  TOW 238279.284
+  C/A G23 VECTOR   C/N0  45.7 PLI  0.97 f   +346.9 Hz  subframes ok 7 fail 0  EPH  TOW 238279.286
+  C/A G24 VECTOR   C/N0  39.3 PLI  0.86 f  +2011.4 Hz  subframes ok 6 fail 0  EPH  TOW 238279.276
+  C/A G29 VECTOR   C/N0  45.9 PLI  0.97 f   -751.0 Hz  subframes ok 7 fail 0  EPH  TOW 238279.289
+  PVT (smoothed)[ISB estimated] t 48.9 s: 20.1084841 73.9532996 538.1 m | GPS 6 + NavIC 2, ISB +0.6 m, PDOP 2.27, rms 1.11 m | err E -1.0 N -1.1 U +5.8 m | GPS-only err E -1.8 N -2.0 U +8.1 m
+---- t 50.0 s (wall 64.8 s, x0.77), backlog 0.01 s, ring overflows 0, acq queue 0
+  I10 SYNC C/N0  42.2 PLI  0.98 f    -20.8 Hz ovl sync 1422 VE/P 0.55 VL/P 0.49 FL 0 nav 1 fr SF2 1 SF3 1 TIME
+  I12 SYNC C/N0  45.7 PLI  0.99 f   -600.1 Hz ovl sync 1422 VE/P 0.47 VL/P 0.49 FL 0 nav 1 fr SF2 1 SF3 1 TIME
+  G18 SYNC C/N0  44.5 PLI  0.99 f  +1225.5 Hz ovl sync 1428 VE/P 0.53 VL/P 0.49 FL 0
+  G23 SYNC C/N0  44.4 PLI  0.99 f   +345.2 Hz ovl sync 1428 VE/P 0.52 VL/P 0.50 FL 0
+  C/A G10 VECTOR   C/N0  40.6 PLI  0.89 f  +1554.1 Hz  subframes ok 7 fail 0  EPH  TOW 238280.279
+  C/A G15 VECTOR   C/N0  46.0 PLI  0.97 f   -832.8 Hz  subframes ok 7 fail 0  EPH  TOW 238280.288
+  C/A G18 VECTOR   C/N0  43.3 PLI  0.95 f  +1227.3 Hz  subframes ok 7 fail 0  EPH  TOW 238280.284
+  C/A G23 VECTOR   C/N0  45.8 PLI  0.97 f   +348.9 Hz  subframes ok 7 fail 0  EPH  TOW 238280.286
+  C/A G24 VECTOR   C/N0  39.4 PLI  0.86 f  +2004.1 Hz  subframes ok 6 fail 0  EPH  TOW 238280.276
+  C/A G29 VECTOR   C/N0  46.2 PLI  0.97 f   -760.0 Hz  subframes ok 7 fail 0  EPH  TOW 238280.289
+  PVT (smoothed)[ISB estimated] t 49.9 s: 20.1084871 73.9532979 538.2 m | GPS 6 + NavIC 2, ISB -0.1 m, PDOP 2.27, rms 0.91 m | err E -1.2 N -0.7 U +5.8 m | GPS-only err E -1.8 N -1.4 U +7.6 m
+---- t 51.0 s (wall 65.1 s, x0.78), backlog 0.01 s, ring overflows 0, acq queue 0
+  I10 SYNC C/N0  42.1 PLI  0.98 f    -18.3 Hz ovl sync 1522 VE/P 0.50 VL/P 0.45 FL 0 nav 1 fr SF2 1 SF3 1 TIME
+  I12 SYNC C/N0  44.6 PLI  0.99 f   -600.2 Hz ovl sync 1522 VE/P 0.51 VL/P 0.50 FL 0 nav 1 fr SF2 1 SF3 1 TIME
+  G18 SYNC C/N0  44.4 PLI  0.99 f  +1225.8 Hz ovl sync 1528 VE/P 0.53 VL/P 0.41 FL 0
+  G23 SYNC C/N0  45.2 PLI  0.99 f   +346.4 Hz ovl sync 1528 VE/P 0.55 VL/P 0.52 FL 0
+  C/A G10 VECTOR   C/N0  39.9 PLI  0.90 f  +1561.2 Hz  subframes ok 7 fail 0  EPH  TOW 238281.279
+  C/A G15 VECTOR   C/N0  46.2 PLI  0.97 f   -836.7 Hz  subframes ok 7 fail 0  EPH  TOW 238281.288
+  C/A G18 VECTOR   C/N0  44.2 PLI  0.94 f  +1223.2 Hz  subframes ok 7 fail 0  EPH  TOW 238281.284
+  C/A G23 VECTOR   C/N0  45.6 PLI  0.97 f   +347.9 Hz  subframes ok 7 fail 0  EPH  TOW 238281.286
+  C/A G24 VECTOR   C/N0  39.7 PLI  0.90 f  +2017.4 Hz  subframes ok 6 fail 0  EPH  TOW 238281.276
+  C/A G29 VECTOR   C/N0  45.6 PLI  0.97 f   -759.6 Hz  subframes ok 7 fail 0  EPH  TOW 238281.289
+  PVT (smoothed)[ISB estimated] t 50.9 s: 20.1084904 73.9532968 538.0 m | GPS 6 + NavIC 2, ISB -0.8 m, PDOP 2.27, rms 0.75 m | err E -1.3 N -0.4 U +5.7 m | GPS-only err E -1.8 N -0.9 U +7.2 m
+---- t 52.0 s (wall 65.4 s, x0.80), backlog 0.01 s, ring overflows 0, acq queue 0
+  I10 SYNC C/N0  42.4 PLI  0.98 f    -18.9 Hz ovl sync 1622 VE/P 0.57 VL/P 0.42 FL 0 nav 1 fr SF2 1 SF3 1 TIME
+  I12 SYNC C/N0  44.0 PLI  0.99 f   -598.7 Hz ovl sync 1622 VE/P 0.52 VL/P 0.48 FL 0 nav 1 fr SF2 1 SF3 1 TIME
+  G18 SYNC C/N0  43.9 PLI  0.99 f  +1227.6 Hz ovl sync 1628 VE/P 0.52 VL/P 0.49 FL 0
+  G23 SYNC C/N0  43.6 PLI  0.99 f   +344.4 Hz ovl sync 1628 VE/P 0.56 VL/P 0.54 FL 0
+  C/A G10 VECTOR   C/N0  40.5 PLI  0.89 f  +1552.2 Hz  subframes ok 7 fail 0  EPH  TOW 238282.279
+  C/A G15 VECTOR   C/N0  46.1 PLI  0.97 f   -840.7 Hz  subframes ok 7 fail 0  EPH  TOW 238282.288
+  C/A G18 VECTOR   C/N0  44.5 PLI  0.96 f  +1222.8 Hz  subframes ok 7 fail 0  EPH  TOW 238282.284
+  C/A G23 VECTOR   C/N0  45.8 PLI  0.97 f   +338.0 Hz  subframes ok 7 fail 0  EPH  TOW 238282.286
+  C/A G24 VECTOR   C/N0  39.7 PLI  0.88 f  +2019.8 Hz  subframes ok 6 fail 0  EPH  TOW 238282.276
+  C/A G29 VECTOR   C/N0  46.2 PLI  0.97 f   -756.0 Hz  subframes ok 7 fail 0  EPH  TOW 238282.289
+  PVT (smoothed)[ISB estimated] t 51.9 s: 20.1084933 73.9532956 538.1 m | GPS 6 + NavIC 2, ISB -1.3 m, PDOP 2.27, rms 0.62 m | err E -1.4 N -0.0 U +5.7 m | GPS-only err E -1.8 N -0.5 U +6.9 m
+---- t 53.0 s (wall 65.7 s, x0.81), backlog 0.01 s, ring overflows 0, acq queue 0
+  I10 SYNC C/N0  41.2 PLI  0.98 f    -21.5 Hz ovl sync 1722 VE/P 0.58 VL/P 0.44 FL 0 nav 1 fr SF2 1 SF3 1 TIME
+  I12 SYNC C/N0  45.7 PLI  0.99 f   -599.5 Hz ovl sync 1722 VE/P 0.47 VL/P 0.47 FL 0 nav 1 fr SF2 1 SF3 1 TIME
+  G18 SYNC C/N0  44.7 PLI  0.99 f  +1225.0 Hz ovl sync 1728 VE/P 0.48 VL/P 0.45 FL 0
+  G23 SYNC C/N0  44.0 PLI  0.99 f   +344.0 Hz ovl sync 1728 VE/P 0.50 VL/P 0.53 FL 0
+  C/A G10 VECTOR   C/N0  39.7 PLI  0.89 f  +1547.1 Hz  subframes ok 7 fail 0  EPH  TOW 238283.279
+  C/A G15 VECTOR   C/N0  45.4 PLI  0.97 f   -844.5 Hz  subframes ok 7 fail 0  EPH  TOW 238283.288
+  C/A G18 VECTOR   C/N0  44.2 PLI  0.96 f  +1227.0 Hz  subframes ok 7 fail 0  EPH  TOW 238283.284
+  C/A G23 VECTOR   C/N0  45.0 PLI  0.96 f   +342.2 Hz  subframes ok 7 fail 0  EPH  TOW 238283.286
+  C/A G24 VECTOR   C/N0  39.7 PLI  0.88 f  +2015.6 Hz  subframes ok 6 fail 0  EPH  TOW 238283.276
+  C/A G29 VECTOR   C/N0  46.3 PLI  0.97 f   -763.3 Hz  subframes ok 7 fail 0  EPH  TOW 238283.289
+  PVT (smoothed)[ISB estimated] t 52.9 s: 20.1084965 73.9532946 538.1 m | GPS 6 + NavIC 2, ISB -1.8 m, PDOP 2.27, rms 0.51 m | err E -1.5 N +0.3 U +5.7 m | GPS-only err E -1.9 N -0.0 U +6.6 m
+[  53.72 s] G18 frame: all-zero data (no navigation message broadcast)
+[  53.72 s] G23 frame: all-zero data (no navigation message broadcast)
+[  53.78 s] I10 frame: TOI 38 (corr +1.00) SF2 OK SF3 OK msg 5 | WN 1425 TOW 238266 toec 237600 IODEC 3 health 0 PRN-field 10 |r| 42194 km lat -1.6 lon 129.4
+[  53.78 s] I12 frame: TOI 38 (corr +1.00) SF2 OK SF3 OK msg 0 | WN 1425 TOW 238266 toec 237900 IODEC 7 health 0 PRN-field 12 |r| 42100 km lat -16.9 lon 108.1
+---- t 54.0 s (wall 66.0 s, x0.82), backlog 0.01 s, ring overflows 0, acq queue 0
+  I10 SYNC C/N0  41.6 PLI  0.98 f    -20.6 Hz ovl sync   22 VE/P 0.60 VL/P 0.46 FL 0 nav 2 fr SF2 2 SF3 2 TIME
+  I12 SYNC C/N0  45.4 PLI  0.99 f   -602.5 Hz ovl sync   22 VE/P 0.54 VL/P 0.45 FL 0 nav 2 fr SF2 2 SF3 2 TIME
+  G18 SYNC C/N0  43.7 PLI  0.99 f  +1226.1 Hz ovl sync   28 VE/P 0.50 VL/P 0.45 FL 0 nav 1 fr SF2 1 SF3 1 (null data)
+  G23 SYNC C/N0  43.9 PLI  0.99 f   +345.2 Hz ovl sync   28 VE/P 0.51 VL/P 0.52 FL 0 nav 1 fr SF2 1 SF3 1 (null data)
+  C/A G10 VECTOR   C/N0  41.0 PLI  0.89 f  +1558.7 Hz  subframes ok 8 fail 0  EPH  TOW 238284.279
+  C/A G15 VECTOR   C/N0  46.0 PLI  0.97 f   -849.2 Hz  subframes ok 8 fail 0  EPH  TOW 238284.288
+  C/A G18 VECTOR   C/N0  44.1 PLI  0.96 f  +1231.8 Hz  subframes ok 8 fail 0  EPH  TOW 238284.284
+  C/A G23 VECTOR   C/N0  45.4 PLI  0.96 f   +345.1 Hz  subframes ok 8 fail 0  EPH  TOW 238284.286
+  C/A G24 VECTOR   C/N0  39.4 PLI  0.87 f  +2012.1 Hz  subframes ok 7 fail 0  EPH  TOW 238284.276
+  C/A G29 VECTOR   C/N0  45.6 PLI  0.97 f   -761.8 Hz  subframes ok 8 fail 0  EPH  TOW 238284.289
+  PVT (smoothed)[ISB estimated] t 53.9 s: 20.1084972 73.9532947 535.3 m | GPS 6 + NavIC 2, ISB -1.8 m, PDOP 2.27, rms 0.45 m | err E -1.5 N +0.4 U +2.9 m | GPS-only err E -1.8 N +0.1 U +3.7 m
+  VT  t 53.9 s: GPS 6 + NavIC 2 accepted, ISB -3.11 m, 1-sigma 1.06 m, NIS 1.14, LO d +4.53 m/s | err E -1.47 N +4.33 U +3.56 m
+---- t 55.0 s (wall 66.2 s, x0.83), backlog 0.01 s, ring overflows 0, acq queue 0
+  I10 SYNC C/N0  42.7 PLI  0.98 f    -18.9 Hz ovl sync  122 VE/P 0.49 VL/P 0.45 FL 0 nav 2 fr SF2 2 SF3 2 TIME
+  I12 SYNC C/N0  45.3 PLI  0.99 f   -598.2 Hz ovl sync  122 VE/P 0.47 VL/P 0.51 FL 0 nav 2 fr SF2 2 SF3 2 TIME
+  G18 SYNC C/N0  44.1 PLI  0.99 f  +1227.0 Hz ovl sync  128 VE/P 0.50 VL/P 0.48 FL 0 nav 1 fr SF2 1 SF3 1 (null data)
+  G23 SYNC C/N0  44.3 PLI  0.99 f   +343.5 Hz ovl sync  128 VE/P 0.42 VL/P 0.52 FL 0 nav 1 fr SF2 1 SF3 1 (null data)
+  C/A G10 VECTOR   C/N0  39.9 PLI  0.88 f  +1545.7 Hz  subframes ok 8 fail 0  EPH  TOW 238285.279
+  C/A G15 VECTOR   C/N0  45.9 PLI  0.97 f   -847.0 Hz  subframes ok 8 fail 0  EPH  TOW 238285.288
+  C/A G18 VECTOR   C/N0  44.4 PLI  0.95 f  +1218.7 Hz  subframes ok 8 fail 0  EPH  TOW 238285.284
+  C/A G23 VECTOR   C/N0  45.7 PLI  0.96 f   +346.3 Hz  subframes ok 8 fail 0  EPH  TOW 238285.286
+  C/A G24 VECTOR   C/N0  39.5 PLI  0.87 f  +2014.6 Hz  subframes ok 7 fail 0  EPH  TOW 238285.276
+  C/A G29 VECTOR   C/N0  45.9 PLI  0.97 f   -757.1 Hz  subframes ok 8 fail 0  EPH  TOW 238285.289
+  PVT (smoothed)[ISB estimated] t 54.9 s: 20.1085002 73.9532937 535.5 m | GPS 6 + NavIC 2, ISB -2.0 m, PDOP 2.27, rms 0.38 m | err E -1.6 N +0.7 U +3.1 m | GPS-only err E -1.8 N +0.5 U +3.7 m
+  VT  t 54.9 s: GPS 6 + NavIC 2 accepted, ISB -3.10 m, 1-sigma 0.98 m, NIS 1.22, LO d +4.77 m/s | err E -1.53 N +4.29 U +3.02 m
+---- t 56.0 s (wall 66.5 s, x0.84), backlog 0.01 s, ring overflows 0, acq queue 0
+  I10 SYNC C/N0  42.4 PLI  0.98 f    -20.0 Hz ovl sync  222 VE/P 0.59 VL/P 0.41 FL 0 nav 2 fr SF2 2 SF3 2 TIME
+  I12 SYNC C/N0  46.1 PLI  0.99 f   -600.3 Hz ovl sync  222 VE/P 0.54 VL/P 0.46 FL 0 nav 2 fr SF2 2 SF3 2 TIME
+  G18 SYNC C/N0  44.3 PLI  0.98 f  +1225.2 Hz ovl sync  228 VE/P 0.49 VL/P 0.50 FL 0 nav 1 fr SF2 1 SF3 1 (null data)
+  G23 SYNC C/N0  44.0 PLI  0.98 f   +343.7 Hz ovl sync  228 VE/P 0.48 VL/P 0.50 FL 0 nav 1 fr SF2 1 SF3 1 (null data)
+  C/A G10 VECTOR   C/N0  40.2 PLI  0.89 f  +1539.2 Hz  subframes ok 8 fail 0  EPH  TOW 238286.279
+  C/A G15 VECTOR   C/N0  46.0 PLI  0.97 f   -850.8 Hz  subframes ok 8 fail 0  EPH  TOW 238286.288
+  C/A G18 VECTOR   C/N0  43.3 PLI  0.95 f  +1221.5 Hz  subframes ok 8 fail 0  EPH  TOW 238286.284
+  C/A G23 VECTOR   C/N0  45.4 PLI  0.96 f   +339.2 Hz  subframes ok 8 fail 0  EPH  TOW 238286.286
+  C/A G24 VECTOR   C/N0  38.9 PLI  0.85 f  +2021.9 Hz  subframes ok 7 fail 0  EPH  TOW 238286.276
+  C/A G29 VECTOR   C/N0  46.0 PLI  0.97 f   -765.4 Hz  subframes ok 8 fail 0  EPH  TOW 238286.289
+  PVT (smoothed)[ISB estimated] t 55.9 s: 20.1085025 73.9532931 535.6 m | GPS 6 + NavIC 2, ISB -2.2 m, PDOP 2.27, rms 0.32 m | err E -1.7 N +1.0 U +3.2 m | GPS-only err E -1.8 N +0.8 U +3.6 m
+  VT  t 55.9 s: GPS 6 + NavIC 2 accepted, ISB -2.64 m, 1-sigma 0.91 m, NIS 1.25, LO d +4.64 m/s | err E -1.31 N +4.05 U +2.36 m
+---- t 57.0 s (wall 66.8 s, x0.85), backlog 0.01 s, ring overflows 0, acq queue 0
+  I10 SYNC C/N0  42.0 PLI  0.98 f    -20.5 Hz ovl sync  322 VE/P 0.47 VL/P 0.52 FL 0 nav 2 fr SF2 2 SF3 2 TIME
+  I12 SYNC C/N0  46.5 PLI  0.99 f   -600.1 Hz ovl sync  322 VE/P 0.55 VL/P 0.43 FL 0 nav 2 fr SF2 2 SF3 2 TIME
+  G18 SYNC C/N0  44.1 PLI  0.99 f  +1224.6 Hz ovl sync  328 VE/P 0.49 VL/P 0.47 FL 0 nav 1 fr SF2 1 SF3 1 (null data)
+  G23 SYNC C/N0  44.0 PLI  0.99 f   +343.2 Hz ovl sync  328 VE/P 0.43 VL/P 0.53 FL 0 nav 1 fr SF2 1 SF3 1 (null data)
+  C/A G10 VECTOR   C/N0  39.0 PLI  0.87 f  +1541.1 Hz  subframes ok 8 fail 0  EPH  TOW 238287.279
+  C/A G15 VECTOR   C/N0  46.5 PLI  0.97 f   -846.7 Hz  subframes ok 8 fail 0  EPH  TOW 238287.288
+  C/A G18 VECTOR   C/N0  43.4 PLI  0.95 f  +1216.5 Hz  subframes ok 8 fail 0  EPH  TOW 238287.284
+  C/A G23 VECTOR   C/N0  45.3 PLI  0.96 f   +344.6 Hz  subframes ok 8 fail 0  EPH  TOW 238287.286
+  C/A G24 VECTOR   C/N0  39.0 PLI  0.87 f  +2006.3 Hz  subframes ok 7 fail 0  EPH  TOW 238287.276
+  C/A G29 VECTOR   C/N0  45.9 PLI  0.97 f   -760.5 Hz  subframes ok 8 fail 0  EPH  TOW 238287.289
+  PVT (smoothed)[ISB estimated] t 56.9 s: 20.1085047 73.9532925 535.7 m | GPS 6 + NavIC 2, ISB -2.4 m, PDOP 2.27, rms 0.28 m | err E -1.7 N +1.2 U +3.3 m | GPS-only err E -1.8 N +1.1 U +3.6 m
+  VT  t 56.9 s: GPS 6 + NavIC 2 accepted, ISB -2.55 m, 1-sigma 0.86 m, NIS 1.16, LO d +4.56 m/s | err E -1.20 N +4.10 U +2.15 m
+---- t 58.0 s (wall 67.1 s, x0.86), backlog 0.01 s, ring overflows 0, acq queue 0
+  I10 SYNC C/N0  41.5 PLI  0.98 f    -20.1 Hz ovl sync  422 VE/P 0.51 VL/P 0.44 FL 0 nav 2 fr SF2 2 SF3 2 TIME
+  I12 SYNC C/N0  45.9 PLI  0.99 f   -600.6 Hz ovl sync  422 VE/P 0.52 VL/P 0.54 FL 0 nav 2 fr SF2 2 SF3 2 TIME
+  G18 SYNC C/N0  43.4 PLI  0.99 f  +1228.1 Hz ovl sync  428 VE/P 0.50 VL/P 0.47 FL 0 nav 1 fr SF2 1 SF3 1 (null data)
+  G23 SYNC C/N0  43.3 PLI  0.99 f   +343.2 Hz ovl sync  428 VE/P 0.50 VL/P 0.49 FL 0 nav 1 fr SF2 1 SF3 1 (null data)
+  C/A G10 VECTOR   C/N0  38.6 PLI  0.86 f  +1548.6 Hz  subframes ok 8 fail 0  EPH  TOW 238288.279
+  C/A G15 VECTOR   C/N0  46.3 PLI  0.97 f   -848.3 Hz  subframes ok 8 fail 0  EPH  TOW 238288.288
+  C/A G18 VECTOR   C/N0  43.4 PLI  0.94 f  +1221.6 Hz  subframes ok 8 fail 0  EPH  TOW 238288.284
+  C/A G23 VECTOR   C/N0  45.8 PLI  0.96 f   +343.9 Hz  subframes ok 8 fail 0  EPH  TOW 238288.286
+  C/A G24 VECTOR   C/N0  40.1 PLI  0.88 f  +2009.0 Hz  subframes ok 7 fail 0  EPH  TOW 238288.276
+  C/A G29 VECTOR   C/N0  45.7 PLI  0.97 f   -762.0 Hz  subframes ok 8 fail 0  EPH  TOW 238288.289
+  PVT (smoothed)[ISB estimated] t 57.9 s: 20.1085070 73.9532923 535.6 m | GPS 6 + NavIC 2, ISB -2.4 m, PDOP 2.27, rms 0.24 m | err E -1.7 N +1.5 U +3.2 m | GPS-only err E -1.8 N +1.4 U +3.4 m
+  VT  t 57.9 s: GPS 6 + NavIC 2 accepted, ISB -2.38 m, 1-sigma 0.82 m, NIS 1.11, LO d +4.49 m/s | err E -1.06 N +4.27 U +1.58 m
+---- t 59.0 s (wall 67.4 s, x0.88), backlog 0.01 s, ring overflows 0, acq queue 0
+  I10 SYNC C/N0  42.2 PLI  0.99 f    -20.8 Hz ovl sync  522 VE/P 0.57 VL/P 0.46 FL 0 nav 2 fr SF2 2 SF3 2 TIME
+  I12 SYNC C/N0  44.5 PLI  0.99 f   -600.2 Hz ovl sync  522 VE/P 0.41 VL/P 0.56 FL 0 nav 2 fr SF2 2 SF3 2 TIME
+  G18 SYNC C/N0  43.8 PLI  0.99 f  +1226.8 Hz ovl sync  528 VE/P 0.50 VL/P 0.49 FL 0 nav 1 fr SF2 1 SF3 1 (null data)
+  G23 SYNC C/N0  44.1 PLI  0.99 f   +343.2 Hz ovl sync  528 VE/P 0.59 VL/P 0.48 FL 0 nav 1 fr SF2 1 SF3 1 (null data)
+  C/A G10 VECTOR   C/N0  38.9 PLI  0.85 f  +1543.6 Hz  subframes ok 8 fail 0  EPH  TOW 238289.279
+  C/A G15 VECTOR   C/N0  45.7 PLI  0.97 f   -845.8 Hz  subframes ok 8 fail 0  EPH  TOW 238289.288
+  C/A G18 VECTOR   C/N0  43.3 PLI  0.94 f  +1229.1 Hz  subframes ok 8 fail 0  EPH  TOW 238289.284
+  C/A G23 VECTOR   C/N0  45.4 PLI  0.97 f   +340.2 Hz  subframes ok 8 fail 0  EPH  TOW 238289.286
+  C/A G24 VECTOR   C/N0  38.6 PLI  0.87 f  +2021.4 Hz  subframes ok 7 fail 0  EPH  TOW 238289.276
+  C/A G29 VECTOR   C/N0  46.0 PLI  0.97 f   -770.6 Hz  subframes ok 8 fail 0  EPH  TOW 238289.289
+  PVT (smoothed)[ISB estimated] t 58.9 s: 20.1085091 73.9532923 535.5 m | GPS 6 + NavIC 2, ISB -2.5 m, PDOP 2.27, rms 0.22 m | err E -1.7 N +1.7 U +3.2 m | GPS-only err E -1.8 N +1.7 U +3.3 m
+  VT  t 58.9 s: GPS 6 + NavIC 2 accepted, ISB -2.27 m, 1-sigma 0.78 m, NIS 1.07, LO d +4.51 m/s | err E -0.92 N +4.43 U +1.31 m
+---- t 60.0 s (wall 67.6 s, x0.89), backlog 0.01 s, ring overflows 0, acq queue 0
+  I10 SYNC C/N0  42.5 PLI  0.99 f    -21.1 Hz ovl sync  622 VE/P 0.57 VL/P 0.49 FL 0 nav 2 fr SF2 2 SF3 2 TIME
+  I12 SYNC C/N0  46.5 PLI  0.99 f   -600.9 Hz ovl sync  622 VE/P 0.44 VL/P 0.53 FL 0 nav 2 fr SF2 2 SF3 2 TIME
+  G18 SYNC C/N0  44.5 PLI  0.98 f  +1225.9 Hz ovl sync  628 VE/P 0.53 VL/P 0.47 FL 0 nav 1 fr SF2 1 SF3 1 (null data)
+  G23 SYNC C/N0  45.4 PLI  0.99 f   +343.7 Hz ovl sync  628 VE/P 0.49 VL/P 0.50 FL 0 nav 1 fr SF2 1 SF3 1 (null data)
+  C/A G10 VECTOR   C/N0  38.9 PLI  0.86 f  +1551.7 Hz  subframes ok 9 fail 0  EPH  TOW 238290.279
+  C/A G15 VECTOR   C/N0  46.0 PLI  0.97 f   -847.3 Hz  subframes ok 9 fail 0  EPH  TOW 238290.288
+  C/A G18 VECTOR   C/N0  43.0 PLI  0.94 f  +1223.2 Hz  subframes ok 9 fail 0  EPH  TOW 238290.284
+  C/A G23 VECTOR   C/N0  44.3 PLI  0.96 f   +345.8 Hz  subframes ok 9 fail 0  EPH  TOW 238290.286
+  C/A G24 VECTOR   C/N0  39.5 PLI  0.87 f  +2011.8 Hz  subframes ok 8 fail 0  EPH  TOW 238290.276
+  C/A G29 VECTOR   C/N0  45.1 PLI  0.97 f   -760.4 Hz  subframes ok 9 fail 0  EPH  TOW 238290.289
+  PVT (smoothed)[ISB estimated] t 59.9 s: 20.1085116 73.9532926 535.4 m | GPS 6 + NavIC 2, ISB -2.6 m, PDOP 2.27, rms 0.20 m | err E -1.7 N +2.0 U +3.1 m | GPS-only err E -1.7 N +2.0 U +3.1 m
+  VT  t 59.9 s: GPS 6 + NavIC 2 accepted, ISB -2.14 m, 1-sigma 0.75 m, NIS 1.09, LO d +4.50 m/s | err E -0.77 N +4.52 U +1.07 m
+done: 60.0 s of signal in 67.6 s wall, 378989 channel-epochs
