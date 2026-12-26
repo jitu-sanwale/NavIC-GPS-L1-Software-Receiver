@@ -1,5 +1,6 @@
-# Raw IQ captures (GB each) - kept on disk, not in git
-captures/
+# Raw IQ captures (GB each) - kept on disk, not in git (see data/RAW_IQ_MANIFEST.md);
+# their small metadata files (capture logs, SHA-256 sums, notes) are kept
+captures/*
 *.cs8
 *.bin.iq
 
@@ -36,10 +37,14 @@ paper/sn-article-original.tex
 
 # Manuscript and its figures - kept locally, not published with the code
 paper/
-figures/
 
 # Run outputs are published: keep their logs despite the LaTeX patterns above
 !results/**/*.log
 !results/**/*.out
 !results/*.out
 !results/*.log
+
+# Capture metadata and reference-position data behind the paper (keep despite the patterns above)
+!captures/*.log
+!captures/*.sha256
+!captures/*.txt
