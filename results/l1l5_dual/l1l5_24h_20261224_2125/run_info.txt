@@ -1,0 +1,4 @@
+start 2026-12-24T21:25:01+05:30 dur 86400s; side-peak monitor; LNA powered; splitter; antenna power off both; L1=r7 f77c, L5=r10 78d0, L5 VGA 38
+satellite check at 1800 s: NavIC PRN 10 and 12 tracked on L1 and L5
+exit 0 at 2026-12-24T23:59:07+05:30
+stopped early at 23:59 by request (restart after L5 overflows 23:26-23:52); superseded by the next l1l5_24h run
