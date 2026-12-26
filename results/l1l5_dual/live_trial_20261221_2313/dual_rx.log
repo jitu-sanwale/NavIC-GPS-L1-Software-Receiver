@@ -1,0 +1,6 @@
+L1: l1_rx --fs 8e6 --out results/live_trial_20261221_2313/L1 --live --serial 0000000000000000f77c60dc263868c3 --dur 600 --ref 20.108530031,73.953265728,532.815 --lna 32 --vga 30 --amp --no-vt
+L5: l5_rx --fs 16e6 --log results/live_trial_20261221_2313/L5 --no-display --hackrf --serial 000000000000000078d063dc2b0d4c67 --dur 600 --lna 40 --vga 38 --if 0 --mode both --thr 8
+dual_rx: L1 pid 127910, L5 pid 127911; console logs results/live_trial_20261221_2313/L1/console.log and results/live_trial_20261221_2313/L5/console.log
+dual_rx: L5 ended, exit 0
+dual_rx: L1 ended, exit 0
+dual_rx: L1 exit 0, L5 exit 0; logs in results/live_trial_20261221_2313/L1 and results/live_trial_20261221_2313/L5

@@ -1,0 +1,3 @@
+start 2026-12-25T14:42:20+05:30 dur 34200s; side-peak monitor; LNA powered; splitter; antenna power off both; L1=r7 f77c, L5=r10 78d0, L5 VGA 38
+exit 0 at 2026-12-25T14:46:35+05:30
+stopped by request ~15:0x: L1 combined PVT dead from 69.6 s (NavIC PRN 11 / NVS-02 decoded, |r| 57,000 km, breaks the L1 LS solution); not usable for L1-L5

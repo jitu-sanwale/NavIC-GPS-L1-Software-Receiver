@@ -7,8 +7,8 @@ connected to the same antenna and RF chain.
 
 | Antenna position | Used for runs | Latitude (deg) | Longitude (deg) | Ellipsoidal height (m) | Source |
 |---|---|---|---|---|---|
-| First | up to 17 December 2026 | 20.108493703 | 73.953308936 | 532.373 | CSRS-PPP of 6 December 2026; default `--ref` of `l1_rx` |
-| Second (moved 6.05 m) | from 18 December 2026 | 20.108530031 | 73.953265728 | 532.815 | CSRS-PPP of 18 December 2026 (6-h static, float, ultra-rapid products; 95 % sigma about 3 cm) |
+| First | up to 17 December 2026 | 20.108493703 | 73.953308936 | 532.373 | CSRS-PPP of 6 December 2026 (4-h static, ambiguities fixed; 95 % uncertainty 4.2 cm horizontal, 10.6 cm vertical); default `--ref` of `l1_rx` |
+| Second (moved 6.05 m) | from 18 December 2026 | 20.108530031 | 73.953265728 | 532.815 | CSRS-PPP of 18 December 2026 (6-h static, float solution; uncertainty about 6 cm horizontal, 10 cm vertical) |
 
 Second position in ECEF: X 1656376.536, Y 5758739.272, Z 2179166.302 m. Move from the first to the second
 position: E -4.519, N +4.022, U +0.442 m (`tools/navic_diff_fixedpos.py --move -4.52,4.02,0.44`).

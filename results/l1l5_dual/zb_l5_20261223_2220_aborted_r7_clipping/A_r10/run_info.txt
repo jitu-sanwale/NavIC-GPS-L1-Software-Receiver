@@ -1,0 +1,4 @@
+start_utc,2026-12-23T16:50:00Z
+start_type,cold
+restart_from,
+options,--fs 16e6 --no-display --hackrf --lna 40 --vga 38 --if 0 --mode both --thr 8 --serial 000000000000000078d063dc2b0d4c67 --log results/zb_l5_20261223_2220/A_r10 --dur 31200 

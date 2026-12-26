@@ -1,0 +1,14 @@
+no common epochs
+Traceback (most recent call last):
+  File "/home/jitusanwale/Desktop/NavIC L1-L5 Receiver/tools/merge_l1l5.py", line 75, in <module>
+    main()
+    ~~~~^^
+  File "/home/jitusanwale/Desktop/NavIC L1-L5 Receiver/tools/merge_l1l5.py", line 40, in main
+    subprocess.run([sys.executable, os.path.join(HERE, "navic_diff_fixedpos.py"), os.path.join(a.run, "L1"),
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                    "--prns", a.prns, "--block", str(a.block), "--out", f1], check=True, stdout=subprocess.DEVNULL)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/subprocess.py", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['/usr/bin/python3', '/home/jitusanwale/Desktop/NavIC L1-L5 Receiver/tools/navic_diff_fixedpos.py', 'results/l1l5_11h_20261225_1313/L1', '--prns', '10,12', '--block', '300.0', '--out', 'results/l1l5_11h_20261225_1313/diff_L1.csv']' returned non-zero exit status 1.

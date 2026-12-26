@@ -1,0 +1,4 @@
+start_utc,2026-12-19T14:43:40Z
+start_type,cold
+restart_from,
+options,--hackrf --lna 40 --vga 40 --fs 16e6 --if 0 --mode both --thr 8 --no-display --dur 4980 --log results/l1l5_live_L5_20261219_2013 

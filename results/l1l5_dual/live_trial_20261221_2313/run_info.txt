@@ -1,0 +1,2 @@
+start 2026-12-21T23:13:44+05:30 side-peak monitor (Pocket SDR rule); LNA powered; splitter; antenna power off both; L1=r7 f77c, L5=r10 78d0, L5 VGA 38
+exit 0 at 2026-12-21T23:23:45+05:30
