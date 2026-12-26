@@ -1,0 +1,19 @@
+tag file open error captures/sky_L1_8M_240s_20261217_1720.cs8.tag
+[?25l[K 1970-01-01 00:00:00.0   0.00000000    0.00000000     0.000   0/0 --- BUFF:  0% SRCH:   0,   0 LOCK:   0/   4[K[0m
+  CH RF  SAT   SIG PRN  LOCK(s) C/N0 (dB-Hz)         COFF(ms) DOP(Hz)    ADR(cyc) SYNC  #NAV #ERR #LOL FEC[K[0m
+[2A 1970-01-01 00:00:00.0   0.00000000    0.00000000     0.000   0/0 --- BUFF:  1% SRCH:   4,   4 LOCK:   0/   4[K[0m
+  CH RF  SAT   SIG PRN  LOCK(s) C/N0 (dB-Hz)         COFF(ms) DOP(Hz)    ADR(cyc) SYNC  #NAV #ERR #LOL FEC[K[0m
+[2A 1970-01-01 00:00:00.0   0.00000000    0.00000000     0.000   0/0 --- BUFF:  0% SRCH:   4,   4 LOCK:   0/   4[K[0m
+  CH RF  SAT   SIG PRN  LOCK(s) C/N0 (dB-Hz)         COFF(ms) DOP(Hz)    ADR(cyc) SYNC  #NAV #ERR #LOL FEC[K[0m
+[2A 1970-01-01 00:00:00.0   0.00000000    0.00000000     0.000   0/0 --- BUFF:  0% SRCH:   4,   4 LOCK:   0/   4[K[0m
+  CH RF  SAT   SIG PRN  LOCK(s) C/N0 (dB-Hz)         COFF(ms) DOP(Hz)    ADR(cyc) SYNC  #NAV #ERR #LOL FEC[K[0m
+[2A 1970-01-01 00:00:00.0   0.00000000    0.00000000     0.000   0/0 --- BUFF:  1% SRCH:   4,   4 LOCK:   0/   4[K[0m
+  CH RF  SAT   SIG PRN  LOCK(s) C/N0 (dB-Hz)         COFF(ms) DOP(Hz)    ADR(cyc) SYNC  #NAV #ERR #LOL FEC[K[0m
+[2A 1970-01-01 00:00:00.0   0.00000000    0.00000000     0.000   0/0 --- BUFF:  1% SRCH:   4,   4 LOCK:   0/   4[K[0m
+  CH RF  SAT   SIG PRN  LOCK(s) C/N0 (dB-Hz)         COFF(ms) DOP(Hz)    ADR(cyc) SYNC  #NAV #ERR #LOL FEC[K[0m
+[2A 1970-01-01 00:00:00.0   0.00000000    0.00000000     0.000   0/0 --- BUFF:  0% SRCH:   4,   4 LOCK:   0/   4[K[0m
+  CH RF  SAT   SIG PRN  LOCK(s) C/N0 (dB-Hz)         COFF(ms) DOP(Hz)    ADR(cyc) SYNC  #NAV #ERR #LOL FEC[K[0m
+[2A 1970-01-01 00:00:00.0   0.00000000    0.00000000     0.000   0/0 --- BUFF:  0% SRCH:   4,   4 LOCK:   0/   4[K[0m
+  CH RF  SAT   SIG PRN  LOCK(s) C/N0 (dB-Hz)         COFF(ms) DOP(Hz)    ADR(cyc) SYNC  #NAV #ERR #LOL FEC[K[0m
+  TIME(s) = 69.997
+[?25h

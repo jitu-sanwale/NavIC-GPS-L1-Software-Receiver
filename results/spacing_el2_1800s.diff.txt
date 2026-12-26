@@ -1,0 +1,7 @@
+run results/spacing_el2_1800s  move E,N,U = [0.0, 0.0, 0.0]  epochs 1670 (0.46 h)
+  post-fit  I10-I12: mean -5.86 m  sd 3.42
+  fixed-pos I10-I12: mean -5.28 m  sd 4.41  median -4.81
+  300-s means (fixed-pos): -1.9 +1.0 -3.3 -8.4 -10.4 -7.8
+  spread of block means 11.4 m; el I10 24.2->24.1, I12 44.6->44.3 deg
+  (no console.log: ephemeris switch test skipped)
+  ephemeris switches with 120-s windows either side: 0

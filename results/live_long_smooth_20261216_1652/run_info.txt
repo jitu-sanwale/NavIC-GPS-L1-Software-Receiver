@@ -1,0 +1,1 @@
+start 2026-12-16T16:52:55+05:30 cmd: l1_rx --live --lna 32 --vga 30 --amp --no-vt --dur 15660 --out results/live_long_smooth_20261216_1652

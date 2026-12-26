@@ -1,6 +1,5 @@
-# Raw IQ captures (GB each) and run outputs - kept on disk, not in git
+# Raw IQ captures (GB each) - kept on disk, not in git
 captures/
-results/
 *.cs8
 *.bin.iq
 
@@ -38,3 +37,9 @@ paper/sn-article-original.tex
 # Manuscript and its figures - kept locally, not published with the code
 paper/
 figures/
+
+# Run outputs are published: keep their logs despite the LaTeX patterns above
+!results/**/*.log
+!results/**/*.out
+!results/*.out
+!results/*.log

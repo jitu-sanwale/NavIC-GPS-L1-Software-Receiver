@@ -1,0 +1,13 @@
+acq navic PRN12: metric 49.1 snr 23.3 dB dopp -570 code start sample 10933
+  t=  5.0s f= -575.87 Hz |P|=  232955 ang=+174.8 [49s]
+  t= 10.0s f= -573.71 Hz |P|=  209246 ang=  +4.5 [95s]
+  t= 15.0s f= -574.40 Hz |P|=  217570 ang=-178.2 [141s]
+  t= 20.0s f= -571.15 Hz |P|=    9540 ang=-154.6 [184s]
+  t= 25.0s f= -562.72 Hz |P|=   11768 ang= -26.7 [230s]
+  t= 30.0s f= -609.16 Hz |P|=    9977 ang= -79.0 [274s]
+  t= 35.0s f= -580.18 Hz |P|=   13173 ang= +25.0 [320s]
+  t= 40.0s f= -619.69 Hz |P|=   10263 ang= -70.0 [361s]
+  t= 45.0s f= -693.76 Hz |P|=    9916 ang= -63.1 [403s]
+  t= 50.0s f= -681.97 Hz |P|=    6025 ang=-150.5 [448s]
+  t= 55.0s f= -685.96 Hz |P|=    2099 ang= -88.1 [494s]
+saved results/sky_b_navic12.npz: 5999 epochs in 536s

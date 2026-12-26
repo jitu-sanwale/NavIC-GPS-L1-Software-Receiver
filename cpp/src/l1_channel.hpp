@@ -90,7 +90,8 @@ public:
     bool takeDisc(double& d) { if (nD_ == 0) return false; d = sumD_ / nD_; sumD_ = 0; nD_ = 0; return true; }
     void enterVT() { vt = true; vtCodeFreq = codeFreq; sumD_ = 0; nD_ = 0; }
     void leaveVT() { vt = false; codeNco_ = CHIP_RATE * (1 + carrFreq / F_L1) - codeFreq; oldCodeErr_ = 0; }
-    static constexpr double DISC_SCALE = (1.0 - 3.0 * L1_EL) / 3.0;   // chips per unit (|E|-|L|)/(|E|+|L|), BOC(1,1)
+    static constexpr double DISC_SCALE_REF = (1.0 - 3.0 * L1_EL) / 3.0;   // chips per unit (|E|-|L|)/(|E|+|L|), BOC(1,1), +-1/8 chip
+    static inline double DISC_SCALE = DISC_SCALE_REF;                     // for the spacing in use (set by l1_rx --el)
     bool aidedFromCa = false;        // GPS L1C started from the C/A transmit time
     int expectedOvl0 = -1;           // overlay chip expected at epoch 0 (aided start)
     double aidedTow0 = -1;           // GPS TOW at epoch 0 from the C/A channel (aided start); set as time once the overlay matches
@@ -166,7 +167,8 @@ public:
         }
         // code loop (carrier aided)
         const double aE = std::abs(E), aL = std::abs(L);
-        const double cerr = (aE + aL > 0) ? (aE - aL) / (aE + aL) : 0.0;
+        // normalized to the +-1/8-chip slope, so that the loop bandwidth does not depend on the spacing
+        const double cerr = (aE + aL > 0) ? (aE - aL) / (aE + aL) * (DISC_SCALE / DISC_SCALE_REF) : 0.0;
         if (vt) {                                         // vector mode: the navigation filter drives the code NCO
             sumD_ += cerr; ++nD_;
             codeFreq = vtCodeFreq;

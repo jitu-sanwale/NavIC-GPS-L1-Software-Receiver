@@ -145,6 +145,8 @@ int main(int argc, char** argv) {
         else if (a == "--no-ca") useCa = false;
         else if (a == "--smooth") smoothS = std::stod(nx());
         else if (a == "--no-vt") vtOn = false;
+        else if (a == "--el") { navic::g_l1El8 = std::stoi(nx()); L1Channel::DISC_SCALE = (1.0 - 3.0 * navic::g_l1El8 / 8.0) / 3.0; }   // E/L spacing in 1/8 chip (1 or 2)
+        else if (a == "--thr") { const std::string v = nx(); l1::g_thrMode = v == "scalar" ? 1 : v == "vector" ? 2 : 0; }   // matched thresholds
         else if (a == "--dll-bw") g_l1DllBw = std::stod(nx());        // NavIC L1 / L1C DLL bandwidth (Hz), default 0.25
         else if (a == "--ca-dll-bw") l1::g_caDllBw = std::stod(nx());  // C/A DLL bandwidth (Hz), default 0.25
         else if (a == "--obs") obsEvery = std::stod(nx());
@@ -491,7 +493,7 @@ int main(int argc, char** argv) {
                     const int key = 2000 + kv.first;
                     double t, a;
                     if (!navicOk(c, ns) || !c.transmitTime(n, t) || !c.carrierCycles(n, a)) { if (c.sys == L1Sys::NAVIC) sm[key].init = false; continue; }
-                    Cand cd{key, PvtMeas(), C_LIGHT * (tS - t), a, c.cn0 >= 30.0};
+                    Cand cd{key, PvtMeas(), C_LIGHT * (tS - t), a, l1::g_thrMode == 2 ? (c.cn0 >= 28.0 && c.pli >= 0.3) : c.cn0 >= 30.0};
                     cd.m.sys = 1; cd.m.prn = c.prn; cd.m.neph = &ns.eph; cd.m.cn0 = c.cn0;
                     cands.push_back(cd);
                 }
@@ -651,7 +653,7 @@ int main(int argc, char** argv) {
                             L1Channel& cc = *kv.second;
                             const NavState& ns = nav[kv.first];
                             if (cc.sys != L1Sys::NAVIC || cc.state == L1State::LOST) continue;
-                            const bool ok = navicOk(cc, ns) && cc.cn0 >= 28.0 && cc.pli >= 0.3;
+                            const bool ok = navicOk(cc, ns) && (l1::g_thrMode == 1 ? cc.cn0 >= 30.0 : (cc.cn0 >= 28.0 && cc.pli >= 0.3));
                             if (!ok && !cc.vt) continue;
                             bool isVt = cc.vt;
                             addMeas(2000 + kv.first, 1, cc.prn, ok, isVt, &cc, L1Channel::DISC_SCALE, nullptr, &ns.eph);

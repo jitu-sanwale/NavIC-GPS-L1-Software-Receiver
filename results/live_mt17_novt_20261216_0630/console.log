@@ -1,0 +1,2004 @@
+NavIC-GPS time offset preloaded: A0 +8.731 ns, A1 +2.665e-15, tug 259200, WNug 1425 -> ISB -2.62 m
+HackRF One: tuned to 1575.420000 MHz (carrier 1575.420 MHz at IF 0 MHz), fs 8.000 MHz, LNA 32 dB, VGA 30 dB, amp on, antenna power off
+l1_rx: HackRF One live, fs 8.000 MHz, NavIC PRNs 14, GPS L1C PRNs 32, 2 acquisition thread(s)
+HackRF USB thread priority raised (time critical)
+[   4.76 s] C/A G01 acquired: 14.0 dB, Doppler -99 Hz
+[   4.76 s] C/A G02 acquired: 14.1 dB, Doppler -1322 Hz
+[   4.76 s] C/A G03 acquired: 10.6 dB, Doppler +3087 Hz
+[   4.76 s] C/A G04 acquired: 7.5 dB, Doppler +1417 Hz
+[   4.76 s] C/A G10 acquired: 11.0 dB, Doppler -2811 Hz
+[   4.76 s] C/A G16 acquired: 10.8 dB, Doppler +3277 Hz
+[   4.76 s] C/A G26 acquired: 13.7 dB, Doppler +1474 Hz
+[   4.76 s] C/A G28 acquired: 11.9 dB, Doppler -2815 Hz
+[   4.76 s] C/A G31 acquired: 15.7 dB, Doppler -1553 Hz
+[   4.78 s] I02 not found (metric 1.4, SNR 10.2 dB, snapshot 0.02 s)
+[   4.78 s] I01 not found (metric 1.7, SNR 10.3 dB, snapshot 0.02 s)
+[   8.90 s] I03 not found (metric 1.3, SNR 10.5 dB, snapshot 0.04 s)
+[   8.92 s] I04 not found (metric 1.3, SNR 9.9 dB, snapshot 0.04 s)
+[  10.42 s] G31 L1C started from C/A time (TOW 262872.010 s, Doppler -1567 Hz, expected overlay chip 1)
+[  10.44 s] G01 L1C started from C/A time (TOW 262872.020 s, Doppler -110 Hz, expected overlay chip 2)
+[  10.44 s] G02 L1C started from C/A time (TOW 262872.020 s, Doppler -1337 Hz, expected overlay chip 2)
+[  10.44 s] G03 L1C started from C/A time (TOW 262872.020 s, Doppler +3101 Hz, expected overlay chip 2)
+[  10.44 s] G04 L1C started from C/A time (TOW 262872.010 s, Doppler +1450 Hz, expected overlay chip 1)
+[  10.44 s] G10 L1C started from C/A time (TOW 262872.010 s, Doppler -2826 Hz, expected overlay chip 1)
+[  10.44 s] G16 L1C started from C/A time (TOW 262872.020 s, Doppler +3276 Hz, expected overlay chip 2)
+[  10.44 s] G26 L1C started from C/A time (TOW 262872.020 s, Doppler +1470 Hz, expected overlay chip 2)
+[  10.44 s] G28 L1C started from C/A time (TOW 262872.020 s, Doppler -2815 Hz, expected overlay chip 2)
+[  12.10 s] I06 not found (metric 1.6, SNR 10.1 dB, snapshot 4.76 s)
+[  12.18 s] I05 not found (metric 1.3, SNR 9.9 dB, snapshot 4.76 s)
+[  15.22 s] I07 not found (metric 1.5, SNR 10.1 dB, snapshot 8.88 s)
+[  15.42 s] I08 not found (metric 1.5, SNR 10.1 dB, snapshot 8.90 s)
+[  16.44 s] G10 lost (no L1C signal: retry in 10 min)
+[  16.44 s] G31 lost (no L1C signal: retry in 10 min)
+  G01 overlay sync: chip at epoch 0 = 2, expected from C/A time 2 -> MATCH
+  G04 overlay sync: chip at epoch 0 = 1, expected from C/A time 1 -> MATCH
+  G28 overlay sync: chip at epoch 0 = 2, expected from C/A time 2 -> MATCH
+[  16.46 s] G02 lost (no L1C signal: retry in 10 min)
+[  16.46 s] G03 lost (no L1C signal: retry in 10 min)
+[  16.46 s] G16 lost (no L1C signal: retry in 10 min)
+[  16.46 s] G26 lost (no L1C signal: retry in 10 min)
+[  16.52 s] C/A G04 lost
+[  18.24 s] I09 not found (metric 1.4, SNR 10.2 dB, snapshot 12.08 s)
+[  18.48 s] acquired I10: Doppler     +0 Hz, metric 11.7, SNR 19.1 dB, start 14.28 s
+[  21.26 s] I11 not found (metric 1.3, SNR 10.0 dB, snapshot 15.20 s)
+[  21.54 s] acquired I12: Doppler   +600 Hz, metric 25.4, SNR 23.0 dB, start 17.34 s
+[  24.42 s] I13 not found (metric 1.3, SNR 10.0 dB, snapshot 18.22 s)
+[  24.58 s] I14 not found (metric 1.4, SNR 10.5 dB, snapshot 18.46 s)
+[  28.10 s] I01 not found (metric 1.3, SNR 10.1 dB, snapshot 24.76 s)
+[  28.14 s] I02 not found (metric 1.1, SNR 9.8 dB, snapshot 24.76 s)
+[  32.00 s] I03 not found (metric 1.4, SNR 10.2 dB, snapshot 28.88 s)
+[  32.00 s] I04 not found (metric 1.4, SNR 10.4 dB, snapshot 28.90 s)
+[  34.42 s] C/A G31 ephemeris: week 2449 IODE 30 toe 266384 health 0 sqrtA 5153.686 e 0.01116
+[  34.44 s] C/A G01 ephemeris: week 2449 IODE 220 toe 266400 health 0 sqrtA 5153.729 e 0.00239
+[  34.44 s] C/A G02 ephemeris: week 2449 IODE 39 toe 266400 health 0 sqrtA 5153.679 e 0.01747
+[  34.44 s] C/A G03 ephemeris: week 2449 IODE 29 toe 266400 health 0 sqrtA 5153.692 e 0.00684
+[  34.44 s] C/A G10 ephemeris: week 2449 IODE 0 toe 266384 health 0 sqrtA 5153.650 e 0.01181
+[  34.44 s] C/A G16 ephemeris: week 2449 IODE 52 toe 266400 health 0 sqrtA 5153.780 e 0.01565
+[  34.44 s] C/A G26 ephemeris: week 2449 IODE 112 toe 266400 health 0 sqrtA 5153.651 e 0.01191
+[  34.44 s] C/A G28 ephemeris: week 2449 IODE 88 toe 266400 health 0 sqrtA 5153.725 e 0.00049
+[  35.30 s] I06 not found (metric 1.6, SNR 10.5 dB, snapshot 32.08 s)
+[  35.64 s] I05 not found (metric 1.4, SNR 9.9 dB, snapshot 32.16 s)
+[  39.10 s] I07 not found (metric 1.3, SNR 10.0 dB, snapshot 35.20 s)
+[  39.34 s] I08 not found (metric 1.5, SNR 9.8 dB, snapshot 35.40 s)
+[  40.74 s] I09 not found (metric 1.7, SNR 10.9 dB, snapshot 38.22 s)
+[  42.88 s] I11 not found (metric 1.6, SNR 10.1 dB, snapshot 41.26 s)
+[  46.44 s] G01 frame: all-zero data (no navigation message broadcast)
+[  46.44 s] G04 frame: all-zero data (no navigation message broadcast)
+[  46.44 s] G28 frame: all-zero data (no navigation message broadcast)
+[  46.50 s] I10 frame: TOI 206 (corr +1.00) SF2 OK SF3 OK msg 0 | WN 1425 TOW 262890 toec 259200 IODEC 0 health 0 PRN-field 10 |r| 42136 km lat -0.2 lon 129.4
+[  46.50 s] I12 frame: TOI 206 (corr +1.00) SF2 OK SF3 OK msg 8 | WN 1425 TOW 262890 toec 262200 IODEC 6 health 0 PRN-field 12 |r| 42219 km lat -19.3 lon 115.9
+[  46.70 s] I13 not found (metric 1.7, SNR 10.2 dB, snapshot 44.40 s)
+[  46.90 s] I14 not found (metric 1.2, SNR 10.0 dB, snapshot 44.56 s)
+[  50.40 s] I01 not found (metric 1.3, SNR 9.8 dB, snapshot 48.08 s)
+[  50.52 s] I02 not found (metric 1.3, SNR 9.8 dB, snapshot 48.12 s)
+[  54.32 s] I04 not found (metric 1.5, SNR 10.1 dB, snapshot 51.98 s)
+[  54.36 s] I03 not found (metric 1.4, SNR 10.4 dB, snapshot 51.98 s)
+[  56.40 s] receiver time re-anchored by -6.956399 ms
+[  57.54 s] I06 not found (metric 1.9, SNR 10.5 dB, snapshot 55.28 s)
+[  57.90 s] I05 not found (metric 1.6, SNR 10.3 dB, snapshot 55.62 s)
+---- t 60.0 s (wall 60.0 s, x1.00), backlog 0.01 s, ring overflows 0, HackRF drops 0, acq queue 0
+  I10 SYNC C/N0  41.7 PLI  0.98 f    +15.3 Hz ovl sync 1351 VE/P 0.50 VL/P 0.47 FL 0 nav 1 fr SF2 1 SF3 1 TIME
+  I12 SYNC C/N0  45.8 PLI  0.99 f   +580.7 Hz ovl sync 1351 VE/P 0.48 VL/P 0.51 FL 0 nav 1 fr SF2 1 SF3 1 TIME
+  G01 SYNC C/N0  45.9 PLI  0.99 f   -135.9 Hz ovl sync 1357 VE/P 0.50 VL/P 0.41 FL 0 nav 1 fr SF2 1 SF3 1 (null data)
+  G04 SYNC C/N0  35.8 PLI  0.94 f  +1460.1 Hz ovl sync 1356 VE/P 0.66 VL/P 0.35 FL 0 nav 1 fr SF2 1 SF3 1 (null data)
+  G28 SYNC C/N0  41.5 PLI  0.98 f  -2820.9 Hz ovl sync 1357 VE/P 0.50 VL/P 0.41 FL 0 nav 1 fr SF2 1 SF3 1 (null data)
+  C/A G01 NAV      C/N0  46.3 PLI  0.97 f   -136.3 Hz  subframes ok 9 fail 0  EPH  TOW 262921.576
+  C/A G02 NAV      C/N0  43.8 PLI  0.95 f  -1356.0 Hz  subframes ok 9 fail 0  EPH  TOW 262921.574
+  C/A G03 NAV      C/N0  41.0 PLI  0.91 f  +3089.3 Hz  subframes ok 9 fail 0  EPH  TOW 262921.573
+  C/A G10 NAV      C/N0  40.8 PLI  0.91 f  -2828.0 Hz  subframes ok 9 fail 0  EPH  TOW 262921.570
+  C/A G16 NAV      C/N0  41.5 PLI  0.91 f  +3277.9 Hz  subframes ok 9 fail 0  EPH  TOW 262921.572
+  C/A G26 NAV      C/N0  44.6 PLI  0.96 f  +1444.3 Hz  subframes ok 9 fail 0  EPH  TOW 262921.578
+  C/A G28 NAV      C/N0  42.4 PLI  0.92 f  -2823.5 Hz  subframes ok 9 fail 0  EPH  TOW 262921.574
+  C/A G31 NAV      C/N0  46.2 PLI  0.97 f  -1584.2 Hz  subframes ok 9 fail 0  EPH  TOW 262921.581
+  PVT (smoothed)[ISB broadcast] t 59.9 s: 20.1085041 73.9533013 535.6 m | GPS 8 + NavIC 2, ISB -2.6 m, PDOP 2.21, rms 1.39 m | err E -0.8 N +1.2 U +3.2 m | GPS-only err E +0.3 N +0.6 U -0.3 m
+[  61.34 s] I07 not found (metric 1.5, SNR 9.9 dB, snapshot 59.08 s)
+[  61.72 s] I08 not found (metric 1.5, SNR 10.0 dB, snapshot 59.32 s)
+[  63.08 s] I09 not found (metric 1.5, SNR 10.2 dB, snapshot 60.72 s)
+[  64.44 s] G01 frame: all-zero data (no navigation message broadcast)
+[  64.44 s] G04 frame: all-zero data (no navigation message broadcast)
+[  64.44 s] G28 frame: all-zero data (no navigation message broadcast)
+[  64.50 s] I10 frame: TOI 207 (corr +1.00) SF2 OK SF3 OK msg 0 | WN 1425 TOW 262908 toec 259200 IODEC 0 health 0 PRN-field 10 |r| 42136 km lat -0.2 lon 129.4
+[  64.50 s] I12 frame: TOI 207 (corr +1.00) SF2 OK SF3 OK msg 10 | WN 1425 TOW 262908 toec 262200 IODEC 6 health 0 PRN-field 12 |r| 42219 km lat -19.2 lon 115.9
+[  64.56 s] I11 not found (metric 1.4, SNR 10.2 dB, snapshot 62.86 s)
+[  69.58 s] I13 not found (metric 1.2, SNR 10.0 dB, snapshot 66.68 s)
+[  69.78 s] I14 not found (metric 1.3, SNR 9.8 dB, snapshot 66.88 s)
+[  72.74 s] I01 not found (metric 1.4, SNR 9.9 dB, snapshot 70.38 s)
+[  72.82 s] I02 not found (metric 1.7, SNR 10.3 dB, snapshot 70.52 s)
+[  76.74 s] I03 not found (metric 1.6, SNR 10.8 dB, snapshot 74.34 s)
+[  76.76 s] I04 not found (metric 1.3, SNR 10.4 dB, snapshot 74.30 s)
+[  79.76 s] I06 not found (metric 1.7, SNR 10.1 dB, snapshot 77.52 s)
+[  80.04 s] I05 not found (metric 1.5, SNR 10.4 dB, snapshot 77.88 s)
+[  82.44 s] G01 frame: all-zero data (no navigation message broadcast)
+[  82.44 s] G04 frame: all-zero data (no navigation message broadcast)
+[  82.44 s] G28 frame: all-zero data (no navigation message broadcast)
+[  82.50 s] I10 frame: TOI 208 (corr +1.00) SF2 OK SF3 OK msg 6 | WN 1425 TOW 262926 toec 259200 IODEC 0 health 0 PRN-field 10 |r| 42136 km lat -0.2 lon 129.4
+[  82.50 s] I12 frame: TOI 208 (corr +1.00) SF2 OK SF3 OK msg 0 | WN 1425 TOW 262926 toec 262200 IODEC 6 health 0 PRN-field 12 |r| 42219 km lat -19.2 lon 115.9
+[  83.74 s] I07 not found (metric 1.6, SNR 10.1 dB, snapshot 81.32 s)
+[  84.26 s] I08 not found (metric 1.4, SNR 9.8 dB, snapshot 81.70 s)
+[  85.90 s] I09 not found (metric 1.6, SNR 10.6 dB, snapshot 83.06 s)
+[  86.64 s] I11 not found (metric 1.4, SNR 10.3 dB, snapshot 84.54 s)
+[  91.80 s] I13 not found (metric 1.4, SNR 10.0 dB, snapshot 89.56 s)
+[  92.06 s] I14 not found (metric 1.3, SNR 10.1 dB, snapshot 89.76 s)
+[  95.12 s] I02 not found (metric 1.3, SNR 9.6 dB, snapshot 92.80 s)
+[  95.14 s] I01 not found (metric 1.3, SNR 10.0 dB, snapshot 92.72 s)
+[  99.14 s] I04 not found (metric 1.2, SNR 9.8 dB, snapshot 96.74 s)
+[  99.18 s] I03 not found (metric 1.4, SNR 10.1 dB, snapshot 96.72 s)
+[ 100.44 s] G01 frame: all-zero data (no navigation message broadcast)
+[ 100.44 s] G04 frame: all-zero data (no navigation message broadcast)
+[ 100.44 s] G28 frame: all-zero data (no navigation message broadcast)
+[ 100.50 s] I10 frame: TOI 209 (corr +1.00) SF2 OK SF3 OK msg 51 | WN 1425 TOW 262944 toec 259200 IODEC 0 health 0 PRN-field 10 |r| 42136 km lat -0.2 lon 129.4
+[ 100.50 s] I12 frame: TOI 209 (corr +1.00) SF2 OK SF3 OK msg 0 | WN 1425 TOW 262944 toec 262200 IODEC 6 health 0 PRN-field 12 |r| 42219 km lat -19.2 lon 115.9
+[ 102.96 s] I06 not found (metric 1.2, SNR 10.4 dB, snapshot 99.74 s)
+[ 103.26 s] I05 not found (metric 1.4, SNR 10.3 dB, snapshot 100.02 s)
+[ 105.96 s] I07 not found (metric 1.3, SNR 9.7 dB, snapshot 103.72 s)
+[ 106.80 s] I08 not found (metric 1.5, SNR 10.2 dB, snapshot 104.24 s)
+[ 108.30 s] I09 not found (metric 1.8, SNR 11.1 dB, snapshot 105.88 s)
+[ 108.90 s] I11 not found (metric 1.4, SNR 10.5 dB, snapshot 106.62 s)
+[ 114.00 s] I13 not found (metric 1.7, SNR 10.6 dB, snapshot 111.78 s)
+[ 114.32 s] I14 not found (metric 1.3, SNR 10.0 dB, snapshot 112.04 s)
+[ 117.48 s] I02 not found (metric 1.2, SNR 9.7 dB, snapshot 115.10 s)
+[ 117.54 s] I01 not found (metric 1.4, SNR 9.9 dB, snapshot 115.12 s)
+[ 118.44 s] G01 frame: all-zero data (no navigation message broadcast)
+[ 118.44 s] G04 frame: all-zero data (no navigation message broadcast)
+[ 118.44 s] G28 frame: all-zero data (no navigation message broadcast)
+[ 118.50 s] I10 frame: TOI 210 (corr +1.00) SF2 OK SF3 OK msg 5 | WN 1425 TOW 262962 toec 259200 IODEC 0 health 0 PRN-field 10 |r| 42136 km lat -0.2 lon 129.4
+[ 118.50 s] I12 frame: TOI 210 (corr +1.00) SF2 OK SF3 OK msg 0 | WN 1425 TOW 262962 toec 262200 IODEC 6 health 0 PRN-field 12 |r| 42219 km lat -19.1 lon 115.9
+---- t 120.0 s (wall 120.0 s, x1.00), backlog 0.01 s, ring overflows 0, HackRF drops 0, acq queue 0
+  I10 SYNC C/N0  41.4 PLI  0.98 f    +10.9 Hz ovl sync  151 VE/P 0.54 VL/P 0.59 FL 0 nav 5 fr SF2 5 SF3 5 TIME
+  I12 SYNC C/N0  47.0 PLI  0.99 f   +584.8 Hz ovl sync  151 VE/P 0.47 VL/P 0.49 FL 0 nav 5 fr SF2 5 SF3 5 TIME
+  G01 SYNC C/N0  43.7 PLI  0.99 f   -172.2 Hz ovl sync  157 VE/P 0.46 VL/P 0.50 FL 0 nav 5 fr SF2 5 SF3 5 (null data)
+  G04 SYNC C/N0  34.2 PLI  0.92 f  +1462.8 Hz ovl sync  156 VE/P 0.66 VL/P 0.56 FL 0 nav 5 fr SF2 5 SF3 5 (null data)
+  G28 SYNC C/N0  43.3 PLI  0.98 f  -2833.6 Hz ovl sync  157 VE/P 0.38 VL/P 0.47 FL 0 nav 5 fr SF2 5 SF3 5 (null data)
+  C/A G01 NAV      C/N0  44.8 PLI  0.96 f   -173.5 Hz  subframes ok 19 fail 0  EPH  TOW 262981.576
+  C/A G02 NAV      C/N0  43.3 PLI  0.95 f  -1366.1 Hz  subframes ok 19 fail 0  EPH  TOW 262981.574
+  C/A G03 NAV      C/N0  42.7 PLI  0.93 f  +3071.5 Hz  subframes ok 19 fail 0  EPH  TOW 262981.573
+  C/A G10 NAV      C/N0  42.0 PLI  0.92 f  -2852.1 Hz  subframes ok 19 fail 0  EPH  TOW 262981.570
+  C/A G16 NAV      C/N0  41.7 PLI  0.92 f  +3259.8 Hz  subframes ok 19 fail 0  EPH  TOW 262981.572
+  C/A G26 NAV      C/N0  44.9 PLI  0.96 f  +1402.6 Hz  subframes ok 19 fail 0  EPH  TOW 262981.578
+  C/A G28 NAV      C/N0  43.1 PLI  0.95 f  -2830.1 Hz  subframes ok 19 fail 0  EPH  TOW 262981.574
+  C/A G31 NAV      C/N0  44.9 PLI  0.97 f  -1604.5 Hz  subframes ok 19 fail 0  EPH  TOW 262981.581
+  PVT (smoothed)[ISB broadcast] t 119.9 s: 20.1085024 73.9533039 539.2 m | GPS 8 + NavIC 2, ISB -2.6 m, PDOP 2.22, rms 1.01 m | err E -0.5 N +1.0 U +6.8 m | GPS-only err E +0.2 N +0.5 U +4.6 m
+[ 121.54 s] I04 not found (metric 1.4, SNR 10.0 dB, snapshot 119.12 s)
+[ 121.54 s] I03 not found (metric 1.5, SNR 10.1 dB, snapshot 119.16 s)
+[ 125.16 s] I06 not found (metric 1.5, SNR 10.2 dB, snapshot 122.94 s)
+[ 125.50 s] I05 not found (metric 1.5, SNR 10.7 dB, snapshot 123.24 s)
+[ 127.96 s] I07 not found (metric 1.7, SNR 10.4 dB, snapshot 125.94 s)
+[ 129.02 s] I08 not found (metric 1.3, SNR 10.0 dB, snapshot 126.78 s)
+[ 130.86 s] I09 not found (metric 1.6, SNR 10.8 dB, snapshot 128.28 s)
+[ 131.26 s] I11 not found (metric 1.3, SNR 9.8 dB, snapshot 128.88 s)
+[ 136.44 s] G01 frame: all-zero data (no navigation message broadcast)
+[ 136.44 s] G04 frame: all-zero data (no navigation message broadcast)
+[ 136.44 s] G28 frame: all-zero data (no navigation message broadcast)
+[ 136.50 s] I10 frame: TOI 211 (corr +1.00) SF2 OK SF3 OK msg 5 | WN 1425 TOW 262980 toec 259200 IODEC 0 health 0 PRN-field 10 |r| 42136 km lat -0.2 lon 129.4
+[ 136.50 s] I12 frame: TOI 211 (corr +1.00) SF2 OK SF3 OK msg 51 | WN 1425 TOW 262980 toec 262200 IODEC 6 health 0 PRN-field 12 |r| 42219 km lat -19.1 lon 115.9
+[ 136.52 s] I13 not found (metric 1.3, SNR 9.7 dB, snapshot 133.98 s)
+[ 136.88 s] I14 not found (metric 1.4, SNR 10.1 dB, snapshot 134.30 s)
+[ 139.84 s] I02 not found (metric 1.3, SNR 9.9 dB, snapshot 137.48 s)
+[ 139.86 s] I01 not found (metric 1.7, SNR 10.3 dB, snapshot 137.54 s)
+[ 143.96 s] I03 not found (metric 1.4, SNR 9.6 dB, snapshot 141.54 s)
+[ 143.98 s] I04 not found (metric 1.5, SNR 10.3 dB, snapshot 141.54 s)
+[ 147.34 s] I06 not found (metric 1.8, SNR 10.4 dB, snapshot 145.14 s)
+[ 147.64 s] I05 not found (metric 1.4, SNR 10.1 dB, snapshot 145.48 s)
+[ 149.82 s] I07 not found (metric 1.6, SNR 10.0 dB, snapshot 147.94 s)
+[ 150.86 s] I08 not found (metric 1.2, SNR 10.1 dB, snapshot 149.00 s)
+[ 152.98 s] I09 not found (metric 1.3, SNR 9.8 dB, snapshot 150.84 s)
+[ 153.42 s] I11 not found (metric 1.3, SNR 10.0 dB, snapshot 151.24 s)
+[ 154.44 s] G01 frame: all-zero data (no navigation message broadcast)
+[ 154.44 s] G04 frame: all-zero data (no navigation message broadcast)
+[ 154.44 s] G28 frame: all-zero data (no navigation message broadcast)
+[ 154.50 s] I10 frame: TOI 212 (corr +1.00) SF2 OK SF3 OK msg 5 | WN 1425 TOW 262998 toec 259200 IODEC 0 health 0 PRN-field 10 |r| 42136 km lat -0.2 lon 129.4
+[ 154.50 s] I12 frame: TOI 212 (corr +1.00) SF2 OK SF3 OK msg 0 | WN 1425 TOW 262998 toec 262200 IODEC 6 health 0 PRN-field 12 |r| 42219 km lat -19.1 lon 115.9
+[ 158.78 s] I13 not found (metric 1.2, SNR 9.7 dB, snapshot 156.50 s)
+[ 159.12 s] I14 not found (metric 1.5, SNR 10.6 dB, snapshot 156.86 s)
+[ 162.18 s] I02 not found (metric 1.7, SNR 10.7 dB, snapshot 159.82 s)
+[ 162.24 s] I01 not found (metric 1.2, SNR 9.9 dB, snapshot 159.84 s)
+[ 167.04 s] I03 not found (metric 1.4, SNR 10.0 dB, snapshot 163.94 s)
+[ 167.08 s] I04 not found (metric 1.3, SNR 10.1 dB, snapshot 163.96 s)
+[ 169.62 s] I06 not found (metric 1.5, SNR 10.3 dB, snapshot 167.32 s)
+[ 169.88 s] I05 not found (metric 1.5, SNR 10.0 dB, snapshot 167.62 s)
+[ 171.72 s] I07 not found (metric 1.5, SNR 10.3 dB, snapshot 169.80 s)
+[ 172.44 s] G01 frame: all-zero data (no navigation message broadcast)
+[ 172.44 s] G04 frame: all-zero data (no navigation message broadcast)
+[ 172.44 s] G28 frame: all-zero data (no navigation message broadcast)
+[ 172.50 s] I10 frame: TOI 213 (corr +1.00) SF2 OK SF3 OK msg 5 | WN 1425 TOW 263016 toec 259200 IODEC 0 health 0 PRN-field 10 |r| 42136 km lat -0.2 lon 129.4
+[ 172.50 s] I12 frame: TOI 213 (corr +1.00) SF2 OK SF3 OK msg 0 | WN 1425 TOW 263016 toec 262200 IODEC 6 health 0 PRN-field 12 |r| 42219 km lat -19.1 lon 115.9
+[ 172.74 s] I08 not found (metric 1.4, SNR 10.0 dB, snapshot 170.84 s)
+[ 175.14 s] I09 not found (metric 1.4, SNR 10.1 dB, snapshot 172.96 s)
+[ 175.60 s] I11 not found (metric 1.5, SNR 10.3 dB, snapshot 173.40 s)
+---- t 180.0 s (wall 180.0 s, x1.00), backlog 0.01 s, ring overflows 0, HackRF drops 0, acq queue 0
+  I10 SYNC C/N0  41.3 PLI  0.99 f    +11.0 Hz ovl sync  751 VE/P 0.47 VL/P 0.47 FL 0 nav 8 fr SF2 8 SF3 8 TIME
+  I12 SYNC C/N0  46.8 PLI  0.99 f   +586.8 Hz ovl sync  751 VE/P 0.42 VL/P 0.53 FL 0 nav 8 fr SF2 8 SF3 8 TIME
+  G01 SYNC C/N0  44.8 PLI  0.98 f   -207.4 Hz ovl sync  757 VE/P 0.54 VL/P 0.43 FL 0 nav 8 fr SF2 8 SF3 8 (null data)
+  G04 SYNC C/N0  34.4 PLI  0.89 f  +1464.3 Hz ovl sync  756 VE/P 0.74 VL/P 0.46 FL 0 nav 8 fr SF2 8 SF3 8 (null data)
+  G28 SYNC C/N0  42.6 PLI  0.99 f  -2839.2 Hz ovl sync  757 VE/P 0.45 VL/P 0.55 FL 0 nav 8 fr SF2 8 SF3 8 (null data)
+  C/A G01 NAV      C/N0  44.5 PLI  0.96 f   -207.1 Hz  subframes ok 29 fail 0  EPH  TOW 263041.576
+  C/A G02 NAV      C/N0  43.2 PLI  0.95 f  -1398.2 Hz  subframes ok 29 fail 0  EPH  TOW 263041.574
+  C/A G03 NAV      C/N0  42.8 PLI  0.94 f  +3076.5 Hz  subframes ok 29 fail 0  EPH  TOW 263041.573
+  C/A G10 NAV      C/N0  41.1 PLI  0.91 f  -2872.5 Hz  subframes ok 29 fail 0  EPH  TOW 263041.570
+  C/A G16 NAV      C/N0  41.8 PLI  0.93 f  +3275.1 Hz  subframes ok 29 fail 0  EPH  TOW 263041.572
+  C/A G26 NAV      C/N0  45.9 PLI  0.96 f  +1364.7 Hz  subframes ok 29 fail 0  EPH  TOW 263041.578
+  C/A G28 NAV      C/N0  42.5 PLI  0.94 f  -2841.9 Hz  subframes ok 29 fail 0  EPH  TOW 263041.574
+  C/A G31 NAV      C/N0  46.8 PLI  0.97 f  -1633.8 Hz  subframes ok 29 fail 0  EPH  TOW 263041.581
+  PVT (smoothed)[ISB broadcast] t 179.9 s: 20.1085108 73.9533022 532.1 m | GPS 8 + NavIC 2, ISB -2.6 m, PDOP 2.23, rms 0.76 m | err E -0.7 N +1.9 U -0.3 m | GPS-only err E +0.1 N +1.5 U -2.9 m
+[ 180.98 s] I13 not found (metric 1.3, SNR 10.0 dB, snapshot 178.76 s)
+[ 181.34 s] I14 not found (metric 1.2, SNR 9.8 dB, snapshot 179.10 s)
+[ 184.58 s] I02 not found (metric 1.3, SNR 10.1 dB, snapshot 182.16 s)
+[ 184.62 s] I01 not found (metric 1.5, SNR 10.2 dB, snapshot 182.22 s)
+[ 189.44 s] I03 not found (metric 1.6, SNR 10.2 dB, snapshot 187.02 s)
+[ 189.50 s] I04 not found (metric 1.4, SNR 10.2 dB, snapshot 187.06 s)
+[ 190.44 s] G01 frame: all-zero data (no navigation message broadcast)
+[ 190.44 s] G04 frame: all-zero data (no navigation message broadcast)
+[ 190.44 s] G28 frame: all-zero data (no navigation message broadcast)
+[ 190.50 s] I10 frame: TOI 214 (corr +1.00) SF2 OK SF3 OK msg 5 | WN 1425 TOW 263034 toec 259200 IODEC 0 health 0 PRN-field 10 |r| 42136 km lat -0.2 lon 129.4
+[ 190.50 s] I12 frame: TOI 214 (corr +1.00) SF2 OK SF3 OK msg 0 | WN 1425 TOW 263034 toec 262200 IODEC 6 health 0 PRN-field 12 |r| 42219 km lat -19.0 lon 115.9
+[ 191.86 s] I06 not found (metric 1.7, SNR 10.2 dB, snapshot 189.60 s)
+[ 192.30 s] I05 not found (metric 1.3, SNR 10.1 dB, snapshot 189.86 s)
+[ 193.98 s] I07 not found (metric 1.3, SNR 10.6 dB, snapshot 191.70 s)
+[ 194.76 s] I08 not found (metric 1.4, SNR 9.9 dB, snapshot 192.72 s)
+[ 197.34 s] I09 not found (metric 1.5, SNR 9.9 dB, snapshot 195.12 s)
+[ 197.78 s] I11 not found (metric 1.4, SNR 10.2 dB, snapshot 195.58 s)
+[ 203.18 s] I13 not found (metric 1.2, SNR 10.1 dB, snapshot 200.96 s)
+[ 203.60 s] I14 not found (metric 1.5, SNR 10.0 dB, snapshot 201.32 s)
+[ 206.94 s] I01 not found (metric 1.5, SNR 10.0 dB, snapshot 204.60 s)
+[ 206.94 s] I02 not found (metric 1.4, SNR 10.1 dB, snapshot 204.56 s)
+[ 208.44 s] G01 frame: all-zero data (no navigation message broadcast)
+[ 208.44 s] G04 frame: all-zero data (no navigation message broadcast)
+[ 208.44 s] G28 frame: all-zero data (no navigation message broadcast)
+[ 208.50 s] I10 frame: TOI 215 (corr +1.00) SF2 OK SF3 OK msg 5 | WN 1425 TOW 263052 toec 259200 IODEC 0 health 0 PRN-field 10 |r| 42136 km lat -0.2 lon 129.4
+[ 208.50 s] I12 frame: TOI 215 (corr +1.00) SF2 OK SF3 OK msg 5 | WN 1425 TOW 263052 toec 262200 IODEC 6 health 0 PRN-field 12 |r| 42219 km lat -19.0 lon 115.9
+[ 211.82 s] I03 not found (metric 1.3, SNR 9.9 dB, snapshot 209.42 s)
+[ 211.84 s] I04 not found (metric 1.4, SNR 10.0 dB, snapshot 209.48 s)
+[ 214.06 s] I06 not found (metric 1.6, SNR 10.0 dB, snapshot 211.84 s)
+[ 214.66 s] I05 not found (metric 2.2, SNR 11.3 dB, snapshot 212.28 s)
+[ 216.46 s] I07 not found (metric 1.5, SNR 9.9 dB, snapshot 213.96 s)
+[ 216.92 s] I08 not found (metric 1.7, SNR 10.2 dB, snapshot 214.74 s)
+[ 219.52 s] I09 not found (metric 1.4, SNR 9.9 dB, snapshot 217.32 s)
+[ 220.00 s] I11 not found (metric 1.4, SNR 9.9 dB, snapshot 217.76 s)
+[ 225.44 s] I13 not found (metric 1.6, SNR 10.2 dB, snapshot 223.16 s)
+[ 225.86 s] I14 not found (metric 1.5, SNR 9.8 dB, snapshot 223.58 s)
+[ 226.44 s] G01 frame: all-zero data (no navigation message broadcast)
+[ 226.44 s] G04 frame: all-zero data (no navigation message broadcast)
+[ 226.44 s] G28 frame: all-zero data (no navigation message broadcast)
+[ 226.50 s] I10 frame: TOI 216 (corr +1.00) SF2 OK SF3 OK msg 10 | WN 1425 TOW 263070 toec 259200 IODEC 0 health 0 PRN-field 10 |r| 42136 km lat -0.2 lon 129.4
+[ 226.50 s] I12 frame: TOI 216 (corr +1.00) SF2 OK SF3 OK msg 5 | WN 1425 TOW 263070 toec 262200 IODEC 6 health 0 PRN-field 12 |r| 42219 km lat -19.0 lon 115.9
+[ 229.40 s] I01 not found (metric 1.3, SNR 9.8 dB, snapshot 226.92 s)
+[ 229.42 s] I02 not found (metric 1.4, SNR 10.2 dB, snapshot 226.92 s)
+[ 234.28 s] I03 not found (metric 1.7, SNR 10.3 dB, snapshot 231.80 s)
+[ 234.34 s] I04 not found (metric 1.5, SNR 10.1 dB, snapshot 231.82 s)
+[ 236.52 s] I06 not found (metric 1.4, SNR 9.9 dB, snapshot 234.04 s)
+[ 237.08 s] I05 not found (metric 1.3, SNR 9.7 dB, snapshot 234.64 s)
+[ 238.94 s] I07 not found (metric 1.5, SNR 10.2 dB, snapshot 236.44 s)
+[ 239.32 s] I08 not found (metric 1.5, SNR 10.4 dB, snapshot 236.90 s)
+---- t 240.0 s (wall 240.0 s, x1.00), backlog 0.01 s, ring overflows 0, HackRF drops 0, acq queue 0
+  I10 SYNC C/N0  41.6 PLI  0.98 f    +11.0 Hz ovl sync 1351 VE/P 0.49 VL/P 0.42 FL 0 nav 11 fr SF2 11 SF3 11 TIME
+  I12 SYNC C/N0  46.2 PLI  0.99 f   +589.0 Hz ovl sync 1351 VE/P 0.56 VL/P 0.44 FL 0 nav 11 fr SF2 11 SF3 11 TIME
+  G01 SYNC C/N0  43.0 PLI  0.99 f   -239.3 Hz ovl sync 1357 VE/P 0.50 VL/P 0.53 FL 0 nav 11 fr SF2 11 SF3 11 (null data)
+  G04 SYNC C/N0  32.0 PLI  0.92 f  +1466.5 Hz ovl sync 1356 VE/P 0.49 VL/P 0.54 FL 0 nav 11 fr SF2 11 SF3 11 (null data)
+  G28 SYNC C/N0  43.9 PLI  0.98 f  -2847.4 Hz ovl sync 1357 VE/P 0.51 VL/P 0.57 FL 0 nav 11 fr SF2 11 SF3 11 (null data)
+  C/A G01 NAV      C/N0  44.3 PLI  0.96 f   -234.0 Hz  subframes ok 39 fail 0  EPH  TOW 263101.576
+  C/A G02 NAV      C/N0  44.9 PLI  0.97 f  -1411.2 Hz  subframes ok 39 fail 0  EPH  TOW 263101.574
+  C/A G03 NAV      C/N0  42.8 PLI  0.94 f  +3064.8 Hz  subframes ok 39 fail 0  EPH  TOW 263101.573
+  C/A G10 NAV      C/N0  40.8 PLI  0.91 f  -2908.4 Hz  subframes ok 39 fail 0  EPH  TOW 263101.570
+  C/A G16 NAV      C/N0  41.3 PLI  0.91 f  +3268.8 Hz  subframes ok 39 fail 0  EPH  TOW 263101.572
+  C/A G26 NAV      C/N0  44.6 PLI  0.96 f  +1339.4 Hz  subframes ok 39 fail 0  EPH  TOW 263101.578
+  C/A G28 NAV      C/N0  43.9 PLI  0.95 f  -2840.6 Hz  subframes ok 39 fail 0  EPH  TOW 263101.574
+  C/A G31 NAV      C/N0  47.0 PLI  0.98 f  -1664.5 Hz  subframes ok 39 fail 0  EPH  TOW 263101.580
+  PVT (smoothed)[ISB broadcast] t 239.9 s: 20.1085057 73.9533110 532.8 m | GPS 8 + NavIC 2, ISB -2.6 m, PDOP 2.23, rms 0.88 m | err E +0.2 N +1.3 U +0.4 m | GPS-only err E +1.2 N +0.8 U -2.6 m
+[ 241.72 s] I09 not found (metric 1.6, SNR 10.2 dB, snapshot 239.50 s)
+[ 242.14 s] I11 not found (metric 1.3, SNR 10.0 dB, snapshot 239.98 s)
+[ 244.44 s] G01 frame: all-zero data (no navigation message broadcast)
+[ 244.44 s] G04 frame: all-zero data (no navigation message broadcast)
+[ 244.44 s] G28 frame: all-zero data (no navigation message broadcast)
+[ 244.50 s] I10 frame: TOI 217 (corr +1.00) SF2 OK SF3 OK msg 51 | WN 1425 TOW 263088 toec 259200 IODEC 0 health 0 PRN-field 10 |r| 42136 km lat -0.2 lon 129.4
+[ 244.50 s] I12 frame: TOI 217 (corr +1.00) SF2 OK SF3 OK msg 5 | WN 1425 TOW 263088 toec 262200 IODEC 6 health 0 PRN-field 12 |r| 42219 km lat -18.9 lon 115.9
+[ 247.66 s] I13 not found (metric 1.6, SNR 10.3 dB, snapshot 245.42 s)
+[ 248.06 s] I14 not found (metric 1.9, SNR 10.7 dB, snapshot 245.84 s)
+[ 251.78 s] I01 not found (metric 1.3, SNR 10.0 dB, snapshot 249.38 s)
+[ 251.84 s] I02 not found (metric 1.6, SNR 10.2 dB, snapshot 249.40 s)
+[ 256.64 s] I03 not found (metric 1.3, SNR 9.6 dB, snapshot 254.26 s)
+[ 256.76 s] I04 not found (metric 1.4, SNR 9.8 dB, snapshot 254.32 s)
+[ 258.80 s] I06 not found (metric 1.4, SNR 10.2 dB, snapshot 256.50 s)
+[ 259.44 s] I05 not found (metric 1.4, SNR 10.0 dB, snapshot 257.08 s)
+[ 261.60 s] I07 not found (metric 1.6, SNR 10.0 dB, snapshot 258.92 s)
+[ 262.26 s] I08 not found (metric 1.4, SNR 10.0 dB, snapshot 259.30 s)
+[ 262.44 s] G01 frame: all-zero data (no navigation message broadcast)
+[ 262.44 s] G04 frame: all-zero data (no navigation message broadcast)
+[ 262.44 s] G28 frame: all-zero data (no navigation message broadcast)
+[ 262.50 s] I10 frame: TOI 218 (corr +1.00) SF2 OK SF3 OK msg 8 | WN 1425 TOW 263106 toec 259200 IODEC 0 health 0 PRN-field 10 |r| 42136 km lat -0.2 lon 129.4
+[ 262.50 s] I12 frame: TOI 218 (corr +1.00) SF2 OK SF3 OK msg 5 | WN 1425 TOW 263106 toec 262200 IODEC 6 health 0 PRN-field 12 |r| 42220 km lat -18.9 lon 115.9
+[ 264.84 s] I09 not found (metric 1.6, SNR 10.4 dB, snapshot 261.70 s)
+[ 265.10 s] I11 not found (metric 1.4, SNR 10.0 dB, snapshot 262.12 s)
+[ 269.86 s] I13 not found (metric 1.5, SNR 10.2 dB, snapshot 267.64 s)
+[ 270.30 s] I14 not found (metric 1.6, SNR 10.6 dB, snapshot 268.04 s)
+[ 274.12 s] I01 not found (metric 1.5, SNR 10.3 dB, snapshot 271.76 s)
+[ 274.22 s] I02 not found (metric 1.2, SNR 9.9 dB, snapshot 271.84 s)
+[ 279.06 s] I03 not found (metric 1.5, SNR 10.2 dB, snapshot 276.62 s)
+[ 279.22 s] I04 not found (metric 1.5, SNR 10.1 dB, snapshot 276.74 s)
+[ 280.44 s] G01 frame: all-zero data (no navigation message broadcast)
+[ 280.44 s] G04 frame: all-zero data (no navigation message broadcast)
+[ 280.44 s] G28 frame: all-zero data (no navigation message broadcast)
+[ 280.50 s] I10 frame: TOI 219 (corr +1.00) SF2 OK SF3 OK msg 6 | WN 1425 TOW 263124 toec 259200 IODEC 0 health 0 PRN-field 10 |r| 42136 km lat -0.2 lon 129.4
+[ 280.50 s] I12 frame: TOI 219 (corr +1.00) SF2 OK SF3 OK msg 51 | WN 1425 TOW 263124 toec 262200 IODEC 6 health 0 PRN-field 12 |r| 42220 km lat -18.9 lon 115.9
+[ 281.30 s] I06 not found (metric 1.7, SNR 11.2 dB, snapshot 278.78 s)
+[ 281.62 s] I05 not found (metric 1.2, SNR 9.9 dB, snapshot 279.42 s)
+[ 283.70 s] I07 not found (metric 1.2, SNR 10.1 dB, snapshot 281.58 s)
+[ 284.30 s] I08 not found (metric 1.7, SNR 10.4 dB, snapshot 282.24 s)
+[ 287.10 s] I09 not found (metric 1.2, SNR 9.9 dB, snapshot 284.82 s)
+[ 287.40 s] I11 not found (metric 1.6, SNR 10.6 dB, snapshot 285.08 s)
+[ 292.04 s] I13 not found (metric 1.3, SNR 9.6 dB, snapshot 289.84 s)
+[ 292.44 s] I14 not found (metric 1.4, SNR 9.9 dB, snapshot 290.28 s)
+[ 297.24 s] I01 not found (metric 1.3, SNR 9.8 dB, snapshot 294.10 s)
+[ 297.28 s] I02 not found (metric 1.7, SNR 11.3 dB, snapshot 294.20 s)
+[ 298.44 s] G01 frame: all-zero data (no navigation message broadcast)
+[ 298.44 s] G04 frame: all-zero data (no navigation message broadcast)
+[ 298.44 s] G28 frame: all-zero data (no navigation message broadcast)
+[ 298.50 s] I10 frame: TOI 220 (corr +1.00) SF2 OK SF3 OK msg 6 | WN 1425 TOW 263142 toec 259200 IODEC 0 health 0 PRN-field 10 |r| 42136 km lat -0.2 lon 129.4
+[ 298.50 s] I12 frame: TOI 220 (corr +1.00) SF2 OK SF3 OK msg 5 | WN 1425 TOW 263142 toec 262200 IODEC 6 health 0 PRN-field 12 |r| 42220 km lat -18.8 lon 115.9
+---- t 300.0 s (wall 300.0 s, x1.00), backlog 0.01 s, ring overflows 0, HackRF drops 0, acq queue 0
+  I10 SYNC C/N0  41.4 PLI  0.98 f    +11.6 Hz ovl sync  151 VE/P 0.56 VL/P 0.45 FL 0 nav 15 fr SF2 15 SF3 15 TIME
+  I12 SYNC C/N0  46.3 PLI  0.99 f   +592.8 Hz ovl sync  151 VE/P 0.47 VL/P 0.50 FL 0 nav 15 fr SF2 15 SF3 15 TIME
+  G01 SYNC C/N0  44.1 PLI  0.99 f   -273.1 Hz ovl sync  157 VE/P 0.53 VL/P 0.41 FL 0 nav 15 fr SF2 15 SF3 15 (null data)
+  G04 SYNC C/N0  36.3 PLI  0.94 f  +1467.9 Hz ovl sync  156 VE/P 0.65 VL/P 0.42 FL 0 nav 15 fr SF2 15 SF3 15 (null data)
+  G28 SYNC C/N0  41.0 PLI  0.98 f  -2855.7 Hz ovl sync  157 VE/P 0.56 VL/P 0.35 FL 0 nav 15 fr SF2 15 SF3 15 (null data)
+  C/A G01 NAV      C/N0  44.9 PLI  0.97 f   -270.3 Hz  subframes ok 49 fail 0  EPH  TOW 263161.576
+  C/A G02 NAV      C/N0  43.7 PLI  0.95 f  -1429.3 Hz  subframes ok 49 fail 0  EPH  TOW 263161.574
+  C/A G03 NAV      C/N0  43.0 PLI  0.95 f  +3055.0 Hz  subframes ok 49 fail 0  EPH  TOW 263161.573
+  C/A G10 NAV      C/N0  42.3 PLI  0.93 f  -2923.1 Hz  subframes ok 49 fail 0  EPH  TOW 263161.569
+  C/A G16 NAV      C/N0  42.1 PLI  0.92 f  +3251.9 Hz  subframes ok 49 fail 0  EPH  TOW 263161.573
+  C/A G26 NAV      C/N0  44.3 PLI  0.96 f  +1306.7 Hz  subframes ok 49 fail 0  EPH  TOW 263161.578
+  C/A G28 NAV      C/N0  43.4 PLI  0.94 f  -2846.0 Hz  subframes ok 49 fail 0  EPH  TOW 263161.574
+  C/A G31 NAV      C/N0  45.6 PLI  0.97 f  -1685.0 Hz  subframes ok 49 fail 0  EPH  TOW 263161.580
+  PVT (smoothed)[ISB broadcast] t 299.9 s: 20.1085183 73.9533114 531.8 m | GPS 8 + NavIC 2, ISB -2.6 m, PDOP 2.24, rms 0.78 m | err E +0.3 N +2.7 U -0.6 m | GPS-only err E +0.9 N +2.2 U -2.6 m
+[ 301.34 s] I03 not found (metric 1.4, SNR 9.9 dB, snapshot 299.04 s)
+[ 301.60 s] I04 not found (metric 1.3, SNR 10.1 dB, snapshot 299.20 s)
+[ 303.70 s] I06 not found (metric 1.3, SNR 10.2 dB, snapshot 301.28 s)
+[ 304.06 s] I05 not found (metric 1.4, SNR 10.0 dB, snapshot 301.60 s)
+[ 305.92 s] I07 not found (metric 1.1, SNR 9.7 dB, snapshot 303.68 s)
+[ 306.42 s] I08 not found (metric 1.6, SNR 10.2 dB, snapshot 304.28 s)
+[ 309.32 s] I09 not found (metric 1.5, SNR 10.1 dB, snapshot 307.08 s)
+[ 309.66 s] I11 not found (metric 1.5, SNR 10.0 dB, snapshot 307.38 s)
+[ 314.18 s] I13 not found (metric 1.6, SNR 10.6 dB, snapshot 312.02 s)
+[ 314.54 s] I14 not found (metric 1.4, SNR 10.2 dB, snapshot 312.42 s)
+[ 316.44 s] G01 frame: all-zero data (no navigation message broadcast)
+[ 316.44 s] G04 frame: all-zero data (no navigation message broadcast)
+[ 316.44 s] G28 frame: all-zero data (no navigation message broadcast)
+[ 316.50 s] I10 frame: TOI 221 (corr +1.00) SF2 OK SF3 OK msg 6 | WN 1425 TOW 263160 toec 259200 IODEC 0 health 0 PRN-field 10 |r| 42136 km lat -0.2 lon 129.4
+[ 316.50 s] I12 frame: TOI 221 (corr +1.00) SF2 OK SF3 OK msg 5 | WN 1425 TOW 263160 toec 262200 IODEC 6 health 0 PRN-field 12 |r| 42220 km lat -18.8 lon 115.9
+[ 319.62 s] I01 not found (metric 1.4, SNR 9.8 dB, snapshot 317.22 s)
+[ 319.64 s] I02 not found (metric 1.6, SNR 10.0 dB, snapshot 317.26 s)
+[ 323.62 s] I03 not found (metric 1.3, SNR 10.0 dB, snapshot 321.32 s)
+[ 323.88 s] I04 not found (metric 1.4, SNR 10.5 dB, snapshot 321.58 s)
+[ 326.04 s] I06 not found (metric 1.3, SNR 9.9 dB, snapshot 323.68 s)
+[ 326.70 s] I05 not found (metric 1.6, SNR 9.9 dB, snapshot 324.04 s)
+[ 329.46 s] I07 not found (metric 1.3, SNR 10.0 dB, snapshot 325.90 s)
+[ 329.88 s] I08 not found (metric 1.4, SNR 10.4 dB, snapshot 326.40 s)
+[ 331.88 s] I09 not found (metric 1.6, SNR 10.5 dB, snapshot 329.30 s)
+[ 332.16 s] I11 not found (metric 1.6, SNR 10.5 dB, snapshot 329.64 s)
+[ 334.44 s] G01 frame: all-zero data (no navigation message broadcast)
+[ 334.44 s] G04 frame: all-zero data (no navigation message broadcast)
+[ 334.44 s] G28 frame: all-zero data (no navigation message broadcast)
+[ 334.50 s] I10 frame: TOI 222 (corr +1.00) SF2 OK SF3 OK msg 6 | WN 1425 TOW 263178 toec 259200 IODEC 0 health 0 PRN-field 10 |r| 42136 km lat -0.2 lon 129.4
+[ 334.50 s] I12 frame: TOI 222 (corr +1.00) SF2 OK SF3 OK msg 0 | WN 1425 TOW 263178 toec 262200 IODEC 6 health 0 PRN-field 12 |r| 42220 km lat -18.8 lon 115.9
+[ 336.32 s] I13 not found (metric 1.5, SNR 9.9 dB, snapshot 334.16 s)
+[ 336.66 s] I14 not found (metric 1.5, SNR 9.9 dB, snapshot 334.52 s)
+[ 342.00 s] I02 not found (metric 1.2, SNR 10.0 dB, snapshot 339.62 s)
+[ 342.00 s] I01 not found (metric 1.3, SNR 9.9 dB, snapshot 339.60 s)
+[ 345.82 s] I03 not found (metric 1.9, SNR 10.6 dB, snapshot 343.60 s)
+[ 346.14 s] I04 not found (metric 1.8, SNR 10.8 dB, snapshot 343.86 s)
+[ 348.22 s] I06 not found (metric 1.2, SNR 9.9 dB, snapshot 346.02 s)
+[ 348.90 s] I05 not found (metric 1.4, SNR 9.8 dB, snapshot 346.68 s)
+[ 351.62 s] I07 not found (metric 1.8, SNR 10.7 dB, snapshot 349.44 s)
+[ 352.12 s] I08 not found (metric 1.4, SNR 10.0 dB, snapshot 349.86 s)
+[ 352.44 s] G01 frame: all-zero data (no navigation message broadcast)
+[ 352.44 s] G04 frame: all-zero data (no navigation message broadcast)
+[ 352.44 s] G28 frame: all-zero data (no navigation message broadcast)
+[ 352.50 s] I10 frame: TOI 223 (corr +1.00) SF2 OK SF3 OK msg 6 | WN 1425 TOW 263196 toec 259200 IODEC 0 health 0 PRN-field 10 |r| 42136 km lat -0.2 lon 129.4
+[ 352.50 s] I12 frame: TOI 223 (corr +1.00) SF2 OK SF3 OK msg 0 | WN 1425 TOW 263196 toec 262200 IODEC 6 health 0 PRN-field 12 |r| 42220 km lat -18.8 lon 115.9
+[ 354.16 s] I09 not found (metric 1.3, SNR 9.9 dB, snapshot 351.86 s)
+[ 354.38 s] I11 not found (metric 1.2, SNR 10.4 dB, snapshot 352.14 s)
+[ 358.58 s] I13 not found (metric 1.4, SNR 9.7 dB, snapshot 356.30 s)
+[ 358.90 s] I14 not found (metric 1.5, SNR 10.1 dB, snapshot 356.64 s)
+---- t 360.0 s (wall 360.0 s, x1.00), backlog 0.01 s, ring overflows 0, HackRF drops 0, acq queue 0
+  I10 SYNC C/N0  41.3 PLI  0.98 f    +10.5 Hz ovl sync  751 VE/P 0.54 VL/P 0.48 FL 0 nav 18 fr SF2 18 SF3 18 TIME
+  I12 SYNC C/N0  47.2 PLI  0.99 f   +596.6 Hz ovl sync  751 VE/P 0.50 VL/P 0.49 FL 0 nav 18 fr SF2 18 SF3 18 TIME
+  G01 SYNC C/N0  44.4 PLI  0.99 f   -307.2 Hz ovl sync  757 VE/P 0.54 VL/P 0.48 FL 0 nav 18 fr SF2 18 SF3 18 (null data)
+  G04 SYNC C/N0  32.1 PLI  0.89 f  +1473.4 Hz ovl sync  756 VE/P 0.83 VL/P 0.36 FL 0 nav 18 fr SF2 18 SF3 18 (null data)
+  G28 SYNC C/N0  43.5 PLI  0.98 f  -2864.8 Hz ovl sync  757 VE/P 0.48 VL/P 0.50 FL 0 nav 18 fr SF2 18 SF3 18 (null data)
+  C/A G01 NAV      C/N0  45.0 PLI  0.97 f   -304.9 Hz  subframes ok 59 fail 0  EPH  TOW 263221.576
+  C/A G02 NAV      C/N0  44.6 PLI  0.96 f  -1452.9 Hz  subframes ok 59 fail 0  EPH  TOW 263221.574
+  C/A G03 NAV      C/N0  44.4 PLI  0.96 f  +3043.6 Hz  subframes ok 59 fail 0  EPH  TOW 263221.573
+  C/A G10 NAV      C/N0  41.9 PLI  0.93 f  -2948.2 Hz  subframes ok 59 fail 0  EPH  TOW 263221.569
+  C/A G16 NAV      C/N0  41.8 PLI  0.94 f  +3251.4 Hz  subframes ok 59 fail 0  EPH  TOW 263221.573
+  C/A G26 NAV      C/N0  44.5 PLI  0.96 f  +1271.5 Hz  subframes ok 59 fail 0  EPH  TOW 263221.578
+  C/A G28 NAV      C/N0  43.7 PLI  0.95 f  -2862.1 Hz  subframes ok 59 fail 0  EPH  TOW 263221.573
+  C/A G31 NAV      C/N0  45.7 PLI  0.97 f  -1717.7 Hz  subframes ok 59 fail 0  EPH  TOW 263221.580
+  PVT (smoothed)[ISB broadcast] t 359.9 s: 20.1085159 73.9533088 531.6 m | GPS 8 + NavIC 2, ISB -2.6 m, PDOP 2.25, rms 0.98 m | err E -0.0 N +2.5 U -0.8 m | GPS-only err E +0.5 N +1.9 U -2.4 m
+[ 364.40 s] I02 not found (metric 1.4, SNR 10.0 dB, snapshot 361.98 s)
+[ 364.40 s] I01 not found (metric 1.1, SNR 9.9 dB, snapshot 361.98 s)
+[ 368.02 s] I03 not found (metric 1.6, SNR 10.8 dB, snapshot 365.80 s)
+[ 368.36 s] I04 not found (metric 1.1, SNR 10.1 dB, snapshot 366.12 s)
+[ 370.38 s] I06 not found (metric 1.4, SNR 10.4 dB, snapshot 368.20 s)
+[ 370.44 s] G01 frame: all-zero data (no navigation message broadcast)
+[ 370.44 s] G04 frame: all-zero data (no navigation message broadcast)
+[ 370.44 s] G28 frame: all-zero data (no navigation message broadcast)
+[ 370.50 s] I10 frame: TOI 224 (corr +1.00) SF2 OK SF3 OK msg 6 | WN 1425 TOW 263214 toec 259200 IODEC 0 health 0 PRN-field 10 |r| 42136 km lat -0.1 lon 129.4
+[ 370.50 s] I12 frame: TOI 224 (corr +1.00) SF2 OK SF3 OK msg 0 | WN 1425 TOW 263214 toec 262200 IODEC 6 health 0 PRN-field 12 |r| 42220 km lat -18.7 lon 115.9
+[ 371.00 s] I05 not found (metric 1.5, SNR 10.1 dB, snapshot 368.88 s)
+[ 373.76 s] I07 not found (metric 1.5, SNR 10.1 dB, snapshot 371.60 s)
+[ 374.26 s] I08 not found (metric 1.3, SNR 9.9 dB, snapshot 372.10 s)
+[ 376.48 s] I09 not found (metric 1.7, SNR 10.2 dB, snapshot 374.14 s)
+[ 376.64 s] I11 not found (metric 1.2, SNR 9.8 dB, snapshot 374.36 s)
+[ 380.74 s] I13 not found (metric 1.5, SNR 9.8 dB, snapshot 378.56 s)
+[ 381.10 s] I14 not found (metric 1.4, SNR 9.9 dB, snapshot 378.88 s)
+[ 386.68 s] I02 not found (metric 1.6, SNR 10.0 dB, snapshot 384.38 s)
+[ 386.74 s] I01 not found (metric 1.4, SNR 10.1 dB, snapshot 384.38 s)
+[ 388.44 s] G01 frame: all-zero data (no navigation message broadcast)
+[ 388.44 s] G04 frame: all-zero data (no navigation message broadcast)
+[ 388.44 s] G28 frame: all-zero data (no navigation message broadcast)
+[ 388.50 s] I10 frame: TOI 225 (corr +1.00) SF2 OK SF3 OK msg 51 | WN 1425 TOW 263232 toec 259200 IODEC 0 health 0 PRN-field 10 |r| 42136 km lat -0.1 lon 129.4
+[ 388.50 s] I12 frame: TOI 225 (corr +1.00) SF2 OK SF3 OK msg 0 | WN 1425 TOW 263232 toec 263100 IODEC 7 health 0 PRN-field 12 |r| 42220 km lat -18.7 lon 115.9
+[ 390.16 s] I03 not found (metric 1.4, SNR 10.0 dB, snapshot 388.00 s)
+[ 390.78 s] I04 not found (metric 1.5, SNR 10.2 dB, snapshot 388.34 s)
+[ 393.48 s] I06 not found (metric 1.4, SNR 10.0 dB, snapshot 390.36 s)
+[ 393.94 s] I05 not found (metric 1.4, SNR 9.8 dB, snapshot 390.98 s)
+[ 395.94 s] I07 not found (metric 1.5, SNR 10.4 dB, snapshot 393.74 s)
+[ 396.40 s] I08 not found (metric 1.7, SNR 10.3 dB, snapshot 394.24 s)
+[ 398.86 s] I09 not found (metric 1.4, SNR 9.8 dB, snapshot 396.46 s)
+[ 398.96 s] I11 not found (metric 1.4, SNR 10.2 dB, snapshot 396.62 s)
+[ 402.90 s] I13 not found (metric 1.1, SNR 10.0 dB, snapshot 400.72 s)
+[ 403.30 s] I14 not found (metric 1.5, SNR 10.1 dB, snapshot 401.08 s)
+[ 406.44 s] G01 frame: all-zero data (no navigation message broadcast)
+[ 406.44 s] G04 frame: all-zero data (no navigation message broadcast)
+[ 406.44 s] G28 frame: all-zero data (no navigation message broadcast)
+[ 406.50 s] I10 frame: TOI 226 (corr +1.00) SF2 OK SF3 OK msg 5 | WN 1425 TOW 263250 toec 259200 IODEC 0 health 0 PRN-field 10 |r| 42136 km lat -0.1 lon 129.4
+[ 406.50 s] I12 frame: TOI 226 (corr +1.00) SF2 OK SF3 OK msg 0 | WN 1425 TOW 263250 toec 263100 IODEC 7 health 0 PRN-field 12 |r| 42220 km lat -18.7 lon 115.9
+[ 409.06 s] I02 not found (metric 1.3, SNR 10.0 dB, snapshot 406.66 s)
+[ 409.12 s] I01 not found (metric 1.3, SNR 9.8 dB, snapshot 406.72 s)
+[ 412.26 s] I03 not found (metric 1.6, SNR 10.1 dB, snapshot 410.14 s)
+[ 412.90 s] I04 not found (metric 1.2, SNR 10.3 dB, snapshot 410.76 s)
+[ 415.56 s] I06 not found (metric 1.6, SNR 10.6 dB, snapshot 413.46 s)
+[ 416.10 s] I05 not found (metric 1.2, SNR 10.1 dB, snapshot 413.92 s)
+[ 418.10 s] I07 not found (metric 1.4, SNR 9.8 dB, snapshot 415.92 s)
+[ 418.56 s] I08 not found (metric 1.6, SNR 10.7 dB, snapshot 416.38 s)
+---- t 420.0 s (wall 420.0 s, x1.00), backlog 0.01 s, ring overflows 0, HackRF drops 0, acq queue 0
+  I10 SYNC C/N0  40.6 PLI  0.97 f    +11.6 Hz ovl sync 1351 VE/P 0.58 VL/P 0.44 FL 0 nav 21 fr SF2 21 SF3 21 TIME
+  I12 SYNC C/N0  45.2 PLI  0.99 f   +598.4 Hz ovl sync 1351 VE/P 0.47 VL/P 0.47 FL 0 nav 21 fr SF2 21 SF3 21 TIME
+  G01 SYNC C/N0  44.2 PLI  0.98 f   -340.5 Hz ovl sync 1357 VE/P 0.53 VL/P 0.47 FL 0 nav 21 fr SF2 21 SF3 21 (null data)
+  G04 SYNC C/N0  34.7 PLI  0.93 f  +1472.4 Hz ovl sync 1356 VE/P 0.57 VL/P 0.53 FL 0 nav 21 fr SF2 21 SF3 21 (null data)
+  G28 SYNC C/N0  43.6 PLI  0.98 f  -2870.7 Hz ovl sync 1357 VE/P 0.55 VL/P 0.48 FL 0 nav 21 fr SF2 21 SF3 21 (null data)
+  C/A G01 NAV      C/N0  45.4 PLI  0.97 f   -337.4 Hz  subframes ok 69 fail 0  EPH  TOW 263281.576
+  C/A G02 NAV      C/N0  42.5 PLI  0.93 f  -1470.4 Hz  subframes ok 69 fail 0  EPH  TOW 263281.574
+  C/A G03 NAV      C/N0  45.1 PLI  0.96 f  +3035.6 Hz  subframes ok 69 fail 0  EPH  TOW 263281.573
+  C/A G10 NAV      C/N0  40.6 PLI  0.90 f  -2966.3 Hz  subframes ok 69 fail 0  EPH  TOW 263281.569
+  C/A G16 NAV      C/N0  42.0 PLI  0.93 f  +3248.3 Hz  subframes ok 69 fail 0  EPH  TOW 263281.573
+  C/A G26 NAV      C/N0  45.4 PLI  0.97 f  +1234.6 Hz  subframes ok 69 fail 0  EPH  TOW 263281.579
+  C/A G28 NAV      C/N0  43.8 PLI  0.95 f  -2861.8 Hz  subframes ok 69 fail 0  EPH  TOW 263281.573
+  C/A G31 NAV      C/N0  45.4 PLI  0.97 f  -1747.2 Hz  subframes ok 69 fail 0  EPH  TOW 263281.580
+  PVT (smoothed)[ISB broadcast] t 419.9 s: 20.1085175 73.9533070 530.8 m | GPS 8 + NavIC 2, ISB -2.6 m, PDOP 2.25, rms 1.10 m | err E -0.2 N +2.6 U -1.5 m | GPS-only err E +0.5 N +2.0 U -3.9 m
+[ 421.18 s] I09 not found (metric 1.6, SNR 10.3 dB, snapshot 418.84 s)
+[ 421.22 s] I11 not found (metric 1.4, SNR 10.2 dB, snapshot 418.94 s)
+[ 424.44 s] G01 frame: all-zero data (no navigation message broadcast)
+[ 424.44 s] G04 frame: all-zero data (no navigation message broadcast)
+[ 424.44 s] G28 frame: all-zero data (no navigation message broadcast)
+[ 424.50 s] I10 frame: TOI 227 (corr +1.00) SF2 OK SF3 OK msg 5 | WN 1425 TOW 263268 toec 259200 IODEC 0 health 0 PRN-field 10 |r| 42136 km lat -0.1 lon 129.4
+[ 424.50 s] I12 frame: TOI 227 (corr +1.00) SF2 OK SF3 OK msg 51 | WN 1425 TOW 263268 toec 263100 IODEC 7 health 0 PRN-field 12 |r| 42220 km lat -18.6 lon 115.9
+[ 425.88 s] I13 not found (metric 1.5, SNR 9.9 dB, snapshot 422.88 s)
+[ 426.28 s] I14 not found (metric 1.4, SNR 10.0 dB, snapshot 423.28 s)
+[ 431.44 s] I02 not found (metric 1.3, SNR 9.8 dB, snapshot 429.04 s)
+[ 431.46 s] I01 not found (metric 1.4, SNR 9.9 dB, snapshot 429.10 s)
+[ 434.34 s] I03 not found (metric 1.3, SNR 10.0 dB, snapshot 432.24 s)
+[ 434.94 s] I04 not found (metric 1.4, SNR 9.9 dB, snapshot 432.88 s)
+[ 437.70 s] I06 not found (metric 1.4, SNR 10.1 dB, snapshot 435.54 s)
+[ 438.26 s] I05 not found (metric 1.4, SNR 10.6 dB, snapshot 436.08 s)
+[ 440.32 s] I07 not found (metric 1.6, SNR 10.3 dB, snapshot 438.08 s)
+[ 440.70 s] I08 not found (metric 1.6, SNR 9.7 dB, snapshot 438.54 s)
+[ 442.44 s] G01 frame: all-zero data (no navigation message broadcast)
+[ 442.44 s] G04 frame: all-zero data (no navigation message broadcast)
+[ 442.44 s] G28 frame: all-zero data (no navigation message broadcast)
+[ 442.50 s] I10 frame: TOI 228 (corr +1.00) SF2 OK SF3 OK msg 5 | WN 1425 TOW 263286 toec 259200 IODEC 0 health 0 PRN-field 10 |r| 42136 km lat -0.1 lon 129.4
+[ 442.50 s] I12 frame: TOI 228 (corr +1.00) SF2 OK SF3 OK msg 0 | WN 1425 TOW 263286 toec 263100 IODEC 7 health 0 PRN-field 12 |r| 42220 km lat -18.6 lon 115.9
+[ 443.50 s] I11 not found (metric 1.5, SNR 10.0 dB, snapshot 441.20 s)
+[ 443.52 s] I09 not found (metric 1.1, SNR 10.0 dB, snapshot 441.16 s)
+[ 448.04 s] I13 not found (metric 1.5, SNR 10.2 dB, snapshot 445.86 s)
+[ 448.48 s] I14 not found (metric 1.5, SNR 10.2 dB, snapshot 446.26 s)
+[ 453.82 s] I02 not found (metric 1.3, SNR 10.3 dB, snapshot 451.42 s)
+[ 453.84 s] I01 not found (metric 1.4, SNR 10.2 dB, snapshot 451.44 s)
+[ 457.08 s] I03 not found (metric 1.5, SNR 9.8 dB, snapshot 454.32 s)
+[ 457.68 s] I04 not found (metric 1.7, SNR 10.7 dB, snapshot 454.92 s)
+[ 459.84 s] I06 not found (metric 1.3, SNR 9.9 dB, snapshot 457.68 s)
+[ 460.36 s] I05 not found (metric 1.5, SNR 9.9 dB, snapshot 458.24 s)
+[ 460.44 s] G01 frame: all-zero data (no navigation message broadcast)
+[ 460.44 s] G04 frame: all-zero data (no navigation message broadcast)
+[ 460.44 s] G28 frame: all-zero data (no navigation message broadcast)
+[ 460.50 s] I10 frame: TOI 229 (corr +1.00) SF2 OK SF3 OK msg 5 | WN 1425 TOW 263304 toec 259200 IODEC 0 health 0 PRN-field 10 |r| 42136 km lat -0.1 lon 129.4
+[ 460.50 s] I12 frame: TOI 229 (corr +1.00) SF2 OK SF3 OK msg 6 | WN 1425 TOW 263304 toec 263100 IODEC 7 health 0 PRN-field 12 |r| 42220 km lat -18.6 lon 115.9
+[ 462.52 s] I07 not found (metric 1.4, SNR 10.1 dB, snapshot 460.30 s)
+[ 462.84 s] I08 not found (metric 1.3, SNR 9.9 dB, snapshot 460.68 s)
+[ 465.80 s] I11 not found (metric 1.3, SNR 10.0 dB, snapshot 463.48 s)
+[ 465.86 s] I09 not found (metric 1.4, SNR 9.9 dB, snapshot 463.50 s)
+[ 470.24 s] I13 not found (metric 1.3, SNR 9.9 dB, snapshot 468.02 s)
+[ 470.68 s] I14 not found (metric 1.4, SNR 10.8 dB, snapshot 468.46 s)
+[ 476.14 s] I02 not found (metric 1.2, SNR 10.0 dB, snapshot 473.80 s)
+[ 476.18 s] I01 not found (metric 1.6, SNR 10.0 dB, snapshot 473.82 s)
+[ 478.44 s] G01 frame: all-zero data (no navigation message broadcast)
+[ 478.44 s] G04 frame: all-zero data (no navigation message broadcast)
+[ 478.44 s] G28 frame: all-zero data (no navigation message broadcast)
+[ 478.50 s] I10 frame: TOI 230 (corr +1.00) SF2 OK SF3 OK msg 5 | WN 1425 TOW 263322 toec 259200 IODEC 0 health 0 PRN-field 10 |r| 42135 km lat -0.1 lon 129.4
+[ 478.50 s] I12 frame: TOI 230 (corr +1.00) SF2 OK SF3 OK msg 6 | WN 1425 TOW 263322 toec 263100 IODEC 7 health 0 PRN-field 12 |r| 42220 km lat -18.5 lon 115.9
+[ 479.16 s] I03 not found (metric 1.2, SNR 10.1 dB, snapshot 477.06 s)
+[ 479.74 s] I04 not found (metric 1.4, SNR 10.2 dB, snapshot 477.66 s)
+---- t 480.0 s (wall 480.0 s, x1.00), backlog 0.01 s, ring overflows 0, HackRF drops 0, acq queue 0
+  I10 SYNC C/N0  40.4 PLI  0.98 f    +11.5 Hz ovl sync  151 VE/P 0.55 VL/P 0.50 FL 0 nav 25 fr SF2 25 SF3 25 TIME
+  I12 SYNC C/N0  45.7 PLI  0.99 f   +602.3 Hz ovl sync  151 VE/P 0.49 VL/P 0.47 FL 0 nav 25 fr SF2 25 SF3 25 TIME
+  G01 SYNC C/N0  42.8 PLI  0.99 f   -373.4 Hz ovl sync  157 VE/P 0.54 VL/P 0.45 FL 0 nav 25 fr SF2 25 SF3 25 (null data)
+  G04 SYNC C/N0  29.7 PLI  0.79 f  +1477.8 Hz ovl sync  156 VE/P 0.77 VL/P 0.55 FL 0 nav 25 fr SF2 25 SF3 25 (null data)
+  G28 SYNC C/N0  41.7 PLI  0.98 f  -2877.3 Hz ovl sync  157 VE/P 0.52 VL/P 0.52 FL 0 nav 25 fr SF2 25 SF3 25 (null data)
+  C/A G01 NAV      C/N0  44.3 PLI  0.95 f   -368.1 Hz  subframes ok 79 fail 0  EPH  TOW 263341.576
+  C/A G02 NAV      C/N0  42.9 PLI  0.95 f  -1479.7 Hz  subframes ok 79 fail 0  EPH  TOW 263341.574
+  C/A G03 NAV      C/N0  44.4 PLI  0.96 f  +3029.3 Hz  subframes ok 79 fail 0  EPH  TOW 263341.573
+  C/A G10 NAV      C/N0  41.3 PLI  0.91 f  -2984.0 Hz  subframes ok 79 fail 0  EPH  TOW 263341.569
+  C/A G16 NAV      C/N0  42.4 PLI  0.94 f  +3236.6 Hz  subframes ok 79 fail 0  EPH  TOW 263341.573
+  C/A G26 NAV      C/N0  44.8 PLI  0.96 f  +1201.5 Hz  subframes ok 79 fail 0  EPH  TOW 263341.579
+  C/A G28 NAV      C/N0  43.0 PLI  0.95 f  -2874.9 Hz  subframes ok 79 fail 0  EPH  TOW 263341.573
+  C/A G31 NAV      C/N0  44.6 PLI  0.97 f  -1768.8 Hz  subframes ok 79 fail 0  EPH  TOW 263341.580
+  PVT (smoothed)[ISB broadcast] t 479.9 s: 20.1085125 73.9533037 530.7 m | GPS 8 + NavIC 2, ISB -2.6 m, PDOP 2.26, rms 0.97 m | err E -0.5 N +2.1 U -1.6 m | GPS-only err E +0.3 N +1.5 U -4.5 m
+[ 481.92 s] I06 not found (metric 1.5, SNR 10.3 dB, snapshot 479.82 s)
+[ 482.46 s] I05 not found (metric 1.4, SNR 10.3 dB, snapshot 480.34 s)
+[ 484.74 s] I07 not found (metric 1.5, SNR 10.1 dB, snapshot 482.50 s)
+[ 485.08 s] I08 not found (metric 1.5, SNR 9.7 dB, snapshot 482.82 s)
+[ 488.44 s] I11 not found (metric 1.3, SNR 10.2 dB, snapshot 485.78 s)
+[ 488.56 s] I09 not found (metric 1.2, SNR 10.2 dB, snapshot 485.84 s)
+[ 492.34 s] I13 not found (metric 1.4, SNR 10.1 dB, snapshot 490.22 s)
+[ 492.82 s] I14 not found (metric 1.2, SNR 10.0 dB, snapshot 490.66 s)
+[ 496.44 s] G01 frame: all-zero data (no navigation message broadcast)
+[ 496.44 s] G04 frame: all-zero data (no navigation message broadcast)
+[ 496.44 s] G28 frame: all-zero data (no navigation message broadcast)
+[ 496.50 s] I10 frame: TOI 231 (corr +1.00) SF2 OK SF3 OK msg 5 | WN 1425 TOW 263340 toec 259200 IODEC 0 health 0 PRN-field 10 |r| 42135 km lat -0.1 lon 129.4
+[ 496.50 s] I12 frame: TOI 231 (corr +1.00) SF2 OK SF3 OK msg 5 | WN 1425 TOW 263340 toec 263100 IODEC 7 health 0 PRN-field 12 |r| 42220 km lat -18.5 lon 115.9
+[ 498.48 s] I02 not found (metric 1.3, SNR 9.9 dB, snapshot 496.12 s)
+[ 498.54 s] I01 not found (metric 1.7, SNR 10.4 dB, snapshot 496.16 s)
+[ 501.22 s] I03 not found (metric 1.2, SNR 9.9 dB, snapshot 499.14 s)
+[ 501.84 s] I04 not found (metric 1.6, SNR 10.2 dB, snapshot 499.72 s)
+[ 504.02 s] I06 not found (metric 1.4, SNR 10.0 dB, snapshot 501.90 s)
+[ 504.58 s] I05 not found (metric 1.5, SNR 10.6 dB, snapshot 502.44 s)
+[ 506.98 s] I07 not found (metric 1.5, SNR 10.2 dB, snapshot 504.72 s)
+[ 507.30 s] I08 not found (metric 1.4, SNR 10.3 dB, snapshot 505.06 s)
+[ 510.74 s] I11 not found (metric 1.2, SNR 9.7 dB, snapshot 508.42 s)
+[ 510.90 s] I09 not found (metric 1.6, SNR 10.2 dB, snapshot 508.54 s)
+[ 514.44 s] G01 frame: all-zero data (no navigation message broadcast)
+[ 514.44 s] G04 frame: all-zero data (no navigation message broadcast)
+[ 514.44 s] G28 frame: all-zero data (no navigation message broadcast)
+[ 514.46 s] I13 not found (metric 1.7, SNR 10.2 dB, snapshot 512.32 s)
+[ 514.50 s] I10 message 17: NavIC-GPS time offset A0 +8.731 ns, A1 +2.665e-15 s/s, tug 259200 s, WNug 1425, IODT 5 -> ISB -2.62 m
+[ 514.50 s] I10 frame: TOI 232 (corr +1.00) SF2 OK SF3 OK msg 17 | WN 1425 TOW 263358 toec 259200 IODEC 0 health 0 PRN-field 10 |r| 42135 km lat -0.1 lon 129.4
+[ 514.50 s] I12 frame: TOI 232 (corr +1.00) SF2 OK SF3 OK msg 5 | WN 1425 TOW 263358 toec 263100 IODEC 7 health 0 PRN-field 12 |r| 42220 km lat -18.5 lon 115.9
+[ 514.96 s] I14 not found (metric 1.3, SNR 9.8 dB, snapshot 512.80 s)
+[ 521.62 s] I02 not found (metric 1.3, SNR 9.9 dB, snapshot 518.46 s)
+[ 521.66 s] I01 not found (metric 1.4, SNR 10.1 dB, snapshot 518.52 s)
+[ 524.14 s] I03 not found (metric 1.3, SNR 10.4 dB, snapshot 521.20 s)
+[ 524.38 s] I04 not found (metric 1.2, SNR 9.8 dB, snapshot 521.82 s)
+[ 526.58 s] I06 not found (metric 1.6, SNR 10.2 dB, snapshot 524.00 s)
+[ 526.88 s] I05 not found (metric 1.6, SNR 10.1 dB, snapshot 524.56 s)
+[ 529.20 s] I07 not found (metric 1.7, SNR 10.5 dB, snapshot 526.96 s)
+[ 529.46 s] I08 not found (metric 1.2, SNR 10.3 dB, snapshot 527.28 s)
+[ 532.44 s] G01 frame: all-zero data (no navigation message broadcast)
+[ 532.44 s] G04 frame: all-zero data (no navigation message broadcast)
+[ 532.44 s] G28 frame: all-zero data (no navigation message broadcast)
+[ 532.50 s] I10 frame: TOI 233 (corr +1.00) SF2 OK SF3 OK msg 51 | WN 1425 TOW 263376 toec 259200 IODEC 0 health 0 PRN-field 10 |r| 42135 km lat -0.1 lon 129.4
+[ 532.50 s] I12 frame: TOI 233 (corr +1.00) SF2 OK SF3 OK msg 5 | WN 1425 TOW 263376 toec 263100 IODEC 7 health 0 PRN-field 12 |r| 42221 km lat -18.5 lon 115.9
+[ 532.96 s] I11 not found (metric 1.4, SNR 10.0 dB, snapshot 530.72 s)
+[ 533.16 s] I09 not found (metric 1.3, SNR 10.1 dB, snapshot 530.88 s)
+[ 536.60 s] I13 not found (metric 1.6, SNR 10.0 dB, snapshot 534.44 s)
+[ 537.06 s] I14 not found (metric 1.4, SNR 10.2 dB, snapshot 534.94 s)
+---- t 540.0 s (wall 540.0 s, x1.00), backlog 0.01 s, ring overflows 0, HackRF drops 0, acq queue 0
+  I10 SYNC C/N0  41.1 PLI  0.98 f    +14.2 Hz ovl sync  751 VE/P 0.48 VL/P 0.46 FL 0 nav 28 fr SF2 28 SF3 28 TIME
+  I12 SYNC C/N0  46.0 PLI  0.99 f   +605.4 Hz ovl sync  751 VE/P 0.53 VL/P 0.48 FL 0 nav 28 fr SF2 28 SF3 28 TIME
+  G01 SYNC C/N0  43.6 PLI  0.99 f   -405.1 Hz ovl sync  757 VE/P 0.50 VL/P 0.47 FL 0 nav 28 fr SF2 28 SF3 28 (null data)
+  G04 SYNC C/N0  36.1 PLI  0.94 f  +1475.0 Hz ovl sync  756 VE/P 0.39 VL/P 0.69 FL 0 nav 28 fr SF2 28 SF3 28 (null data)
+  G28 SYNC C/N0  41.9 PLI  0.98 f  -2882.6 Hz ovl sync  757 VE/P 0.46 VL/P 0.44 FL 0 nav 28 fr SF2 28 SF3 28 (null data)
+  C/A G01 NAV      C/N0  45.1 PLI  0.96 f   -407.5 Hz  subframes ok 89 fail 0  EPH  TOW 263401.576
+  C/A G02 NAV      C/N0  44.5 PLI  0.95 f  -1498.6 Hz  subframes ok 89 fail 0  EPH  TOW 263401.574
+  C/A G03 NAV      C/N0  44.8 PLI  0.96 f  +3021.8 Hz  subframes ok 89 fail 0  EPH  TOW 263401.573
+  C/A G10 NAV      C/N0  41.9 PLI  0.93 f  -2997.9 Hz  subframes ok 89 fail 0  EPH  TOW 263401.569
+  C/A G16 NAV      C/N0  43.3 PLI  0.95 f  +3234.6 Hz  subframes ok 89 fail 0  EPH  TOW 263401.573
+  C/A G26 NAV      C/N0  44.2 PLI  0.96 f  +1171.8 Hz  subframes ok 89 fail 0  EPH  TOW 263401.579
+  C/A G28 NAV      C/N0  42.7 PLI  0.94 f  -2890.6 Hz  subframes ok 89 fail 0  EPH  TOW 263401.573
+  C/A G31 NAV      C/N0  44.9 PLI  0.96 f  -1803.9 Hz  subframes ok 89 fail 0  EPH  TOW 263401.580
+  PVT (smoothed)[ISB broadcast] t 539.9 s: 20.1085142 73.9533030 532.3 m | GPS 8 + NavIC 2, ISB -2.6 m, PDOP 2.26, rms 0.76 m | err E -0.6 N +2.3 U -0.1 m | GPS-only err E +0.0 N +1.8 U -2.2 m
+[ 543.96 s] I02 not found (metric 1.5, SNR 10.6 dB, snapshot 541.60 s)
+[ 544.02 s] I01 not found (metric 1.3, SNR 10.2 dB, snapshot 541.64 s)
+[ 546.42 s] I03 not found (metric 1.5, SNR 10.1 dB, snapshot 544.12 s)
+[ 546.64 s] I04 not found (metric 1.8, SNR 10.6 dB, snapshot 544.36 s)
+[ 548.92 s] I06 not found (metric 1.5, SNR 9.9 dB, snapshot 546.56 s)
+[ 549.16 s] I05 not found (metric 1.4, SNR 10.0 dB, snapshot 546.86 s)
+[ 550.44 s] G01 frame: all-zero data (no navigation message broadcast)
+[ 550.44 s] G04 frame: all-zero data (no navigation message broadcast)
+[ 550.44 s] G28 frame: all-zero data (no navigation message broadcast)
+[ 550.50 s] I10 frame: TOI 234 (corr +1.00) SF2 OK SF3 OK msg 6 | WN 1425 TOW 263394 toec 259200 IODEC 0 health 0 PRN-field 10 |r| 42135 km lat -0.1 lon 129.4
+[ 550.50 s] I12 frame: TOI 234 (corr +1.00) SF2 OK SF3 OK msg 5 | WN 1425 TOW 263394 toec 263100 IODEC 7 health 0 PRN-field 12 |r| 42221 km lat -18.4 lon 115.9
+[ 551.46 s] I07 not found (metric 1.5, SNR 10.3 dB, snapshot 549.18 s)
+[ 551.70 s] I08 not found (metric 1.5, SNR 10.2 dB, snapshot 549.44 s)
+[ 555.68 s] I11 not found (metric 1.3, SNR 9.9 dB, snapshot 552.94 s)
+[ 555.90 s] I09 not found (metric 1.5, SNR 10.2 dB, snapshot 553.14 s)
+[ 558.76 s] I13 not found (metric 1.2, SNR 10.0 dB, snapshot 556.58 s)
+[ 559.22 s] I14 not found (metric 1.1, SNR 10.2 dB, snapshot 557.04 s)
+[ 566.30 s] I02 not found (metric 1.4, SNR 9.8 dB, snapshot 563.94 s)
+[ 566.38 s] I01 not found (metric 1.4, SNR 10.0 dB, snapshot 564.00 s)
+[ 568.44 s] G01 frame: all-zero data (no navigation message broadcast)
+[ 568.44 s] G04 frame: all-zero data (no navigation message broadcast)
+[ 568.44 s] G28 frame: all-zero data (no navigation message broadcast)
+[ 568.50 s] I10 frame: TOI 235 (corr +1.00) SF2 OK SF3 OK msg 6 | WN 1425 TOW 263412 toec 259200 IODEC 0 health 0 PRN-field 10 |r| 42135 km lat -0.1 lon 129.4
+[ 568.50 s] I12 frame: TOI 235 (corr +1.00) SF2 OK SF3 OK msg 51 | WN 1425 TOW 263412 toec 263100 IODEC 7 health 0 PRN-field 12 |r| 42221 km lat -18.4 lon 115.9
+[ 568.64 s] I03 not found (metric 1.4, SNR 10.4 dB, snapshot 566.40 s)
+[ 568.92 s] I04 not found (metric 1.3, SNR 9.8 dB, snapshot 566.62 s)
+[ 571.12 s] I06 not found (metric 1.3, SNR 9.9 dB, snapshot 568.90 s)
+[ 571.36 s] I05 not found (metric 1.4, SNR 10.3 dB, snapshot 569.14 s)
+[ 573.70 s] I07 not found (metric 1.5, SNR 10.1 dB, snapshot 571.44 s)
+[ 573.96 s] I08 not found (metric 1.4, SNR 10.1 dB, snapshot 571.68 s)
+[ 577.92 s] I11 not found (metric 1.3, SNR 10.2 dB, snapshot 575.66 s)
+[ 578.18 s] I09 not found (metric 1.6, SNR 10.4 dB, snapshot 575.88 s)
+[ 580.94 s] I13 not found (metric 1.5, SNR 9.9 dB, snapshot 578.74 s)
+[ 581.42 s] I14 not found (metric 1.4, SNR 10.0 dB, snapshot 579.20 s)
+[ 586.44 s] G01 frame: all-zero data (no navigation message broadcast)
+[ 586.44 s] G04 frame: all-zero data (no navigation message broadcast)
+[ 586.44 s] G28 frame: all-zero data (no navigation message broadcast)
+[ 586.50 s] I10 frame: TOI 236 (corr +1.00) SF2 OK SF3 OK msg 6 | WN 1425 TOW 263430 toec 259200 IODEC 0 health 0 PRN-field 10 |r| 42135 km lat -0.1 lon 129.4
+[ 586.50 s] I12 frame: TOI 236 (corr +1.00) SF2 OK SF3 OK msg 5 | WN 1425 TOW 263430 toec 263100 IODEC 7 health 0 PRN-field 12 |r| 42221 km lat -18.4 lon 115.9
+[ 588.70 s] I02 not found (metric 1.7, SNR 10.4 dB, snapshot 586.28 s)
+[ 588.86 s] I01 not found (metric 1.7, SNR 10.6 dB, snapshot 586.36 s)
+[ 591.08 s] I03 not found (metric 1.3, SNR 9.9 dB, snapshot 588.62 s)
+[ 591.34 s] I04 not found (metric 1.4, SNR 9.7 dB, snapshot 588.90 s)
+[ 593.54 s] I06 not found (metric 1.5, SNR 10.2 dB, snapshot 591.10 s)
+[ 593.72 s] I05 not found (metric 1.4, SNR 9.9 dB, snapshot 591.34 s)
+[ 595.92 s] I07 not found (metric 1.4, SNR 9.6 dB, snapshot 593.68 s)
+[ 596.20 s] I08 not found (metric 1.3, SNR 10.2 dB, snapshot 593.94 s)
+---- t 600.0 s (wall 600.0 s, x1.00), backlog 0.01 s, ring overflows 0, HackRF drops 0, acq queue 0
+  I10 SYNC C/N0  41.7 PLI  0.98 f    +12.8 Hz ovl sync 1351 VE/P 0.52 VL/P 0.51 FL 0 nav 31 fr SF2 31 SF3 31 TIME
+  I12 SYNC C/N0  46.1 PLI  0.99 f   +606.8 Hz ovl sync 1351 VE/P 0.60 VL/P 0.48 FL 0 nav 31 fr SF2 31 SF3 31 TIME
+  G01 SYNC C/N0  43.4 PLI  0.99 f   -437.7 Hz ovl sync 1357 VE/P 0.40 VL/P 0.48 FL 0 nav 31 fr SF2 31 SF3 31 (null data)
+  G04 SYNC C/N0  35.7 PLI  0.95 f  +1479.3 Hz ovl sync 1356 VE/P 0.50 VL/P 0.39 FL 0 nav 31 fr SF2 31 SF3 31 (null data)
+  G28 SYNC C/N0  41.3 PLI  0.98 f  -2887.9 Hz ovl sync 1357 VE/P 0.51 VL/P 0.49 FL 0 nav 31 fr SF2 31 SF3 31 (null data)
+  C/A G01 NAV      C/N0  44.4 PLI  0.95 f   -441.0 Hz  subframes ok 99 fail 0  EPH  TOW 263461.576
+  C/A G02 NAV      C/N0  42.4 PLI  0.94 f  -1526.4 Hz  subframes ok 99 fail 0  EPH  TOW 263461.573
+  C/A G03 NAV      C/N0  45.2 PLI  0.97 f  +3004.0 Hz  subframes ok 99 fail 0  EPH  TOW 263461.574
+  C/A G10 NAV      C/N0  41.8 PLI  0.92 f  -3026.9 Hz  subframes ok 99 fail 0  EPH  TOW 263461.569
+  C/A G16 NAV      C/N0  42.6 PLI  0.93 f  +3226.0 Hz  subframes ok 99 fail 0  EPH  TOW 263461.573
+  C/A G26 NAV      C/N0  44.6 PLI  0.96 f  +1132.4 Hz  subframes ok 99 fail 0  EPH  TOW 263461.579
+  C/A G28 NAV      C/N0  42.8 PLI  0.94 f  -2885.4 Hz  subframes ok 99 fail 0  EPH  TOW 263461.573
+  C/A G31 NAV      C/N0  46.7 PLI  0.97 f  -1818.3 Hz  subframes ok 99 fail 0  EPH  TOW 263461.580
+  PVT (smoothed)[ISB broadcast] t 599.9 s: 20.1085131 73.9533069 533.1 m | GPS 8 + NavIC 2, ISB -2.6 m, PDOP 2.26, rms 0.78 m | err E -0.2 N +2.1 U +0.7 m | GPS-only err E +0.5 N +1.7 U -1.7 m
+[ 600.18 s] I11 not found (metric 1.6, SNR 10.2 dB, snapshot 597.90 s)
+[ 600.40 s] I09 not found (metric 1.4, SNR 10.4 dB, snapshot 598.16 s)
+[ 603.08 s] I13 not found (metric 1.2, SNR 10.2 dB, snapshot 600.92 s)
+[ 603.54 s] I14 not found (metric 1.2, SNR 9.8 dB, snapshot 601.40 s)
+[ 604.44 s] G01 frame: all-zero data (no navigation message broadcast)
+[ 604.44 s] G04 frame: all-zero data (no navigation message broadcast)
+[ 604.44 s] G28 frame: all-zero data (no navigation message broadcast)
+[ 604.50 s] I10 frame: TOI 237 (corr +1.00) SF2 OK SF3 OK msg 6 | WN 1425 TOW 263448 toec 259200 IODEC 0 health 0 PRN-field 10 |r| 42135 km lat -0.1 lon 129.4
+[ 604.50 s] I12 frame: TOI 237 (corr +1.00) SF2 OK SF3 OK msg 5 | WN 1425 TOW 263448 toec 263100 IODEC 7 health 0 PRN-field 12 |r| 42221 km lat -18.3 lon 115.9
+[ 611.02 s] I02 not found (metric 1.5, SNR 10.2 dB, snapshot 608.68 s)
+[ 611.24 s] I01 not found (metric 1.6, SNR 10.0 dB, snapshot 608.84 s)
+[ 613.36 s] I03 not found (metric 1.4, SNR 10.7 dB, snapshot 611.06 s)
+[ 613.64 s] I04 not found (metric 1.3, SNR 10.0 dB, snapshot 611.32 s)
+[ 615.82 s] I06 not found (metric 1.7, SNR 10.9 dB, snapshot 613.52 s)
+[ 616.14 s] I05 not found (metric 1.4, SNR 10.1 dB, snapshot 613.70 s)
+[ 616.44 s] G10 L1C started from C/A time (TOW 263478.010 s, Doppler -3036 Hz, expected overlay chip 1201)
+[ 616.44 s] G31 L1C started from C/A time (TOW 263478.020 s, Doppler -1833 Hz, expected overlay chip 1202)
+[ 616.46 s] G02 L1C started from C/A time (TOW 263478.040 s, Doppler -1530 Hz, expected overlay chip 1204)
+[ 616.46 s] G03 L1C started from C/A time (TOW 263478.040 s, Doppler +3004 Hz, expected overlay chip 1204)
+[ 616.46 s] G16 L1C started from C/A time (TOW 263478.040 s, Doppler +3239 Hz, expected overlay chip 1204)
+[ 616.46 s] G26 L1C started from C/A time (TOW 263478.040 s, Doppler +1124 Hz, expected overlay chip 1204)
+[ 619.48 s] I07 not found (metric 1.5, SNR 9.7 dB, snapshot 615.90 s)
+[ 619.66 s] I08 not found (metric 1.6, SNR 10.3 dB, snapshot 616.18 s)
+[ 622.44 s] G01 frame: all-zero data (no navigation message broadcast)
+[ 622.44 s] G04 frame: all-zero data (no navigation message broadcast)
+[ 622.44 s] G28 frame: all-zero data (no navigation message broadcast)
+[ 622.44 s] G31 lost (no L1C signal: retry in 10 min)
+[ 622.46 s] G10 lost (no L1C signal: retry in 10 min)
+[ 622.48 s] G02 lost (no L1C signal: retry in 10 min)
+[ 622.48 s] G03 lost (no L1C signal: retry in 10 min)
+[ 622.48 s] G16 lost (no L1C signal: retry in 10 min)
+[ 622.48 s] G26 lost (no L1C signal: retry in 10 min)
+[ 622.50 s] I10 frame: TOI 238 (corr +1.00) SF2 OK SF3 OK msg 0 | WN 1425 TOW 263466 toec 259200 IODEC 0 health 0 PRN-field 10 |r| 42135 km lat -0.1 lon 129.4
+[ 622.50 s] I12 frame: TOI 238 (corr +1.00) SF2 OK SF3 OK msg 8 | WN 1425 TOW 263466 toec 263100 IODEC 7 health 0 PRN-field 12 |r| 42221 km lat -18.3 lon 115.9
+[ 622.52 s] I11 not found (metric 1.3, SNR 9.7 dB, snapshot 620.16 s)
+[ 622.74 s] I09 not found (metric 1.5, SNR 10.5 dB, snapshot 620.38 s)
+[ 625.18 s] I13 not found (metric 1.2, SNR 10.0 dB, snapshot 623.06 s)
+[ 625.66 s] I14 not found (metric 1.4, SNR 10.0 dB, snapshot 623.52 s)
+[ 633.26 s] I02 not found (metric 1.3, SNR 10.2 dB, snapshot 631.00 s)
+[ 633.58 s] I01 not found (metric 1.8, SNR 10.6 dB, snapshot 631.22 s)
+[ 635.64 s] I03 not found (metric 1.4, SNR 9.9 dB, snapshot 633.34 s)
+[ 635.90 s] I04 not found (metric 1.4, SNR 10.0 dB, snapshot 633.62 s)
+[ 638.06 s] I06 not found (metric 1.4, SNR 10.2 dB, snapshot 635.80 s)
+[ 638.38 s] I05 not found (metric 1.6, SNR 10.4 dB, snapshot 636.12 s)
+[ 640.44 s] G01 frame: all-zero data (no navigation message broadcast)
+[ 640.44 s] G04 frame: all-zero data (no navigation message broadcast)
+[ 640.44 s] G28 frame: all-zero data (no navigation message broadcast)
+[ 640.50 s] I10 frame: TOI 239 (corr +1.00) SF2 OK SF3 OK msg 0 | WN 1425 TOW 263484 toec 259200 IODEC 0 health 0 PRN-field 10 |r| 42135 km lat -0.1 lon 129.4
+[ 640.50 s] I12 frame: TOI 239 (corr +1.00) SF2 OK SF3 OK msg 10 | WN 1425 TOW 263484 toec 263100 IODEC 7 health 0 PRN-field 12 |r| 42221 km lat -18.3 lon 115.9
+[ 641.80 s] I07 not found (metric 1.3, SNR 9.8 dB, snapshot 639.46 s)
+[ 641.96 s] I08 not found (metric 1.6, SNR 10.3 dB, snapshot 639.64 s)
+[ 644.78 s] I11 not found (metric 1.8, SNR 10.6 dB, snapshot 642.50 s)
+[ 644.96 s] I09 not found (metric 1.4, SNR 10.1 dB, snapshot 642.72 s)
+[ 647.30 s] I13 not found (metric 1.3, SNR 9.8 dB, snapshot 645.16 s)
+[ 647.76 s] I14 not found (metric 1.9, SNR 10.5 dB, snapshot 645.64 s)
+[ 655.46 s] I02 not found (metric 1.4, SNR 10.1 dB, snapshot 653.24 s)
+[ 655.92 s] I01 not found (metric 1.6, SNR 9.9 dB, snapshot 653.56 s)
+[ 658.00 s] I03 not found (metric 1.4, SNR 9.9 dB, snapshot 655.62 s)
+[ 658.26 s] I04 not found (metric 1.2, SNR 9.8 dB, snapshot 655.88 s)
+[ 658.44 s] G01 frame: all-zero data (no navigation message broadcast)
+[ 658.44 s] G04 frame: all-zero data (no navigation message broadcast)
+[ 658.44 s] G28 frame: all-zero data (no navigation message broadcast)
+[ 658.50 s] I10 frame: TOI 240 (corr +1.00) SF2 OK SF3 OK msg 0 | WN 1425 TOW 263502 toec 259200 IODEC 0 health 0 PRN-field 10 |r| 42135 km lat -0.1 lon 129.4
+[ 658.50 s] I12 frame: TOI 240 (corr +1.00) SF2 OK SF3 OK msg 6 | WN 1425 TOW 263502 toec 263100 IODEC 7 health 0 PRN-field 12 |r| 42221 km lat -18.2 lon 115.9
+---- t 660.0 s (wall 660.0 s, x1.00), backlog 0.01 s, ring overflows 0, HackRF drops 0, acq queue 0
+  I10 SYNC C/N0  42.1 PLI  0.98 f    +12.0 Hz ovl sync  151 VE/P 0.50 VL/P 0.52 FL 0 nav 35 fr SF2 35 SF3 35 TIME
+  I12 SYNC C/N0  46.1 PLI  0.99 f   +610.5 Hz ovl sync  151 VE/P 0.50 VL/P 0.44 FL 0 nav 35 fr SF2 35 SF3 35 TIME
+  G01 SYNC C/N0  44.5 PLI  0.99 f   -471.0 Hz ovl sync  157 VE/P 0.50 VL/P 0.44 FL 0 nav 35 fr SF2 35 SF3 35 (null data)
+  G04 SYNC C/N0  34.0 PLI  0.92 f  +1482.8 Hz ovl sync  156 VE/P 0.37 VL/P 0.67 FL 0 nav 35 fr SF2 35 SF3 35 (null data)
+  G28 SYNC C/N0  41.3 PLI  0.98 f  -2894.8 Hz ovl sync  157 VE/P 0.52 VL/P 0.47 FL 0 nav 35 fr SF2 35 SF3 35 (null data)
+  C/A G01 NAV      C/N0  45.1 PLI  0.97 f   -475.4 Hz  subframes ok 109 fail 0  EPH  TOW 263521.576
+  C/A G02 NAV      C/N0  44.8 PLI  0.95 f  -1540.1 Hz  subframes ok 109 fail 0  EPH  TOW 263521.573
+  C/A G03 NAV      C/N0  42.9 PLI  0.95 f  +3005.7 Hz  subframes ok 109 fail 0  EPH  TOW 263521.574
+  C/A G10 NAV      C/N0  39.0 PLI  0.88 f  -3040.2 Hz  subframes ok 109 fail 0  EPH  TOW 263521.569
+  C/A G16 NAV      C/N0  41.0 PLI  0.92 f  +3214.4 Hz  subframes ok 109 fail 0  EPH  TOW 263521.573
+  C/A G26 NAV      C/N0  44.0 PLI  0.96 f  +1099.4 Hz  subframes ok 109 fail 0  EPH  TOW 263521.579
+  C/A G28 NAV      C/N0  42.2 PLI  0.93 f  -2900.3 Hz  subframes ok 109 fail 0  EPH  TOW 263521.573
+  C/A G31 NAV      C/N0  45.2 PLI  0.96 f  -1838.8 Hz  subframes ok 109 fail 0  EPH  TOW 263521.580
+  PVT (smoothed)[ISB broadcast] t 659.9 s: 20.1085184 73.9533095 532.2 m | GPS 8 + NavIC 2, ISB -2.6 m, PDOP 2.27, rms 0.75 m | err E +0.1 N +2.7 U -0.2 m | GPS-only err E +1.0 N +2.3 U -3.2 m
+[ 660.30 s] I06 not found (metric 1.2, SNR 9.8 dB, snapshot 658.04 s)
+[ 660.62 s] I05 not found (metric 1.7, SNR 10.6 dB, snapshot 658.36 s)
+[ 664.14 s] I07 not found (metric 1.5, SNR 10.3 dB, snapshot 661.78 s)
+[ 664.24 s] I08 not found (metric 1.5, SNR 10.1 dB, snapshot 661.94 s)
+[ 667.08 s] I11 not found (metric 1.6, SNR 10.4 dB, snapshot 664.76 s)
+[ 667.22 s] I09 not found (metric 1.8, SNR 11.0 dB, snapshot 664.94 s)
+[ 669.50 s] I13 not found (metric 1.6, SNR 10.4 dB, snapshot 667.28 s)
+[ 669.92 s] I14 not found (metric 1.2, SNR 10.2 dB, snapshot 667.74 s)
+[ 676.44 s] G01 frame: all-zero data (no navigation message broadcast)
+[ 676.44 s] G04 frame: all-zero data (no navigation message broadcast)
+[ 676.44 s] G28 frame: all-zero data (no navigation message broadcast)
+[ 676.50 s] I10 frame: TOI 241 (corr +1.00) SF2 OK SF3 OK msg 51 | WN 1425 TOW 263520 toec 259200 IODEC 0 health 0 PRN-field 10 |r| 42135 km lat -0.1 lon 129.4
+[ 676.50 s] I12 frame: TOI 241 (corr +1.00) SF2 OK SF3 OK msg 6 | WN 1425 TOW 263520 toec 263100 IODEC 7 health 0 PRN-field 12 |r| 42221 km lat -18.2 lon 115.9
+[ 677.62 s] I02 not found (metric 1.5, SNR 10.1 dB, snapshot 675.44 s)
+[ 678.08 s] I01 not found (metric 1.4, SNR 9.9 dB, snapshot 675.90 s)
+[ 680.24 s] I03 not found (metric 1.3, SNR 9.9 dB, snapshot 677.98 s)
+[ 680.62 s] I04 not found (metric 1.4, SNR 9.7 dB, snapshot 678.24 s)
+[ 683.04 s] C/A G32 acquired: 7.7 dB, Doppler -1148 Hz
+[ 683.74 s] I06 not found (metric 1.4, SNR 10.1 dB, snapshot 680.28 s)
+[ 683.84 s] I05 not found (metric 1.3, SNR 9.7 dB, snapshot 680.60 s)
+[ 686.50 s] I07 not found (metric 1.4, SNR 10.0 dB, snapshot 684.12 s)
+[ 686.58 s] I08 not found (metric 1.4, SNR 9.8 dB, snapshot 684.22 s)
+[ 689.40 s] I11 not found (metric 1.6, SNR 10.4 dB, snapshot 687.06 s)
+[ 689.50 s] I09 not found (metric 1.3, SNR 10.0 dB, snapshot 687.20 s)
+[ 691.66 s] I13 not found (metric 1.3, SNR 10.3 dB, snapshot 689.48 s)
+[ 692.06 s] I14 not found (metric 1.0, SNR 10.0 dB, snapshot 689.90 s)
+[ 694.44 s] G32 L1C started from C/A time (TOW 263556.010 s, Doppler -1185 Hz, expected overlay chip 1)
+[ 694.44 s] G01 frame: all-zero data (no navigation message broadcast)
+[ 694.44 s] G04 frame: all-zero data (no navigation message broadcast)
+[ 694.44 s] G28 frame: all-zero data (no navigation message broadcast)
+[ 694.50 s] I10 frame: TOI 242 (corr +1.00) SF2 OK SF3 OK msg 5 | WN 1425 TOW 263538 toec 259200 IODEC 0 health 0 PRN-field 10 |r| 42135 km lat -0.1 lon 129.4
+[ 694.50 s] I12 frame: TOI 242 (corr +1.00) SF2 OK SF3 OK msg 6 | WN 1425 TOW 263538 toec 263100 IODEC 7 health 0 PRN-field 12 |r| 42221 km lat -18.2 lon 115.8
+[ 699.78 s] I02 not found (metric 1.4, SNR 10.3 dB, snapshot 697.60 s)
+[ 700.24 s] I01 not found (metric 1.4, SNR 10.1 dB, snapshot 698.06 s)
+[ 700.46 s] G32 lost (no L1C signal: retry in 10 min)
+[ 702.40 s] I03 not found (metric 1.5, SNR 10.2 dB, snapshot 700.22 s)
+[ 702.82 s] I04 not found (metric 1.3, SNR 9.8 dB, snapshot 700.60 s)
+[ 706.02 s] I06 not found (metric 1.4, SNR 9.8 dB, snapshot 703.72 s)
+[ 706.14 s] I05 not found (metric 1.2, SNR 10.1 dB, snapshot 703.82 s)
+[ 706.44 s] C/A G32 ephemeris: week 2449 IODE 23 toe 266400 health 0 sqrtA 5153.635 e 0.00997
+[ 708.78 s] I07 not found (metric 1.2, SNR 10.2 dB, snapshot 706.48 s)
+[ 708.92 s] I08 not found (metric 1.6, SNR 10.1 dB, snapshot 706.56 s)
+[ 711.82 s] I11 not found (metric 1.2, SNR 10.1 dB, snapshot 709.38 s)
+[ 711.96 s] I09 not found (metric 1.2, SNR 10.4 dB, snapshot 709.48 s)
+[ 712.44 s] G01 frame: all-zero data (no navigation message broadcast)
+[ 712.44 s] G04 frame: all-zero data (no navigation message broadcast)
+[ 712.44 s] G28 frame: all-zero data (no navigation message broadcast)
+[ 712.50 s] I10 frame: TOI 243 (corr +1.00) SF2 OK SF3 OK msg 5 | WN 1425 TOW 263556 toec 259200 IODEC 0 health 0 PRN-field 10 |r| 42135 km lat -0.1 lon 129.4
+[ 712.50 s] I12 frame: TOI 243 (corr +1.00) SF2 OK SF3 OK msg 51 | WN 1425 TOW 263556 toec 263100 IODEC 7 health 0 PRN-field 12 |r| 42221 km lat -18.1 lon 115.8
+[ 714.80 s] I13 not found (metric 1.6, SNR 10.1 dB, snapshot 711.64 s)
+[ 715.00 s] I14 not found (metric 1.3, SNR 9.7 dB, snapshot 712.04 s)
+---- t 720.0 s (wall 720.0 s, x1.00), backlog 0.01 s, ring overflows 0, HackRF drops 0, acq queue 0
+  I10 SYNC C/N0  41.3 PLI  0.98 f    +11.3 Hz ovl sync  751 VE/P 0.49 VL/P 0.48 FL 0 nav 38 fr SF2 38 SF3 38 TIME
+  I12 SYNC C/N0  46.0 PLI  0.99 f   +612.1 Hz ovl sync  751 VE/P 0.50 VL/P 0.48 FL 0 nav 38 fr SF2 38 SF3 38 TIME
+  G01 SYNC C/N0  44.6 PLI  0.99 f   -504.5 Hz ovl sync  757 VE/P 0.48 VL/P 0.50 FL 0 nav 38 fr SF2 38 SF3 38 (null data)
+  G04 SYNC C/N0  30.5 PLI  0.78 f  +1484.5 Hz ovl sync  756 VE/P 0.54 VL/P 0.45 FL 0 nav 38 fr SF2 38 SF3 38 (null data)
+  G28 SYNC C/N0  41.7 PLI  0.98 f  -2901.1 Hz ovl sync  757 VE/P 0.47 VL/P 0.56 FL 0 nav 38 fr SF2 38 SF3 38 (null data)
+  C/A G01 NAV      C/N0  45.9 PLI  0.97 f   -501.8 Hz  subframes ok 119 fail 0  EPH  TOW 263581.576
+  C/A G02 NAV      C/N0  43.2 PLI  0.95 f  -1567.2 Hz  subframes ok 119 fail 0  EPH  TOW 263581.573
+  C/A G03 NAV      C/N0  43.1 PLI  0.94 f  +2990.4 Hz  subframes ok 119 fail 0  EPH  TOW 263581.574
+  C/A G10 NAV      C/N0  41.1 PLI  0.91 f  -3063.8 Hz  subframes ok 119 fail 0  EPH  TOW 263581.569
+  C/A G16 NAV      C/N0  41.6 PLI  0.93 f  +3225.2 Hz  subframes ok 119 fail 0  EPH  TOW 263581.573
+  C/A G26 NAV      C/N0  45.1 PLI  0.96 f  +1059.8 Hz  subframes ok 119 fail 0  EPH  TOW 263581.579
+  C/A G28 NAV      C/N0  42.5 PLI  0.94 f  -2896.1 Hz  subframes ok 119 fail 0  EPH  TOW 263581.573
+  C/A G31 NAV      C/N0  45.6 PLI  0.96 f  -1866.8 Hz  subframes ok 119 fail 0  EPH  TOW 263581.580
+  C/A G32 NAV      C/N0  37.0 PLI  0.77 f  -1209.3 Hz  subframes ok 5 fail 0  EPH  TOW 263581.569
+  PVT (smoothed)[ISB broadcast] t 719.9 s: 20.1085206 73.9533059 532.8 m | GPS 9 + NavIC 2, ISB -2.6 m, PDOP 2.10, rms 0.96 m | err E -0.3 N +3.0 U +0.4 m | GPS-only err E +0.3 N +2.5 U -1.3 m
+[ 721.90 s] I02 not found (metric 1.5, SNR 10.3 dB, snapshot 719.76 s)
+[ 722.34 s] I01 not found (metric 1.2, SNR 10.2 dB, snapshot 720.22 s)
+[ 724.64 s] I03 not found (metric 1.6, SNR 10.5 dB, snapshot 722.38 s)
+[ 725.06 s] I04 not found (metric 1.3, SNR 9.8 dB, snapshot 722.80 s)
+[ 728.32 s] I06 not found (metric 1.2, SNR 10.1 dB, snapshot 726.00 s)
+[ 728.46 s] I05 not found (metric 1.2, SNR 10.1 dB, snapshot 726.12 s)
+[ 730.44 s] G01 frame: all-zero data (no navigation message broadcast)
+[ 730.44 s] G04 frame: all-zero data (no navigation message broadcast)
+[ 730.44 s] G28 frame: all-zero data (no navigation message broadcast)
+[ 730.50 s] I10 frame: TOI 244 (corr +1.00) SF2 OK SF3 OK msg 5 | WN 1425 TOW 263574 toec 259200 IODEC 0 health 0 PRN-field 10 |r| 42135 km lat -0.1 lon 129.4
+[ 730.50 s] I12 frame: TOI 244 (corr +1.00) SF2 OK SF3 OK msg 6 | WN 1425 TOW 263574 toec 263100 IODEC 7 health 0 PRN-field 12 |r| 42221 km lat -18.1 lon 115.8
+[ 731.10 s] I07 not found (metric 1.8, SNR 10.6 dB, snapshot 728.76 s)
+[ 731.20 s] I08 not found (metric 1.3, SNR 9.7 dB, snapshot 728.90 s)
+[ 734.08 s] I11 not found (metric 1.3, SNR 10.0 dB, snapshot 731.80 s)
+[ 734.24 s] I09 not found (metric 1.5, SNR 10.2 dB, snapshot 731.94 s)
+[ 737.10 s] I13 not found (metric 1.4, SNR 9.9 dB, snapshot 734.78 s)
+[ 737.26 s] I14 not found (metric 1.6, SNR 9.9 dB, snapshot 734.98 s)
+[ 744.00 s] I02 not found (metric 1.4, SNR 9.7 dB, snapshot 741.88 s)
+[ 744.48 s] I01 not found (metric 1.6, SNR 10.3 dB, snapshot 742.32 s)
+[ 747.60 s] I03 not found (metric 1.3, SNR 9.7 dB, snapshot 744.62 s)
+[ 748.08 s] I04 not found (metric 1.5, SNR 10.5 dB, snapshot 745.04 s)
+[ 748.44 s] G01 frame: all-zero data (no navigation message broadcast)
+[ 748.44 s] G04 frame: all-zero data (no navigation message broadcast)
+[ 748.44 s] G28 frame: all-zero data (no navigation message broadcast)
+[ 748.50 s] I10 frame: TOI 245 (corr +1.00) SF2 OK SF3 OK msg 5 | WN 1425 TOW 263592 toec 259200 IODEC 0 health 0 PRN-field 10 |r| 42135 km lat -0.1 lon 129.4
+[ 748.50 s] I12 frame: TOI 245 (corr +1.00) SF2 OK SF3 OK msg 6 | WN 1425 TOW 263592 toec 263100 IODEC 7 health 0 PRN-field 12 |r| 42221 km lat -18.1 lon 115.8
+[ 750.52 s] I06 not found (metric 1.5, SNR 9.9 dB, snapshot 748.30 s)
+[ 750.72 s] I05 not found (metric 1.4, SNR 10.0 dB, snapshot 748.44 s)
+[ 753.42 s] I07 not found (metric 1.2, SNR 9.8 dB, snapshot 751.08 s)
+[ 753.46 s] I08 not found (metric 1.4, SNR 10.4 dB, snapshot 751.18 s)
+[ 756.38 s] I11 not found (metric 1.4, SNR 10.3 dB, snapshot 754.06 s)
+[ 756.50 s] I09 not found (metric 1.4, SNR 10.9 dB, snapshot 754.22 s)
+[ 759.42 s] I13 not found (metric 1.7, SNR 10.1 dB, snapshot 757.08 s)
+[ 759.60 s] I14 not found (metric 1.5, SNR 10.0 dB, snapshot 757.24 s)
+[ 766.16 s] I02 not found (metric 1.3, SNR 10.2 dB, snapshot 763.98 s)
+[ 766.44 s] G01 frame: all-zero data (no navigation message broadcast)
+[ 766.44 s] G04 frame: all-zero data (no navigation message broadcast)
+[ 766.44 s] G28 frame: all-zero data (no navigation message broadcast)
+[ 766.50 s] I10 frame: TOI 246 (corr +1.00) SF2 OK SF3 OK msg 5 | WN 1425 TOW 263610 toec 259200 IODEC 0 health 0 PRN-field 10 |r| 42135 km lat -0.1 lon 129.4
+[ 766.50 s] I12 frame: TOI 246 (corr +1.00) SF2 OK SF3 OK msg 6 | WN 1425 TOW 263610 toec 263100 IODEC 7 health 0 PRN-field 12 |r| 42221 km lat -18.1 lon 115.8
+[ 766.62 s] I01 not found (metric 1.5, SNR 10.1 dB, snapshot 764.46 s)
+[ 769.70 s] I03 not found (metric 1.6, SNR 10.1 dB, snapshot 767.58 s)
+[ 770.20 s] I04 not found (metric 1.2, SNR 9.8 dB, snapshot 768.06 s)
+[ 772.74 s] I06 not found (metric 1.4, SNR 10.0 dB, snapshot 770.50 s)
+[ 772.98 s] I05 not found (metric 1.5, SNR 10.1 dB, snapshot 770.70 s)
+[ 775.74 s] I07 not found (metric 1.7, SNR 10.4 dB, snapshot 773.40 s)
+[ 775.78 s] I08 not found (metric 1.4, SNR 10.2 dB, snapshot 773.44 s)
+[ 779.20 s] I11 not found (metric 1.3, SNR 10.1 dB, snapshot 776.36 s)
+[ 779.30 s] I09 not found (metric 1.4, SNR 9.9 dB, snapshot 776.48 s)
+---- t 780.0 s (wall 780.0 s, x1.00), backlog 0.01 s, ring overflows 0, HackRF drops 0, acq queue 0
+  I10 SYNC C/N0  41.9 PLI  0.98 f    +13.8 Hz ovl sync 1351 VE/P 0.54 VL/P 0.38 FL 0 nav 41 fr SF2 41 SF3 41 TIME
+  I12 SYNC C/N0  46.7 PLI  0.99 f   +614.8 Hz ovl sync 1351 VE/P 0.53 VL/P 0.48 FL 0 nav 41 fr SF2 41 SF3 41 TIME
+  G01 SYNC C/N0  44.3 PLI  0.99 f   -534.4 Hz ovl sync 1357 VE/P 0.50 VL/P 0.46 FL 0 nav 41 fr SF2 41 SF3 41 (null data)
+  G04 SYNC C/N0  34.5 PLI  0.91 f  +1481.5 Hz ovl sync 1356 VE/P 0.49 VL/P 0.74 FL 0 nav 41 fr SF2 41 SF3 41 (null data)
+  G28 SYNC C/N0  42.5 PLI  0.98 f  -2907.3 Hz ovl sync 1357 VE/P 0.42 VL/P 0.52 FL 0 nav 41 fr SF2 41 SF3 41 (null data)
+  C/A G01 NAV      C/N0  44.7 PLI  0.96 f   -533.5 Hz  subframes ok 129 fail 0  EPH  TOW 263641.576
+  C/A G02 NAV      C/N0  43.4 PLI  0.95 f  -1584.1 Hz  subframes ok 129 fail 0  EPH  TOW 263641.573
+  C/A G03 NAV      C/N0  42.3 PLI  0.94 f  +2989.8 Hz  subframes ok 129 fail 0  EPH  TOW 263641.574
+  C/A G10 NAV      C/N0  40.9 PLI  0.91 f  -3081.1 Hz  subframes ok 129 fail 0  EPH  TOW 263641.569
+  C/A G16 NAV      C/N0  42.4 PLI  0.94 f  +3216.8 Hz  subframes ok 129 fail 0  EPH  TOW 263641.574
+  C/A G26 NAV      C/N0  44.6 PLI  0.96 f  +1025.8 Hz  subframes ok 129 fail 0  EPH  TOW 263641.579
+  C/A G28 NAV      C/N0  41.1 PLI  0.92 f  -2897.4 Hz  subframes ok 129 fail 0  EPH  TOW 263641.573
+  C/A G31 NAV      C/N0  46.4 PLI  0.97 f  -1890.8 Hz  subframes ok 129 fail 0  EPH  TOW 263641.580
+  C/A G32 NAV      C/N0  39.0 PLI  0.85 f  -1193.0 Hz  subframes ok 15 fail 0  EPH  TOW 263641.569
+  PVT (smoothed)[ISB broadcast] t 779.9 s: 20.1085284 73.9533060 531.4 m | GPS 9 + NavIC 2, ISB -2.6 m, PDOP 2.10, rms 0.72 m | err E -0.3 N +3.8 U -1.0 m | GPS-only err E +0.5 N +3.3 U -3.4 m
+[ 781.98 s] I13 not found (metric 1.8, SNR 10.6 dB, snapshot 779.40 s)
+[ 782.12 s] I14 not found (metric 1.4, SNR 10.1 dB, snapshot 779.58 s)
+[ 784.44 s] G01 frame: all-zero data (no navigation message broadcast)
+[ 784.44 s] G04 frame: all-zero data (no navigation message broadcast)
+[ 784.44 s] G28 frame: all-zero data (no navigation message broadcast)
+[ 784.50 s] I10 frame: TOI 247 (corr +1.00) SF2 OK SF3 OK msg 5 | WN 1425 TOW 263628 toec 259200 IODEC 0 health 0 PRN-field 10 |r| 42135 km lat -0.1 lon 129.4
+[ 784.50 s] I12 frame: TOI 247 (corr +1.00) SF2 OK SF3 OK msg 5 | WN 1425 TOW 263628 toec 263100 IODEC 7 health 0 PRN-field 12 |r| 42221 km lat -18.0 lon 115.8
+[ 788.32 s] I02 not found (metric 1.4, SNR 9.8 dB, snapshot 786.14 s)
+[ 788.78 s] I01 not found (metric 1.4, SNR 9.8 dB, snapshot 786.60 s)
+[ 791.80 s] I03 not found (metric 1.1, SNR 9.6 dB, snapshot 789.68 s)
+[ 792.30 s] I04 not found (metric 1.7, SNR 10.5 dB, snapshot 790.18 s)
+[ 795.02 s] I06 not found (metric 1.3, SNR 10.0 dB, snapshot 792.72 s)
+[ 795.20 s] I05 not found (metric 1.4, SNR 9.8 dB, snapshot 792.96 s)
+[ 798.08 s] I08 not found (metric 1.2, SNR 9.7 dB, snapshot 795.76 s)
+[ 798.10 s] I07 not found (metric 1.7, SNR 10.5 dB, snapshot 795.72 s)
+[ 801.52 s] I11 not found (metric 1.5, SNR 9.9 dB, snapshot 799.18 s)
+[ 801.56 s] I09 not found (metric 1.2, SNR 10.3 dB, snapshot 799.28 s)
+[ 802.44 s] G01 frame: all-zero data (no navigation message broadcast)
+[ 802.44 s] G04 frame: all-zero data (no navigation message broadcast)
+[ 802.44 s] G28 frame: all-zero data (no navigation message broadcast)
+[ 802.50 s] I10 frame: TOI 248 (corr +1.00) SF2 OK SF3 OK msg 10 | WN 1425 TOW 263646 toec 259200 IODEC 0 health 0 PRN-field 10 |r| 42135 km lat -0.1 lon 129.4
+[ 802.50 s] I12 frame: TOI 248 (corr +1.00) SF2 OK SF3 OK msg 5 | WN 1425 TOW 263646 toec 263100 IODEC 7 health 0 PRN-field 12 |r| 42222 km lat -18.0 lon 115.8
+[ 804.26 s] I13 not found (metric 1.4, SNR 10.4 dB, snapshot 801.96 s)
+[ 804.34 s] I14 not found (metric 1.3, SNR 10.2 dB, snapshot 802.10 s)
+[ 810.54 s] I02 not found (metric 1.4, SNR 10.0 dB, snapshot 808.30 s)
+[ 811.08 s] I01 not found (metric 1.5, SNR 10.4 dB, snapshot 808.76 s)
+[ 813.94 s] I03 not found (metric 1.4, SNR 9.9 dB, snapshot 811.78 s)
+[ 814.44 s] I04 not found (metric 1.3, SNR 9.7 dB, snapshot 812.28 s)
+[ 817.36 s] I06 not found (metric 1.2, SNR 9.7 dB, snapshot 815.00 s)
+[ 817.52 s] I05 not found (metric 1.2, SNR 9.5 dB, snapshot 815.18 s)
+[ 820.40 s] I08 not found (metric 1.5, SNR 9.6 dB, snapshot 818.06 s)
+[ 820.44 s] G01 frame: all-zero data (no navigation message broadcast)
+[ 820.44 s] G04 frame: all-zero data (no navigation message broadcast)
+[ 820.44 s] G28 frame: all-zero data (no navigation message broadcast)
+[ 820.44 s] I07 not found (metric 1.6, SNR 9.9 dB, snapshot 818.08 s)
+[ 820.50 s] I10 frame: TOI 249 (corr +1.00) SF2 OK SF3 OK msg 51 | WN 1425 TOW 263664 toec 259200 IODEC 0 health 0 PRN-field 10 |r| 42135 km lat -0.1 lon 129.4
+[ 820.50 s] I12 frame: TOI 249 (corr +1.00) SF2 OK SF3 OK msg 5 | WN 1425 TOW 263664 toec 263100 IODEC 7 health 0 PRN-field 12 |r| 42222 km lat -18.0 lon 115.8
+[ 823.86 s] I11 not found (metric 1.5, SNR 10.1 dB, snapshot 821.50 s)
+[ 823.92 s] I09 not found (metric 1.3, SNR 10.1 dB, snapshot 821.54 s)
+[ 826.56 s] I13 not found (metric 1.4, SNR 9.9 dB, snapshot 824.24 s)
+[ 826.66 s] I14 not found (metric 1.4, SNR 10.2 dB, snapshot 824.32 s)
+[ 832.70 s] I02 not found (metric 1.3, SNR 10.0 dB, snapshot 830.52 s)
+[ 833.28 s] I01 not found (metric 1.6, SNR 10.1 dB, snapshot 831.06 s)
+[ 836.06 s] I03 not found (metric 1.9, SNR 10.6 dB, snapshot 833.92 s)
+[ 836.52 s] I04 not found (metric 1.3, SNR 10.3 dB, snapshot 834.42 s)
+[ 838.44 s] G01 frame: all-zero data (no navigation message broadcast)
+[ 838.44 s] G04 frame: all-zero data (no navigation message broadcast)
+[ 838.44 s] G28 frame: all-zero data (no navigation message broadcast)
+[ 838.50 s] I10 frame: TOI 250 (corr +1.00) SF2 OK SF3 OK msg 8 | WN 1425 TOW 263682 toec 259200 IODEC 0 health 0 PRN-field 10 |r| 42135 km lat -0.1 lon 129.4
+[ 838.50 s] I12 frame: TOI 250 (corr +1.00) SF2 OK SF3 OK msg 5 | WN 1425 TOW 263682 toec 263100 IODEC 7 health 0 PRN-field 12 |r| 42222 km lat -17.9 lon 115.8
+[ 839.62 s] I06 not found (metric 1.4, SNR 10.4 dB, snapshot 837.34 s)
+[ 839.80 s] I05 not found (metric 1.4, SNR 10.0 dB, snapshot 837.50 s)
+---- t 840.0 s (wall 840.0 s, x1.00), backlog 0.01 s, ring overflows 0, HackRF drops 0, acq queue 0
+  I10 SYNC C/N0  40.7 PLI  0.98 f    +11.6 Hz ovl sync  151 VE/P 0.43 VL/P 0.48 FL 0 nav 45 fr SF2 45 SF3 45 TIME
+  I12 SYNC C/N0  46.9 PLI  0.99 f   +619.4 Hz ovl sync  151 VE/P 0.52 VL/P 0.47 FL 0 nav 45 fr SF2 45 SF3 45 TIME
+  G01 SYNC C/N0  45.0 PLI  0.99 f   -566.2 Hz ovl sync  157 VE/P 0.56 VL/P 0.43 FL 0 nav 45 fr SF2 45 SF3 45 (null data)
+  G04 SYNC C/N0  35.2 PLI  0.90 f  +1493.3 Hz ovl sync  156 VE/P 0.43 VL/P 0.45 FL 0 nav 45 fr SF2 45 SF3 45 (null data)
+  G28 SYNC C/N0  39.2 PLI  0.97 f  -2911.4 Hz ovl sync  157 VE/P 0.54 VL/P 0.35 FL 0 nav 45 fr SF2 45 SF3 45 (null data)
+  C/A G01 NAV      C/N0  45.6 PLI  0.97 f   -563.9 Hz  subframes ok 139 fail 0  EPH  TOW 263701.575
+  C/A G02 NAV      C/N0  43.4 PLI  0.95 f  -1594.8 Hz  subframes ok 139 fail 0  EPH  TOW 263701.573
+  C/A G03 NAV      C/N0  43.5 PLI  0.95 f  +2968.8 Hz  subframes ok 139 fail 0  EPH  TOW 263701.574
+  C/A G10 NAV      C/N0  41.6 PLI  0.91 f  -3097.1 Hz  subframes ok 139 fail 0  EPH  TOW 263701.568
+  C/A G16 NAV      C/N0  41.9 PLI  0.92 f  +3192.5 Hz  subframes ok 139 fail 0  EPH  TOW 263701.574
+  C/A G26 NAV      C/N0  45.3 PLI  0.97 f   +990.4 Hz  subframes ok 139 fail 0  EPH  TOW 263701.579
+  C/A G28 NAV      C/N0  40.1 PLI  0.90 f  -2915.5 Hz  subframes ok 139 fail 0  EPH  TOW 263701.573
+  C/A G31 NAV      C/N0  45.9 PLI  0.97 f  -1913.8 Hz  subframes ok 139 fail 0  EPH  TOW 263701.580
+  C/A G32 NAV      C/N0  39.5 PLI  0.87 f  -1204.2 Hz  subframes ok 25 fail 0  EPH  TOW 263701.569
+  PVT (smoothed)[ISB broadcast] t 839.9 s: 20.1085309 73.9533013 531.1 m | GPS 9 + NavIC 2, ISB -2.6 m, PDOP 2.10, rms 0.68 m | err E -0.8 N +4.1 U -1.3 m | GPS-only err E -0.1 N +3.6 U -3.5 m
+[ 843.16 s] I08 not found (metric 1.7, SNR 10.4 dB, snapshot 840.38 s)
+[ 843.22 s] I07 not found (metric 1.2, SNR 9.9 dB, snapshot 840.42 s)
+[ 846.26 s] I11 not found (metric 1.4, SNR 10.2 dB, snapshot 843.84 s)
+[ 846.30 s] I09 not found (metric 1.4, SNR 10.3 dB, snapshot 843.90 s)
+[ 848.88 s] I13 not found (metric 1.2, SNR 9.9 dB, snapshot 846.54 s)
+[ 848.98 s] I14 not found (metric 1.5, SNR 10.0 dB, snapshot 846.64 s)
+[ 854.82 s] I02 not found (metric 1.4, SNR 10.2 dB, snapshot 852.68 s)
+[ 855.36 s] I01 not found (metric 1.7, SNR 10.5 dB, snapshot 853.26 s)
+[ 856.44 s] G01 frame: all-zero data (no navigation message broadcast)
+[ 856.44 s] G04 frame: all-zero data (no navigation message broadcast)
+[ 856.44 s] G28 frame: all-zero data (no navigation message broadcast)
+[ 856.50 s] I10 frame: TOI 251 (corr +1.00) SF2 OK SF3 OK msg 0 | WN 1425 TOW 263700 toec 259200 IODEC 0 health 0 PRN-field 10 |r| 42135 km lat -0.1 lon 129.4
+[ 856.50 s] I12 frame: TOI 251 (corr +1.00) SF2 OK SF3 OK msg 51 | WN 1425 TOW 263700 toec 263100 IODEC 7 health 0 PRN-field 12 |r| 42222 km lat -17.9 lon 115.8
+[ 858.22 s] I03 not found (metric 1.4, SNR 9.8 dB, snapshot 856.04 s)
+[ 858.62 s] I04 not found (metric 1.3, SNR 9.9 dB, snapshot 856.50 s)
+[ 861.94 s] I06 not found (metric 1.4, SNR 10.2 dB, snapshot 859.60 s)
+[ 862.08 s] I05 not found (metric 1.3, SNR 9.6 dB, snapshot 859.78 s)
+[ 865.72 s] I08 not found (metric 1.7, SNR 10.5 dB, snapshot 863.14 s)
+[ 865.72 s] I07 not found (metric 1.5, SNR 9.8 dB, snapshot 863.20 s)
+[ 868.70 s] I11 not found (metric 1.5, SNR 10.1 dB, snapshot 866.24 s)
+[ 868.72 s] I09 not found (metric 1.6, SNR 10.2 dB, snapshot 866.28 s)
+[ 871.22 s] I13 not found (metric 1.7, SNR 10.4 dB, snapshot 868.86 s)
+[ 871.30 s] I14 not found (metric 1.7, SNR 10.5 dB, snapshot 868.96 s)
+[ 874.44 s] G01 frame: all-zero data (no navigation message broadcast)
+[ 874.44 s] G04 frame: all-zero data (no navigation message broadcast)
+[ 874.44 s] G28 frame: all-zero data (no navigation message broadcast)
+[ 874.50 s] I10 frame: TOI 252 (corr +1.00) SF2 OK SF3 OK msg 0 | WN 1425 TOW 263718 toec 259200 IODEC 0 health 0 PRN-field 10 |r| 42135 km lat -0.1 lon 129.4
+[ 874.50 s] I12 frame: TOI 252 (corr +1.00) SF2 OK SF3 OK msg 5 | WN 1425 TOW 263718 toec 263100 IODEC 7 health 0 PRN-field 12 |r| 42222 km lat -17.9 lon 115.8
+[ 877.04 s] I02 not found (metric 1.4, SNR 9.8 dB, snapshot 874.80 s)
+[ 877.56 s] I01 not found (metric 1.2, SNR 9.7 dB, snapshot 875.34 s)
+[ 880.44 s] I03 not found (metric 1.5, SNR 10.9 dB, snapshot 878.20 s)
+[ 880.84 s] I04 not found (metric 1.1, SNR 10.1 dB, snapshot 878.60 s)
+[ 884.24 s] I06 not found (metric 1.5, SNR 10.1 dB, snapshot 881.92 s)
+[ 884.40 s] I05 not found (metric 1.5, SNR 10.1 dB, snapshot 882.06 s)
+[ 888.20 s] I07 not found (metric 1.4, SNR 10.2 dB, snapshot 885.70 s)
+[ 888.22 s] I08 not found (metric 1.5, SNR 10.3 dB, snapshot 885.70 s)
+[ 891.06 s] I11 not found (metric 1.2, SNR 9.7 dB, snapshot 888.68 s)
+[ 891.08 s] I09 not found (metric 1.4, SNR 10.1 dB, snapshot 888.70 s)
+[ 892.44 s] G01 frame: all-zero data (no navigation message broadcast)
+[ 892.44 s] G04 frame: all-zero data (no navigation message broadcast)
+[ 892.44 s] G28 frame: all-zero data (no navigation message broadcast)
+[ 892.50 s] I10 frame: TOI 253 (corr +1.00) SF2 OK SF3 OK msg 0 | WN 1425 TOW 263736 toec 259200 IODEC 0 health 0 PRN-field 10 |r| 42135 km lat -0.1 lon 129.4
+[ 892.50 s] I12 frame: TOI 253 (corr +1.00) SF2 OK SF3 OK msg 5 | WN 1425 TOW 263736 toec 263100 IODEC 7 health 0 PRN-field 12 |r| 42222 km lat -17.8 lon 115.8
+[ 893.58 s] I13 not found (metric 1.8, SNR 10.8 dB, snapshot 891.20 s)
+[ 893.66 s] I14 not found (metric 1.7, SNR 10.6 dB, snapshot 891.28 s)
+[ 899.18 s] I02 not found (metric 1.3, SNR 10.1 dB, snapshot 897.02 s)
+[ 899.68 s] I01 not found (metric 1.3, SNR 9.9 dB, snapshot 897.54 s)
+---- t 900.0 s (wall 900.0 s, x1.00), backlog 0.01 s, ring overflows 0, HackRF drops 0, acq queue 0
+  I10 SYNC C/N0  42.4 PLI  0.98 f    +12.0 Hz ovl sync  751 VE/P 0.52 VL/P 0.50 FL 0 nav 48 fr SF2 48 SF3 48 TIME
+  I12 SYNC C/N0  46.2 PLI  0.99 f   +620.1 Hz ovl sync  751 VE/P 0.48 VL/P 0.52 FL 0 nav 48 fr SF2 48 SF3 48 TIME
+  G01 SYNC C/N0  44.0 PLI  0.99 f   -598.0 Hz ovl sync  757 VE/P 0.57 VL/P 0.47 FL 0 nav 48 fr SF2 48 SF3 48 (null data)
+  G04 SYNC C/N0  30.0 PLI  0.79 f  +1489.6 Hz ovl sync  756 VE/P 0.08 VL/P 0.63 FL 0 nav 48 fr SF2 48 SF3 48 (null data)
+  G28 SYNC C/N0  38.6 PLI  0.98 f  -2914.2 Hz ovl sync  757 VE/P 0.63 VL/P 0.44 FL 0 nav 48 fr SF2 48 SF3 48 (null data)
+  C/A G01 NAV      C/N0  44.5 PLI  0.96 f   -596.5 Hz  subframes ok 149 fail 0  EPH  TOW 263761.575
+  C/A G02 NAV      C/N0  43.0 PLI  0.94 f  -1595.9 Hz  subframes ok 149 fail 0  EPH  TOW 263761.573
+  C/A G03 NAV      C/N0  43.8 PLI  0.95 f  +2950.8 Hz  subframes ok 149 fail 0  EPH  TOW 263761.574
+  C/A G10 NAV      C/N0  41.2 PLI  0.91 f  -3124.0 Hz  subframes ok 149 fail 0  EPH  TOW 263761.568
+  C/A G16 NAV      C/N0  43.7 PLI  0.95 f  +3196.1 Hz  subframes ok 149 fail 0  EPH  TOW 263761.574
+  C/A G26 NAV      C/N0  44.6 PLI  0.96 f   +958.8 Hz  subframes ok 149 fail 0  EPH  TOW 263761.579
+  C/A G28 NAV      C/N0  39.4 PLI  0.86 f  -2893.7 Hz  subframes ok 149 fail 0  EPH  TOW 263761.572
+  C/A G31 NAV      C/N0  46.3 PLI  0.97 f  -1938.3 Hz  subframes ok 149 fail 0  EPH  TOW 263761.580
+  C/A G32 NAV      C/N0  41.6 PLI  0.91 f  -1206.1 Hz  subframes ok 35 fail 0  EPH  TOW 263761.569
+  PVT (smoothed)[ISB broadcast] t 899.9 s: 20.1085275 73.9533031 533.6 m | GPS 9 + NavIC 2, ISB -2.6 m, PDOP 2.09, rms 0.62 m | err E -0.6 N +3.7 U +1.2 m | GPS-only err E +0.0 N +3.3 U -0.7 m
+[ 902.58 s] I03 not found (metric 1.6, SNR 10.3 dB, snapshot 900.42 s)
+[ 903.00 s] I04 not found (metric 1.5, SNR 9.8 dB, snapshot 900.82 s)
+[ 907.20 s] I06 not found (metric 1.6, SNR 10.2 dB, snapshot 904.22 s)
+[ 907.38 s] I05 not found (metric 1.5, SNR 10.3 dB, snapshot 904.38 s)
+[ 910.44 s] G01 frame: all-zero data (no navigation message broadcast)
+[ 910.44 s] G04 frame: all-zero data (no navigation message broadcast)
+[ 910.44 s] G28 frame: all-zero data (no navigation message broadcast)
+[ 910.50 s] I10 frame: TOI 254 (corr +1.00) SF2 OK SF3 OK msg 0 | WN 1425 TOW 263754 toec 259200 IODEC 0 health 0 PRN-field 10 |r| 42135 km lat -0.1 lon 129.4
+[ 910.50 s] I12 frame: TOI 254 (corr +1.00) SF2 OK SF3 OK msg 17 | WN 1425 TOW 263754 toec 263100 IODEC 7 health 0 PRN-field 12 |r| 42222 km lat -17.8 lon 115.8
+[ 910.60 s] I07 not found (metric 1.6, SNR 10.3 dB, snapshot 908.18 s)
+[ 910.66 s] I08 not found (metric 1.2, SNR 9.9 dB, snapshot 908.20 s)
+[ 913.36 s] I11 not found (metric 1.7, SNR 10.3 dB, snapshot 911.04 s)
+[ 913.40 s] I09 not found (metric 1.6, SNR 10.3 dB, snapshot 911.06 s)
+[ 915.88 s] I13 not found (metric 1.3, SNR 9.8 dB, snapshot 913.56 s)
+[ 916.00 s] I14 not found (metric 1.7, SNR 10.6 dB, snapshot 913.64 s)
+[ 921.26 s] I02 not found (metric 1.1, SNR 9.9 dB, snapshot 919.16 s)
+[ 921.80 s] I01 not found (metric 1.5, SNR 10.2 dB, snapshot 919.66 s)
+[ 924.72 s] I03 not found (metric 1.5, SNR 10.0 dB, snapshot 922.56 s)
+[ 925.18 s] I04 not found (metric 1.4, SNR 9.8 dB, snapshot 922.98 s)
+[ 928.44 s] G01 frame: all-zero data (no navigation message broadcast)
+[ 928.44 s] G04 frame: all-zero data (no navigation message broadcast)
+[ 928.44 s] G28 frame: all-zero data (no navigation message broadcast)
+[ 928.50 s] I10 frame: TOI 255 (corr +1.00) SF2 OK SF3 OK msg 0 | WN 1425 TOW 263772 toec 259200 IODEC 0 health 0 PRN-field 10 |r| 42135 km lat -0.1 lon 129.4
+[ 928.50 s] I12 frame: TOI 255 (corr +1.00) SF2 OK SF3 OK msg 6 | WN 1425 TOW 263772 toec 263100 IODEC 7 health 0 PRN-field 12 |r| 42222 km lat -17.8 lon 115.8
+[ 929.52 s] I06 not found (metric 1.5, SNR 11.0 dB, snapshot 927.18 s)
+[ 929.72 s] I05 not found (metric 1.2, SNR 9.8 dB, snapshot 927.36 s)
+[ 932.92 s] I07 not found (metric 1.4, SNR 10.2 dB, snapshot 930.58 s)
+[ 932.96 s] I08 not found (metric 1.9, SNR 10.7 dB, snapshot 930.64 s)
+[ 935.70 s] I11 not found (metric 1.4, SNR 10.1 dB, snapshot 933.34 s)
+[ 935.76 s] I09 not found (metric 1.5, SNR 9.9 dB, snapshot 933.38 s)
+[ 938.46 s] I13 not found (metric 1.3, SNR 9.9 dB, snapshot 935.86 s)
+[ 938.56 s] I14 not found (metric 1.6, SNR 10.4 dB, snapshot 935.98 s)
+[ 943.30 s] I02 not found (metric 1.4, SNR 10.1 dB, snapshot 941.24 s)
+[ 943.86 s] I01 not found (metric 1.5, SNR 10.0 dB, snapshot 941.78 s)
+[ 946.44 s] G01 frame: all-zero data (no navigation message broadcast)
+[ 946.44 s] G04 frame: all-zero data (no navigation message broadcast)
+[ 946.44 s] G28 frame: all-zero data (no navigation message broadcast)
+[ 946.50 s] I10 frame: TOI 256 (corr +1.00) SF2 OK SF3 OK msg 0 | WN 1425 TOW 263790 toec 259200 IODEC 0 health 0 PRN-field 10 |r| 42135 km lat -0.1 lon 129.4
+[ 946.50 s] I12 frame: TOI 256 (corr +1.00) SF2 OK SF3 OK msg 6 | WN 1425 TOW 263790 toec 263100 IODEC 7 health 0 PRN-field 12 |r| 42222 km lat -17.7 lon 115.8
+[ 946.90 s] I03 not found (metric 1.4, SNR 10.3 dB, snapshot 944.70 s)
+[ 947.32 s] I04 not found (metric 1.3, SNR 10.0 dB, snapshot 945.16 s)
+[ 951.94 s] I06 not found (metric 1.1, SNR 10.0 dB, snapshot 949.50 s)
+[ 952.10 s] I05 not found (metric 1.5, SNR 10.0 dB, snapshot 949.70 s)
+[ 955.32 s] I07 not found (metric 1.2, SNR 9.8 dB, snapshot 952.90 s)
+[ 955.34 s] I08 not found (metric 1.3, SNR 10.0 dB, snapshot 952.94 s)
+[ 958.02 s] I11 not found (metric 1.5, SNR 9.9 dB, snapshot 955.68 s)
+[ 958.08 s] I09 not found (metric 1.4, SNR 10.2 dB, snapshot 955.74 s)
+---- t 960.0 s (wall 960.0 s, x1.00), backlog 0.01 s, ring overflows 0, HackRF drops 0, acq queue 0
+  I10 SYNC C/N0  40.9 PLI  0.98 f    +12.0 Hz ovl sync 1351 VE/P 0.38 VL/P 0.47 FL 0 nav 51 fr SF2 51 SF3 51 TIME
+  I12 SYNC C/N0  46.5 PLI  0.99 f   +621.9 Hz ovl sync 1351 VE/P 0.48 VL/P 0.47 FL 0 nav 51 fr SF2 51 SF3 51 TIME
+  G01 SYNC C/N0  44.1 PLI  0.99 f   -632.2 Hz ovl sync 1357 VE/P 0.55 VL/P 0.45 FL 0 nav 51 fr SF2 51 SF3 51 (null data)
+  G04 SYNC C/N0  34.0 PLI  0.95 f  +1494.1 Hz ovl sync 1356 VE/P 0.69 VL/P 0.33 FL 0 nav 51 fr SF2 51 SF3 51 (null data)
+  G28 SYNC C/N0  41.9 PLI  0.97 f  -2918.8 Hz ovl sync 1357 VE/P 0.58 VL/P 0.45 FL 0 nav 51 fr SF2 51 SF3 51 (null data)
+  C/A G01 NAV      C/N0  44.6 PLI  0.95 f   -629.4 Hz  subframes ok 159 fail 0  EPH  TOW 263821.575
+  C/A G02 NAV      C/N0  43.0 PLI  0.94 f  -1623.7 Hz  subframes ok 159 fail 0  EPH  TOW 263821.573
+  C/A G03 NAV      C/N0  42.8 PLI  0.94 f  +2937.5 Hz  subframes ok 159 fail 0  EPH  TOW 263821.574
+  C/A G10 NAV      C/N0  41.3 PLI  0.91 f  -3133.5 Hz  subframes ok 159 fail 0  EPH  TOW 263821.568
+  C/A G16 NAV      C/N0  42.6 PLI  0.94 f  +3192.9 Hz  subframes ok 159 fail 0  EPH  TOW 263821.574
+  C/A G26 NAV      C/N0  44.3 PLI  0.96 f   +905.4 Hz  subframes ok 159 fail 0  EPH  TOW 263821.579
+  C/A G28 NAV      C/N0  40.4 PLI  0.90 f  -2912.5 Hz  subframes ok 159 fail 0  EPH  TOW 263821.572
+  C/A G31 NAV      C/N0  45.5 PLI  0.97 f  -1968.8 Hz  subframes ok 159 fail 0  EPH  TOW 263821.580
+  C/A G32 NAV      C/N0  42.0 PLI  0.92 f  -1204.8 Hz  subframes ok 45 fail 0  EPH  TOW 263821.569
+  PVT (smoothed)[ISB broadcast] t 959.9 s: 20.1085266 73.9533060 533.6 m | GPS 9 + NavIC 2, ISB -2.6 m, PDOP 2.09, rms 0.72 m | err E -0.3 N +3.6 U +1.3 m | GPS-only err E +0.6 N +3.1 U -1.4 m
+[ 960.72 s] I13 not found (metric 1.5, SNR 10.4 dB, snapshot 958.44 s)
+[ 960.86 s] I14 not found (metric 1.4, SNR 10.2 dB, snapshot 958.54 s)
+[ 964.44 s] G01 frame: all-zero data (no navigation message broadcast)
+[ 964.44 s] G04 frame: all-zero data (no navigation message broadcast)
+[ 964.44 s] G28 frame: all-zero data (no navigation message broadcast)
+[ 964.50 s] I10 frame: TOI 257 (corr +1.00) SF2 OK SF3 OK msg 51 | WN 1425 TOW 263808 toec 259200 IODEC 0 health 0 PRN-field 10 |r| 42135 km lat -0.1 lon 129.4
+[ 964.50 s] I12 frame: TOI 257 (corr +1.00) SF2 OK SF3 OK msg 6 | WN 1425 TOW 263808 toec 263100 IODEC 7 health 0 PRN-field 12 |r| 42222 km lat -17.7 lon 115.8
+[ 965.42 s] I02 not found (metric 1.2, SNR 10.0 dB, snapshot 963.28 s)
+[ 966.00 s] I01 not found (metric 1.5, SNR 10.4 dB, snapshot 963.84 s)
+[ 969.10 s] I03 not found (metric 1.3, SNR 10.2 dB, snapshot 966.88 s)
+[ 969.50 s] I04 not found (metric 1.5, SNR 10.3 dB, snapshot 967.30 s)
+[ 974.26 s] I06 not found (metric 1.6, SNR 10.0 dB, snapshot 971.92 s)
+[ 974.42 s] I05 not found (metric 1.6, SNR 10.5 dB, snapshot 972.08 s)
+[ 977.70 s] I07 not found (metric 1.5, SNR 10.0 dB, snapshot 975.30 s)
+[ 977.72 s] I08 not found (metric 1.7, SNR 10.6 dB, snapshot 975.32 s)
+[ 980.36 s] I11 not found (metric 1.5, SNR 10.1 dB, snapshot 978.00 s)
+[ 980.44 s] I09 not found (metric 1.5, SNR 9.7 dB, snapshot 978.06 s)
+[ 982.44 s] G01 frame: all-zero data (no navigation message broadcast)
+[ 982.44 s] G04 frame: all-zero data (no navigation message broadcast)
+[ 982.44 s] G28 frame: all-zero data (no navigation message broadcast)
+[ 982.50 s] I10 frame: TOI 258 (corr +1.00) SF2 OK SF3 OK msg 5 | WN 1425 TOW 263826 toec 259200 IODEC 0 health 0 PRN-field 10 |r| 42135 km lat -0.1 lon 129.4
+[ 982.50 s] I12 frame: TOI 258 (corr +1.00) SF2 OK SF3 OK msg 0 | WN 1425 TOW 263826 toec 263100 IODEC 7 health 0 PRN-field 12 |r| 42222 km lat -17.7 lon 115.8
+[ 983.12 s] I13 not found (metric 1.4, SNR 9.8 dB, snapshot 980.70 s)
+[ 983.26 s] I14 not found (metric 1.7, SNR 10.3 dB, snapshot 980.84 s)
+[ 987.54 s] I02 not found (metric 1.8, SNR 10.5 dB, snapshot 985.40 s)
+[ 988.16 s] I01 not found (metric 1.2, SNR 9.7 dB, snapshot 985.98 s)
+[ 991.20 s] I03 not found (metric 1.5, SNR 10.3 dB, snapshot 989.08 s)
+[ 991.66 s] I04 not found (metric 1.6, SNR 10.4 dB, snapshot 989.48 s)
+[ 996.58 s] I06 not found (metric 1.5, SNR 10.1 dB, snapshot 994.24 s)
+[ 996.70 s] I05 not found (metric 1.7, SNR 10.4 dB, snapshot 994.40 s)
+[1000.06 s] I07 not found (metric 1.4, SNR 9.9 dB, snapshot 997.68 s)
+[1000.10 s] I08 not found (metric 1.3, SNR 10.4 dB, snapshot 997.70 s)
+[1000.44 s] G01 frame: all-zero data (no navigation message broadcast)
+[1000.44 s] G04 frame: all-zero data (no navigation message broadcast)
+[1000.44 s] G28 frame: all-zero data (no navigation message broadcast)
+[1000.50 s] I10 frame: TOI 259 (corr +1.00) SF2 OK SF3 OK msg 5 | WN 1425 TOW 263844 toec 259200 IODEC 0 health 0 PRN-field 10 |r| 42135 km lat -0.1 lon 129.4
+[1000.50 s] I12 frame: TOI 259 (corr +1.00) SF2 OK SF3 OK msg 51 | WN 1425 TOW 263844 toec 263100 IODEC 7 health 0 PRN-field 12 |r| 42222 km lat -17.7 lon 115.8
+[1003.62 s] I11 not found (metric 1.4, SNR 10.0 dB, snapshot 1000.34 s)
+[1003.90 s] I09 not found (metric 1.4, SNR 9.9 dB, snapshot 1000.42 s)
+[1006.06 s] I13 not found (metric 1.3, SNR 9.9 dB, snapshot 1003.10 s)
+[1006.24 s] I14 not found (metric 1.5, SNR 10.0 dB, snapshot 1003.24 s)
+[1009.60 s] I02 not found (metric 1.1, SNR 9.9 dB, snapshot 1007.52 s)
+[1010.24 s] I01 not found (metric 1.3, SNR 9.9 dB, snapshot 1008.14 s)
+[1013.36 s] I03 not found (metric 1.3, SNR 10.6 dB, snapshot 1011.18 s)
+[1013.80 s] I04 not found (metric 1.5, SNR 9.8 dB, snapshot 1011.64 s)
+[1018.44 s] G01 frame: all-zero data (no navigation message broadcast)
+[1018.44 s] G04 frame: all-zero data (no navigation message broadcast)
+[1018.44 s] G28 frame: all-zero data (no navigation message broadcast)
+[1018.50 s] I10 frame: TOI 260 (corr +1.00) SF2 OK SF3 OK msg 5 | WN 1425 TOW 263862 toec 259200 IODEC 0 health 0 PRN-field 10 |r| 42135 km lat -0.1 lon 129.4
+[1018.50 s] I12 frame: TOI 260 (corr +1.00) SF2 OK SF3 OK msg 0 | WN 1425 TOW 263862 toec 263100 IODEC 7 health 0 PRN-field 12 |r| 42222 km lat -17.6 lon 115.8
+[1018.84 s] I06 not found (metric 1.3, SNR 10.5 dB, snapshot 1016.56 s)
+[1018.94 s] I05 not found (metric 1.6, SNR 10.3 dB, snapshot 1016.68 s)
+---- t 1020.0 s (wall 1020.0 s, x1.00), backlog 0.01 s, ring overflows 0, HackRF drops 0, acq queue 0
+  I10 SYNC C/N0  40.5 PLI  0.98 f    +10.8 Hz ovl sync  151 VE/P 0.50 VL/P 0.38 FL 0 nav 55 fr SF2 55 SF3 55 TIME
+  I12 SYNC C/N0  47.4 PLI  0.99 f   +624.4 Hz ovl sync  151 VE/P 0.47 VL/P 0.49 FL 0 nav 55 fr SF2 55 SF3 55 TIME
+  G01 SYNC C/N0  42.8 PLI  0.99 f   -664.4 Hz ovl sync  157 VE/P 0.52 VL/P 0.46 FL 0 nav 55 fr SF2 55 SF3 55 (null data)
+  G04 SYNC C/N0  36.2 PLI  0.94 f  +1496.8 Hz ovl sync  156 VE/P 0.54 VL/P 0.48 FL 0 nav 55 fr SF2 55 SF3 55 (null data)
+  G28 SYNC C/N0  38.6 PLI  0.98 f  -2924.6 Hz ovl sync  157 VE/P 0.48 VL/P 0.43 FL 0 nav 55 fr SF2 55 SF3 55 (null data)
+  C/A G01 NAV      C/N0  43.4 PLI  0.94 f   -657.1 Hz  subframes ok 169 fail 0  EPH  TOW 263881.575
+  C/A G02 NAV      C/N0  44.6 PLI  0.96 f  -1632.2 Hz  subframes ok 169 fail 0  EPH  TOW 263881.573
+  C/A G03 NAV      C/N0  44.4 PLI  0.95 f  +2932.5 Hz  subframes ok 169 fail 0  EPH  TOW 263881.574
+  C/A G10 NAV      C/N0  41.0 PLI  0.90 f  -3155.7 Hz  subframes ok 169 fail 0  EPH  TOW 263881.568
+  C/A G16 NAV      C/N0  42.7 PLI  0.94 f  +3182.8 Hz  subframes ok 169 fail 0  EPH  TOW 263881.574
+  C/A G26 NAV      C/N0  44.7 PLI  0.97 f   +886.1 Hz  subframes ok 169 fail 0  EPH  TOW 263881.579
+  C/A G28 NAV      C/N0  41.0 PLI  0.90 f  -2926.3 Hz  subframes ok 169 fail 0  EPH  TOW 263881.572
+  C/A G31 NAV      C/N0  46.6 PLI  0.97 f  -1982.4 Hz  subframes ok 169 fail 0  EPH  TOW 263881.580
+  C/A G32 NAV      C/N0  39.1 PLI  0.87 f  -1205.0 Hz  subframes ok 55 fail 0  EPH  TOW 263881.569
+  PVT (smoothed)[ISB broadcast] t 1019.9 s: 20.1085238 73.9533029 534.8 m | GPS 9 + NavIC 2, ISB -2.6 m, PDOP 2.08, rms 0.80 m | err E -0.6 N +3.3 U +2.5 m | GPS-only err E +0.3 N +2.7 U -0.5 m
+[1022.38 s] I07 not found (metric 1.6, SNR 9.9 dB, snapshot 1020.04 s)
+[1022.38 s] I08 not found (metric 1.2, SNR 10.0 dB, snapshot 1020.08 s)
+[1025.78 s] I11 not found (metric 1.1, SNR 9.6 dB, snapshot 1023.60 s)
+[1026.12 s] I09 not found (metric 1.5, SNR 10.1 dB, snapshot 1023.88 s)
+[1028.28 s] I13 not found (metric 1.5, SNR 10.2 dB, snapshot 1026.04 s)
+[1028.50 s] I14 not found (metric 1.7, SNR 10.6 dB, snapshot 1026.22 s)
+[1031.68 s] I02 not found (metric 1.5, SNR 10.1 dB, snapshot 1029.58 s)
+[1032.28 s] I01 not found (metric 1.7, SNR 10.3 dB, snapshot 1030.22 s)
+[1036.44 s] G01 frame: all-zero data (no navigation message broadcast)
+[1036.44 s] G04 frame: all-zero data (no navigation message broadcast)
+[1036.44 s] G28 frame: all-zero data (no navigation message broadcast)
+[1036.50 s] C/A G04 acquired: 8.3 dB, Doppler +1467 Hz
+[1036.50 s] I10 frame: TOI 261 (corr +1.00) SF2 OK SF3 OK msg 5 | WN 1425 TOW 263880 toec 259200 IODEC 0 health 0 PRN-field 10 |r| 42135 km lat -0.1 lon 129.4
+[1036.50 s] I12 frame: TOI 261 (corr +1.00) SF2 OK SF3 OK msg 0 | WN 1425 TOW 263880 toec 263100 IODEC 7 health 0 PRN-field 12 |r| 42222 km lat -17.6 lon 115.8
+[1036.62 s] I03 not found (metric 1.4, SNR 10.0 dB, snapshot 1033.36 s)
+[1037.02 s] I04 not found (metric 1.3, SNR 9.6 dB, snapshot 1033.78 s)
+[1041.12 s] I06 not found (metric 1.8, SNR 10.7 dB, snapshot 1038.84 s)
+[1041.22 s] I05 not found (metric 1.2, SNR 9.9 dB, snapshot 1038.92 s)
+[1044.70 s] I07 not found (metric 1.2, SNR 10.2 dB, snapshot 1042.36 s)
+[1044.74 s] I08 not found (metric 1.7, SNR 10.8 dB, snapshot 1042.36 s)
+[1048.02 s] I11 not found (metric 1.3, SNR 10.1 dB, snapshot 1045.76 s)
+[1048.32 s] I09 not found (metric 1.4, SNR 10.0 dB, snapshot 1046.10 s)
+[1050.60 s] I13 not found (metric 1.3, SNR 10.0 dB, snapshot 1048.26 s)
+[1050.76 s] I14 not found (metric 1.4, SNR 9.6 dB, snapshot 1048.48 s)
+[1053.80 s] I02 not found (metric 1.3, SNR 10.0 dB, snapshot 1051.66 s)
+[1054.36 s] I01 not found (metric 1.5, SNR 10.0 dB, snapshot 1052.26 s)
+[1054.44 s] G01 frame: all-zero data (no navigation message broadcast)
+[1054.44 s] G04 frame: all-zero data (no navigation message broadcast)
+[1054.44 s] G28 frame: all-zero data (no navigation message broadcast)
+[1054.50 s] I10 frame: TOI 262 (corr +1.00) SF2 OK SF3 OK msg 5 | WN 1425 TOW 263898 toec 259200 IODEC 0 health 0 PRN-field 10 |r| 42135 km lat -0.1 lon 129.4
+[1054.50 s] I12 frame: TOI 262 (corr +1.00) SF2 OK SF3 OK msg 0 | WN 1425 TOW 263898 toec 263100 IODEC 7 health 0 PRN-field 12 |r| 42222 km lat -17.6 lon 115.8
+[1058.82 s] I03 not found (metric 1.3, SNR 10.1 dB, snapshot 1056.60 s)
+[1059.20 s] I04 not found (metric 1.3, SNR 9.8 dB, snapshot 1057.00 s)
+[1063.42 s] I06 not found (metric 1.5, SNR 10.2 dB, snapshot 1061.10 s)
+[1063.52 s] I05 not found (metric 1.5, SNR 9.8 dB, snapshot 1061.20 s)
+[1066.44 s] C/A G04 ephemeris: week 2449 IODE 237 toe 266400 health 0 sqrtA 5153.639 e 0.00415
+[1067.04 s] C/A G04 lost
+[1067.50 s] I08 not found (metric 1.3, SNR 9.9 dB, snapshot 1064.72 s)
+[1067.50 s] I07 not found (metric 1.6, SNR 10.4 dB, snapshot 1064.68 s)
+[1070.26 s] I11 not found (metric 1.1, SNR 10.1 dB, snapshot 1068.00 s)
+[1070.58 s] I09 not found (metric 1.4, SNR 10.6 dB, snapshot 1068.30 s)
+[1072.44 s] G01 frame: all-zero data (no navigation message broadcast)
+[1072.44 s] G04 frame: all-zero data (no navigation message broadcast)
+[1072.44 s] G28 frame: all-zero data (no navigation message broadcast)
+[1072.50 s] I10 frame: TOI 263 (corr +1.00) SF2 OK SF3 OK msg 5 | WN 1425 TOW 263916 toec 259200 IODEC 0 health 0 PRN-field 10 |r| 42135 km lat -0.1 lon 129.4
+[1072.50 s] I12 frame: TOI 263 (corr +1.00) SF2 OK SF3 OK msg 5 | WN 1425 TOW 263916 toec 263100 IODEC 7 health 0 PRN-field 12 |r| 42223 km lat -17.5 lon 115.8
+[1073.04 s] I13 not found (metric 1.5, SNR 10.6 dB, snapshot 1070.58 s)
+[1073.18 s] I14 not found (metric 1.3, SNR 9.7 dB, snapshot 1070.74 s)
+[1074.02 s] C/A G32 lost
+[1075.92 s] I02 not found (metric 1.4, SNR 10.3 dB, snapshot 1073.78 s)
+[1076.42 s] I01 not found (metric 1.3, SNR 10.1 dB, snapshot 1074.34 s)
+---- t 1080.0 s (wall 1080.0 s, x1.00), backlog 0.01 s, ring overflows 0, HackRF drops 0, acq queue 0
+  I10 SYNC C/N0  41.5 PLI  0.98 f    +10.7 Hz ovl sync  751 VE/P 0.47 VL/P 0.50 FL 0 nav 58 fr SF2 58 SF3 58 TIME
+  I12 SYNC C/N0  46.5 PLI  0.99 f   +629.7 Hz ovl sync  751 VE/P 0.45 VL/P 0.50 FL 0 nav 58 fr SF2 58 SF3 58 TIME
+  G01 SYNC C/N0  44.7 PLI  0.99 f   -692.3 Hz ovl sync  757 VE/P 0.47 VL/P 0.47 FL 0 nav 58 fr SF2 58 SF3 58 (null data)
+  G04 SYNC C/N0  34.7 PLI  0.94 f  +1501.5 Hz ovl sync  756 VE/P 0.53 VL/P 0.45 FL 0 nav 58 fr SF2 58 SF3 58 (null data)
+  G28 SYNC C/N0  42.7 PLI  0.98 f  -2928.2 Hz ovl sync  757 VE/P 0.42 VL/P 0.46 FL 0 nav 58 fr SF2 58 SF3 58 (null data)
+  C/A G01 NAV      C/N0  46.2 PLI  0.97 f   -698.4 Hz  subframes ok 179 fail 0  EPH  TOW 263941.575
+  C/A G02 NAV      C/N0  41.8 PLI  0.93 f  -1649.5 Hz  subframes ok 179 fail 0  EPH  TOW 263941.573
+  C/A G03 NAV      C/N0  43.8 PLI  0.95 f  +2924.7 Hz  subframes ok 179 fail 0  EPH  TOW 263941.575
+  C/A G10 NAV      C/N0  39.9 PLI  0.88 f  -3171.2 Hz  subframes ok 179 fail 0  EPH  TOW 263941.568
+  C/A G16 NAV      C/N0  42.6 PLI  0.95 f  +3159.7 Hz  subframes ok 179 fail 0  EPH  TOW 263941.574
+  C/A G26 NAV      C/N0  44.3 PLI  0.95 f   +838.5 Hz  subframes ok 179 fail 0  EPH  TOW 263941.579
+  C/A G28 NAV      C/N0  43.1 PLI  0.94 f  -2920.5 Hz  subframes ok 179 fail 0  EPH  TOW 263941.572
+  C/A G31 NAV      C/N0  46.2 PLI  0.98 f  -2001.8 Hz  subframes ok 179 fail 0  EPH  TOW 263941.580
+  PVT (smoothed)[ISB broadcast] t 1079.9 s: 20.1085193 73.9533012 536.3 m | GPS 8 + NavIC 2, ISB -2.6 m, PDOP 2.24, rms 0.69 m | err E -0.8 N +2.8 U +4.0 m | GPS-only err E -0.0 N +2.4 U +1.4 m
+[1080.96 s] I03 not found (metric 1.6, SNR 10.5 dB, snapshot 1078.80 s)
+[1081.38 s] I04 not found (metric 1.4, SNR 9.8 dB, snapshot 1079.18 s)
+[1085.68 s] I06 not found (metric 1.5, SNR 10.9 dB, snapshot 1083.40 s)
+[1085.82 s] I05 not found (metric 1.6, SNR 10.2 dB, snapshot 1083.50 s)
+[1089.84 s] I08 not found (metric 1.5, SNR 10.4 dB, snapshot 1087.48 s)
+[1089.88 s] I07 not found (metric 1.3, SNR 9.9 dB, snapshot 1087.48 s)
+[1090.44 s] G01 frame: all-zero data (no navigation message broadcast)
+[1090.44 s] G04 frame: all-zero data (no navigation message broadcast)
+[1090.44 s] G28 frame: all-zero data (no navigation message broadcast)
+[1090.50 s] I10 frame: TOI 264 (corr +1.00) SF2 OK SF3 OK msg 0 | WN 1425 TOW 263934 toec 259200 IODEC 0 health 0 PRN-field 10 |r| 42135 km lat -0.1 lon 129.4
+[1090.50 s] I12 frame: TOI 264 (corr +1.00) SF2 OK SF3 OK msg 5 | WN 1425 TOW 263934 toec 263100 IODEC 7 health 0 PRN-field 12 |r| 42223 km lat -17.5 lon 115.8
+[1092.48 s] I11 not found (metric 1.5, SNR 10.1 dB, snapshot 1090.24 s)
+[1092.76 s] I09 not found (metric 1.3, SNR 10.0 dB, snapshot 1090.56 s)
+[1095.34 s] I13 not found (metric 1.5, SNR 10.2 dB, snapshot 1093.02 s)
+[1095.50 s] I14 not found (metric 1.5, SNR 10.6 dB, snapshot 1093.16 s)
+[1098.00 s] I02 not found (metric 1.4, SNR 9.9 dB, snapshot 1095.90 s)
+[1098.54 s] I01 not found (metric 1.5, SNR 10.2 dB, snapshot 1096.40 s)
+[1103.14 s] I03 not found (metric 1.5, SNR 10.1 dB, snapshot 1100.94 s)
+[1103.60 s] I04 not found (metric 1.4, SNR 10.0 dB, snapshot 1101.36 s)
+[1107.98 s] I06 not found (metric 1.1, SNR 9.9 dB, snapshot 1105.66 s)
+[1108.12 s] I05 not found (metric 1.7, SNR 10.8 dB, snapshot 1105.80 s)
+[1108.44 s] G01 frame: all-zero data (no navigation message broadcast)
+[1108.44 s] G04 frame: all-zero data (no navigation message broadcast)
+[1108.44 s] G28 frame: all-zero data (no navigation message broadcast)
+[1108.50 s] I10 frame: TOI 265 (corr +1.00) SF2 OK SF3 OK msg 51 | WN 1425 TOW 263952 toec 259200 IODEC 0 health 0 PRN-field 10 |r| 42135 km lat -0.1 lon 129.4
+[1108.50 s] I12 frame: TOI 265 (corr +1.00) SF2 OK SF3 OK msg 5 | WN 1425 TOW 263952 toec 263100 IODEC 7 health 0 PRN-field 12 |r| 42223 km lat -17.5 lon 115.8
+[1112.18 s] I08 not found (metric 1.4, SNR 10.1 dB, snapshot 1109.82 s)
+[1112.24 s] I07 not found (metric 1.6, SNR 10.2 dB, snapshot 1109.86 s)
+[1114.68 s] I11 not found (metric 1.7, SNR 11.0 dB, snapshot 1112.46 s)
+[1114.94 s] I09 not found (metric 1.3, SNR 9.9 dB, snapshot 1112.74 s)
+[1117.62 s] I13 not found (metric 1.8, SNR 11.0 dB, snapshot 1115.32 s)
+[1117.80 s] I14 not found (metric 1.5, SNR 9.9 dB, snapshot 1115.48 s)
+[1120.18 s] I02 not found (metric 1.5, SNR 10.5 dB, snapshot 1117.98 s)
+[1120.70 s] I01 not found (metric 1.4, SNR 9.9 dB, snapshot 1118.52 s)
+[1125.32 s] I03 not found (metric 1.2, SNR 10.1 dB, snapshot 1123.12 s)
+[1125.74 s] I04 not found (metric 1.4, SNR 10.2 dB, snapshot 1123.58 s)
+[1126.44 s] G01 frame: all-zero data (no navigation message broadcast)
+[1126.44 s] G04 frame: all-zero data (no navigation message broadcast)
+[1126.44 s] G28 frame: all-zero data (no navigation message broadcast)
+[1126.50 s] I10 frame: TOI 266 (corr +1.00) SF2 OK SF3 OK msg 0 | WN 1425 TOW 263970 toec 259200 IODEC 0 health 0 PRN-field 10 |r| 42135 km lat -0.1 lon 129.4
+[1126.50 s] I12 frame: TOI 266 (corr +1.00) SF2 OK SF3 OK msg 5 | WN 1425 TOW 263970 toec 263100 IODEC 7 health 0 PRN-field 12 |r| 42223 km lat -17.4 lon 115.8
+[1130.52 s] I06 not found (metric 1.3, SNR 9.9 dB, snapshot 1127.96 s)
+[1130.62 s] I05 not found (metric 1.4, SNR 9.9 dB, snapshot 1128.10 s)
+[1132.48 s] C/A G04 acquired: 7.8 dB, Doppler +1571 Hz
+[1134.56 s] I08 not found (metric 1.5, SNR 10.1 dB, snapshot 1132.16 s)
+[1134.66 s] I07 not found (metric 1.5, SNR 10.4 dB, snapshot 1132.22 s)
+[1136.96 s] I11 not found (metric 1.5, SNR 10.6 dB, snapshot 1134.66 s)
+[1137.20 s] I09 not found (metric 1.2, SNR 10.1 dB, snapshot 1134.92 s)
+[1139.92 s] I13 not found (metric 1.5, SNR 10.3 dB, snapshot 1137.60 s)
+---- t 1140.0 s (wall 1140.0 s, x1.00), backlog 0.01 s, ring overflows 0, HackRF drops 0, acq queue 0
+  I10 SYNC C/N0  40.7 PLI  0.98 f    +12.4 Hz ovl sync 1351 VE/P 0.50 VL/P 0.58 FL 0 nav 61 fr SF2 61 SF3 61 TIME
+  I12 SYNC C/N0  44.2 PLI  0.99 f   +631.9 Hz ovl sync 1351 VE/P 0.50 VL/P 0.48 FL 0 nav 61 fr SF2 61 SF3 61 TIME
+  G01 SYNC C/N0  43.4 PLI  0.99 f   -723.5 Hz ovl sync 1357 VE/P 0.42 VL/P 0.53 FL 0 nav 61 fr SF2 61 SF3 61 (null data)
+  G04 SYNC C/N0  38.4 PLI  0.95 f  +1502.6 Hz ovl sync 1356 VE/P 0.39 VL/P 0.38 FL 0 nav 61 fr SF2 61 SF3 61 (null data)
+  G28 SYNC C/N0  43.3 PLI  0.98 f  -2928.1 Hz ovl sync 1357 VE/P 0.50 VL/P 0.43 FL 0 nav 61 fr SF2 61 SF3 61 (null data)
+  C/A G01 NAV      C/N0  45.0 PLI  0.96 f   -713.1 Hz  subframes ok 189 fail 0  EPH  TOW 264001.575
+  C/A G02 NAV      C/N0  42.8 PLI  0.94 f  -1664.3 Hz  subframes ok 189 fail 0  EPH  TOW 264001.573
+  C/A G03 NAV      C/N0  42.4 PLI  0.94 f  +2909.7 Hz  subframes ok 189 fail 0  EPH  TOW 264001.575
+  C/A G04 BITSYNC  C/N0  37.3 PLI  0.83 f  +1496.2 Hz  subframes ok 0 fail 0
+  C/A G10 NAV      C/N0  39.7 PLI  0.89 f  -3200.9 Hz  subframes ok 189 fail 0  EPH  TOW 264001.568
+  C/A G16 NAV      C/N0  43.2 PLI  0.94 f  +3161.4 Hz  subframes ok 189 fail 0  EPH  TOW 264001.574
+  C/A G26 NAV      C/N0  45.6 PLI  0.96 f   +804.3 Hz  subframes ok 189 fail 0  EPH  TOW 264001.579
+  C/A G28 NAV      C/N0  43.2 PLI  0.94 f  -2935.9 Hz  subframes ok 189 fail 0  EPH  TOW 264001.572
+  C/A G31 NAV      C/N0  46.8 PLI  0.98 f  -2027.0 Hz  subframes ok 189 fail 0  EPH  TOW 264001.579
+  PVT (smoothed)[ISB broadcast] t 1139.9 s: 20.1085189 73.9532965 533.4 m | GPS 8 + NavIC 2, ISB -2.6 m, PDOP 2.23, rms 0.81 m | err E -1.3 N +2.8 U +1.0 m | GPS-only err E -0.5 N +2.4 U -1.6 m
+[1140.12 s] I14 not found (metric 1.3, SNR 9.8 dB, snapshot 1137.78 s)
+[1142.28 s] I02 not found (metric 1.4, SNR 10.0 dB, snapshot 1140.16 s)
+[1142.82 s] I01 not found (metric 1.9, SNR 10.8 dB, snapshot 1140.68 s)
+[1144.44 s] G01 frame: all-zero data (no navigation message broadcast)
+[1144.44 s] G04 frame: all-zero data (no navigation message broadcast)
+[1144.44 s] G28 frame: all-zero data (no navigation message broadcast)
+[1144.50 s] I10 frame: TOI 267 (corr +1.00) SF2 OK SF3 OK msg 0 | WN 1425 TOW 263988 toec 259200 IODEC 0 health 0 PRN-field 10 |r| 42135 km lat -0.1 lon 129.4
+[1144.50 s] I12 frame: TOI 267 (corr +1.00) SF2 OK SF3 OK msg 51 | WN 1425 TOW 263988 toec 263100 IODEC 7 health 0 PRN-field 12 |r| 42223 km lat -17.4 lon 115.8
+[1147.46 s] I03 not found (metric 1.3, SNR 9.8 dB, snapshot 1145.30 s)
+[1147.90 s] I04 not found (metric 1.5, SNR 10.5 dB, snapshot 1145.72 s)
+[1152.78 s] I06 not found (metric 1.5, SNR 10.1 dB, snapshot 1150.50 s)
+[1152.90 s] I05 not found (metric 1.6, SNR 10.7 dB, snapshot 1150.60 s)
+[1156.84 s] I08 not found (metric 1.6, SNR 10.5 dB, snapshot 1154.54 s)
+[1156.94 s] I07 not found (metric 1.2, SNR 9.5 dB, snapshot 1154.64 s)
+[1159.26 s] I11 not found (metric 1.4, SNR 10.1 dB, snapshot 1156.94 s)
+[1159.50 s] I09 not found (metric 1.7, SNR 10.2 dB, snapshot 1157.18 s)
+[1162.44 s] G01 frame: all-zero data (no navigation message broadcast)
+[1162.44 s] G04 frame: all-zero data (no navigation message broadcast)
+[1162.44 s] G28 frame: all-zero data (no navigation message broadcast)
+[1162.50 s] I10 frame: TOI 268 (corr +1.00) SF2 OK SF3 OK msg 0 | WN 1425 TOW 264006 toec 259200 IODEC 0 health 0 PRN-field 10 |r| 42134 km lat -0.0 lon 129.4
+[1162.50 s] I12 frame: TOI 268 (corr +1.00) SF2 OK SF3 OK msg 5 | WN 1425 TOW 264006 toec 263100 IODEC 7 health 0 PRN-field 12 |r| 42223 km lat -17.4 lon 115.8
+[1162.54 s] I13 not found (metric 1.5, SNR 10.3 dB, snapshot 1159.90 s)
+[1163.02 s] I14 not found (metric 1.4, SNR 10.1 dB, snapshot 1160.10 s)
+[1165.62 s] I02 not found (metric 1.4, SNR 10.2 dB, snapshot 1162.26 s)
+[1165.80 s] I01 not found (metric 1.5, SNR 10.4 dB, snapshot 1162.80 s)
+[1169.66 s] I03 not found (metric 1.6, SNR 10.4 dB, snapshot 1167.44 s)
+[1170.10 s] I04 not found (metric 1.4, SNR 9.9 dB, snapshot 1167.88 s)
+[1175.12 s] I06 not found (metric 1.4, SNR 9.9 dB, snapshot 1172.76 s)
+[1175.22 s] I05 not found (metric 1.5, SNR 10.2 dB, snapshot 1172.88 s)
+[1179.18 s] I08 not found (metric 1.8, SNR 10.7 dB, snapshot 1176.82 s)
+[1179.24 s] I07 not found (metric 1.3, SNR 10.1 dB, snapshot 1176.92 s)
+[1180.44 s] G01 frame: all-zero data (no navigation message broadcast)
+[1180.44 s] G04 frame: all-zero data (no navigation message broadcast)
+[1180.44 s] G28 frame: all-zero data (no navigation message broadcast)
+[1180.50 s] I10 frame: TOI 269 (corr +1.00) SF2 OK SF3 OK msg 0 | WN 1425 TOW 264024 toec 259200 IODEC 0 health 0 PRN-field 10 |r| 42134 km lat -0.0 lon 129.4
+[1180.50 s] I12 frame: TOI 269 (corr +1.00) SF2 OK SF3 OK msg 5 | WN 1425 TOW 264024 toec 263100 IODEC 7 health 0 PRN-field 12 |r| 42223 km lat -17.3 lon 115.8
+[1181.50 s] I11 not found (metric 1.4, SNR 9.7 dB, snapshot 1179.24 s)
+[1181.74 s] I09 not found (metric 1.4, SNR 10.1 dB, snapshot 1179.48 s)
+[1184.68 s] I13 not found (metric 1.4, SNR 10.0 dB, snapshot 1182.52 s)
+[1185.14 s] I14 not found (metric 1.2, SNR 9.9 dB, snapshot 1183.00 s)
+[1187.90 s] I02 not found (metric 1.6, SNR 10.7 dB, snapshot 1185.60 s)
+[1188.04 s] I01 not found (metric 1.5, SNR 9.9 dB, snapshot 1185.78 s)
+[1191.86 s] I03 not found (metric 1.5, SNR 10.2 dB, snapshot 1189.64 s)
+[1192.24 s] I04 not found (metric 1.6, SNR 10.3 dB, snapshot 1190.08 s)
+[1197.82 s] I06 not found (metric 1.4, SNR 10.0 dB, snapshot 1195.10 s)
+[1197.94 s] I05 not found (metric 1.4, SNR 9.9 dB, snapshot 1195.20 s)
+[1198.44 s] G01 frame: all-zero data (no navigation message broadcast)
+[1198.44 s] G04 frame: all-zero data (no navigation message broadcast)
+[1198.44 s] G28 frame: all-zero data (no navigation message broadcast)
+[1198.50 s] I10 frame: TOI 270 (corr +1.00) SF2 OK SF3 OK msg 0 | WN 1425 TOW 264042 toec 259200 IODEC 0 health 0 PRN-field 10 |r| 42134 km lat -0.0 lon 129.4
+[1198.50 s] I12 frame: TOI 270 (corr +1.00) SF2 OK SF3 OK msg 8 | WN 1425 TOW 264042 toec 263100 IODEC 7 health 0 PRN-field 12 |r| 42223 km lat -17.3 lon 115.8
+---- t 1200.0 s (wall 1200.0 s, x1.00), backlog 0.01 s, ring overflows 0, HackRF drops 0, acq queue 0
+  I10 SYNC C/N0  41.4 PLI  0.98 f     +9.5 Hz ovl sync  151 VE/P 0.44 VL/P 0.57 FL 0 nav 65 fr SF2 65 SF3 65 TIME
+  I12 SYNC C/N0  45.6 PLI  0.99 f   +633.0 Hz ovl sync  151 VE/P 0.54 VL/P 0.46 FL 0 nav 65 fr SF2 65 SF3 65 TIME
+  G01 SYNC C/N0  44.0 PLI  0.99 f   -755.3 Hz ovl sync  157 VE/P 0.46 VL/P 0.52 FL 0 nav 65 fr SF2 65 SF3 65 (null data)
+  G04 SYNC C/N0  39.1 PLI  0.97 f  +1508.3 Hz ovl sync  156 VE/P 0.54 VL/P 0.40 FL 0 nav 65 fr SF2 65 SF3 65 (null data)
+  G28 SYNC C/N0  41.4 PLI  0.98 f  -2933.8 Hz ovl sync  157 VE/P 0.43 VL/P 0.49 FL 0 nav 65 fr SF2 65 SF3 65 (null data)
+  C/A G01 NAV      C/N0  44.1 PLI  0.95 f   -765.7 Hz  subframes ok 199 fail 0  EPH  TOW 264061.575
+  C/A G02 NAV      C/N0  43.3 PLI  0.95 f  -1662.3 Hz  subframes ok 199 fail 0  EPH  TOW 264061.573
+  C/A G03 NAV      C/N0  43.5 PLI  0.95 f  +2890.9 Hz  subframes ok 199 fail 0  EPH  TOW 264061.575
+  C/A G04 NAV      C/N0  39.1 PLI  0.85 f  +1495.4 Hz  subframes ok 10 fail 0  EPH  TOW 264061.568
+  C/A G10 NAV      C/N0  40.5 PLI  0.89 f  -3189.8 Hz  subframes ok 199 fail 0  EPH  TOW 264061.568
+  C/A G16 NAV      C/N0  42.2 PLI  0.93 f  +3153.1 Hz  subframes ok 199 fail 0  EPH  TOW 264061.574
+  C/A G26 NAV      C/N0  44.0 PLI  0.96 f   +760.5 Hz  subframes ok 199 fail 0  EPH  TOW 264061.579
+  C/A G28 NAV      C/N0  42.1 PLI  0.93 f  -2936.5 Hz  subframes ok 199 fail 0  EPH  TOW 264061.572
+  C/A G31 NAV      C/N0  46.2 PLI  0.97 f  -2048.6 Hz  subframes ok 199 fail 0  EPH  TOW 264061.579
+  PVT (smoothed)[ISB broadcast] t 1199.9 s: 20.1085219 73.9532993 532.5 m | GPS 9 + NavIC 2, ISB -2.6 m, PDOP 1.85, rms 0.74 m | err E -1.0 N +3.1 U +0.1 m | GPS-only err E -0.3 N +2.7 U -2.2 m
+[1201.52 s] I08 not found (metric 1.6, SNR 10.1 dB, snapshot 1199.16 s)
+[1201.66 s] I07 not found (metric 1.5, SNR 10.0 dB, snapshot 1199.22 s)
+[1203.84 s] I11 not found (metric 1.3, SNR 9.9 dB, snapshot 1201.48 s)
+[1204.06 s] I09 not found (metric 1.5, SNR 9.7 dB, snapshot 1201.72 s)
+[1206.82 s] I13 not found (metric 1.4, SNR 9.9 dB, snapshot 1204.66 s)
+[1207.30 s] I14 not found (metric 1.4, SNR 10.0 dB, snapshot 1205.12 s)
+[1210.28 s] I02 not found (metric 1.6, SNR 10.2 dB, snapshot 1207.88 s)
+[1210.40 s] I01 not found (metric 1.4, SNR 10.0 dB, snapshot 1208.02 s)
+[1214.04 s] I03 not found (metric 1.6, SNR 10.4 dB, snapshot 1211.84 s)
+[1214.44 s] I04 not found (metric 1.5, SNR 10.1 dB, snapshot 1212.22 s)
+[1216.44 s] G01 frame: all-zero data (no navigation message broadcast)
+[1216.44 s] G04 frame: all-zero data (no navigation message broadcast)
+[1216.44 s] G28 frame: all-zero data (no navigation message broadcast)
+[1216.50 s] I10 frame: TOI 271 (corr +1.00) SF2 OK SF3 OK msg 0 | WN 1425 TOW 264060 toec 259200 IODEC 0 health 0 PRN-field 10 |r| 42134 km lat -0.0 lon 129.4
+[1216.50 s] I12 frame: TOI 271 (corr +1.00) SF2 OK SF3 OK msg 10 | WN 1425 TOW 264060 toec 263100 IODEC 7 health 0 PRN-field 12 |r| 42223 km lat -17.3 lon 115.7
+[1220.14 s] I06 not found (metric 1.4, SNR 9.9 dB, snapshot 1217.80 s)
+[1220.24 s] I05 not found (metric 1.4, SNR 9.9 dB, snapshot 1217.92 s)
+[1222.44 s] G31 L1C started from C/A time (TOW 264084.020 s, Doppler -2054 Hz, expected overlay chip 602)
+[1222.46 s] G10 L1C started from C/A time (TOW 264084.030 s, Doppler -3219 Hz, expected overlay chip 603)
+[1222.48 s] G02 L1C started from C/A time (TOW 264084.060 s, Doppler -1686 Hz, expected overlay chip 606)
+[1222.48 s] G03 L1C started from C/A time (TOW 264084.060 s, Doppler +2888 Hz, expected overlay chip 606)
+[1222.48 s] G16 L1C started from C/A time (TOW 264084.060 s, Doppler +3142 Hz, expected overlay chip 606)
+[1222.48 s] G26 L1C started from C/A time (TOW 264084.060 s, Doppler +751 Hz, expected overlay chip 606)
+[1223.84 s] I08 not found (metric 1.6, SNR 10.5 dB, snapshot 1221.50 s)
+[1224.10 s] I07 not found (metric 1.3, SNR 10.0 dB, snapshot 1221.64 s)
+[1226.24 s] I11 not found (metric 1.3, SNR 9.7 dB, snapshot 1223.82 s)
+[1226.38 s] I09 not found (metric 1.4, SNR 10.1 dB, snapshot 1224.04 s)
+[1228.46 s] G31 lost (no L1C signal: retry in 10 min)
+[1228.48 s] G10 lost (no L1C signal: retry in 10 min)
+[1228.50 s] G02 lost (no L1C signal: retry in 10 min)
+[1228.50 s] G03 lost (no L1C signal: retry in 10 min)
+[1228.50 s] G16 lost (no L1C signal: retry in 10 min)
+[1228.50 s] G26 lost (no L1C signal: retry in 10 min)
+[1229.46 s] I13 not found (metric 1.3, SNR 9.8 dB, snapshot 1226.80 s)
+[1229.90 s] I14 not found (metric 1.3, SNR 10.1 dB, snapshot 1227.28 s)
+[1232.52 s] I02 not found (metric 1.6, SNR 10.0 dB, snapshot 1230.26 s)
+[1232.64 s] I01 not found (metric 1.5, SNR 9.9 dB, snapshot 1230.38 s)
+[1234.44 s] G01 frame: all-zero data (no navigation message broadcast)
+[1234.44 s] G04 frame: all-zero data (no navigation message broadcast)
+[1234.44 s] G28 frame: all-zero data (no navigation message broadcast)
+[1234.50 s] I10 frame: TOI 272 (corr +1.00) SF2 OK SF3 OK msg 0 | WN 1425 TOW 264078 toec 259200 IODEC 0 health 0 PRN-field 10 |r| 42134 km lat -0.0 lon 129.4
+[1234.50 s] I12 frame: TOI 272 (corr +1.00) SF2 OK SF3 OK msg 0 | WN 1425 TOW 264078 toec 263100 IODEC 7 health 0 PRN-field 12 |r| 42223 km lat -17.2 lon 115.7
+[1236.24 s] I03 not found (metric 1.3, SNR 9.9 dB, snapshot 1234.02 s)
+[1236.60 s] I04 not found (metric 1.4, SNR 9.7 dB, snapshot 1234.42 s)
+[1242.46 s] I06 not found (metric 1.6, SNR 10.0 dB, snapshot 1240.12 s)
+[1242.58 s] I05 not found (metric 1.2, SNR 10.0 dB, snapshot 1240.22 s)
+[1246.08 s] I08 not found (metric 1.7, SNR 10.5 dB, snapshot 1243.82 s)
+[1246.42 s] I07 not found (metric 1.7, SNR 10.5 dB, snapshot 1244.08 s)
+[1248.60 s] I11 not found (metric 1.2, SNR 10.3 dB, snapshot 1246.22 s)
+[1248.72 s] I09 not found (metric 1.3, SNR 9.9 dB, snapshot 1246.36 s)
+[1251.64 s] I13 not found (metric 1.4, SNR 9.8 dB, snapshot 1249.44 s)
+[1252.06 s] I14 not found (metric 1.5, SNR 10.2 dB, snapshot 1249.88 s)
+[1252.44 s] G01 frame: all-zero data (no navigation message broadcast)
+[1252.44 s] G04 frame: all-zero data (no navigation message broadcast)
+[1252.44 s] G28 frame: all-zero data (no navigation message broadcast)
+[1252.50 s] I10 frame: TOI 273 (corr +1.00) SF2 OK SF3 OK msg 51 | WN 1425 TOW 264096 toec 259200 IODEC 0 health 0 PRN-field 10 |r| 42134 km lat -0.0 lon 129.4
+[1252.50 s] I12 frame: TOI 273 (corr +1.00) SF2 OK SF3 OK msg 0 | WN 1425 TOW 264096 toec 263100 IODEC 7 health 0 PRN-field 12 |r| 42223 km lat -17.2 lon 115.7
+[1254.82 s] I02 not found (metric 1.3, SNR 9.9 dB, snapshot 1252.50 s)
+[1254.92 s] I01 not found (metric 1.3, SNR 9.7 dB, snapshot 1252.62 s)
+[1258.52 s] I03 not found (metric 1.5, SNR 10.5 dB, snapshot 1256.22 s)
+[1258.92 s] I04 not found (metric 1.2, SNR 9.7 dB, snapshot 1256.58 s)
+---- t 1260.0 s (wall 1260.0 s, x1.00), backlog 0.01 s, ring overflows 0, HackRF drops 0, acq queue 0
+  I10 SYNC C/N0  41.8 PLI  0.98 f     +8.1 Hz ovl sync  751 VE/P 0.40 VL/P 0.51 FL 0 nav 68 fr SF2 68 SF3 68 TIME
+  I12 SYNC C/N0  45.9 PLI  0.99 f   +634.3 Hz ovl sync  751 VE/P 0.51 VL/P 0.47 FL 0 nav 68 fr SF2 68 SF3 68 TIME
+  G01 SYNC C/N0  42.6 PLI  0.99 f   -786.1 Hz ovl sync  757 VE/P 0.49 VL/P 0.46 FL 0 nav 68 fr SF2 68 SF3 68 (null data)
+  G04 SYNC C/N0  40.3 PLI  0.98 f  +1511.2 Hz ovl sync  756 VE/P 0.42 VL/P 0.59 FL 0 nav 68 fr SF2 68 SF3 68 (null data)
+  G28 SYNC C/N0  43.0 PLI  0.98 f  -2938.7 Hz ovl sync  757 VE/P 0.46 VL/P 0.46 FL 0 nav 68 fr SF2 68 SF3 68 (null data)
+  C/A G01 NAV      C/N0  42.5 PLI  0.92 f   -787.6 Hz  subframes ok 209 fail 0  EPH  TOW 264121.575
+  C/A G02 NAV      C/N0  41.6 PLI  0.90 f  -1688.0 Hz  subframes ok 209 fail 0  EPH  TOW 264121.573
+  C/A G03 NAV      C/N0  43.2 PLI  0.94 f  +2884.8 Hz  subframes ok 209 fail 0  EPH  TOW 264121.575
+  C/A G04 NAV      C/N0  40.5 PLI  0.88 f  +1511.1 Hz  subframes ok 20 fail 0  EPH  TOW 264121.569
+  C/A G10 NAV      C/N0  39.5 PLI  0.87 f  -3235.6 Hz  subframes ok 209 fail 0  EPH  TOW 264121.568
+  C/A G16 NAV      C/N0  44.3 PLI  0.95 f  +3140.3 Hz  subframes ok 209 fail 0  EPH  TOW 264121.575
+  C/A G26 NAV      C/N0  45.3 PLI  0.97 f   +730.7 Hz  subframes ok 209 fail 0  EPH  TOW 264121.579
+  C/A G28 NAV      C/N0  42.2 PLI  0.94 f  -2944.9 Hz  subframes ok 209 fail 0  EPH  TOW 264121.572
+  C/A G31 NAV      C/N0  45.4 PLI  0.97 f  -2060.3 Hz  subframes ok 209 fail 0  EPH  TOW 264121.579
+  PVT (smoothed)[ISB broadcast] t 1259.9 s: 20.1085230 73.9532942 535.9 m | GPS 9 + NavIC 2, ISB -2.6 m, PDOP 1.85, rms 0.89 m | err E -1.5 N +3.2 U +3.5 m | GPS-only err E -0.8 N +2.8 U +1.3 m
+[1264.78 s] I06 not found (metric 1.4, SNR 10.2 dB, snapshot 1262.44 s)
+[1264.92 s] I05 not found (metric 1.4, SNR 10.4 dB, snapshot 1262.56 s)
+[1268.24 s] I08 not found (metric 1.4, SNR 10.0 dB, snapshot 1266.06 s)
+[1268.64 s] I07 not found (metric 1.5, SNR 9.7 dB, snapshot 1266.40 s)
+[1270.44 s] G01 frame: all-zero data (no navigation message broadcast)
+[1270.44 s] G04 frame: all-zero data (no navigation message broadcast)
+[1270.44 s] G28 frame: all-zero data (no navigation message broadcast)
+[1270.50 s] I10 frame: TOI 274 (corr +1.00) SF2 OK SF3 OK msg 5 | WN 1425 TOW 264114 toec 259200 IODEC 0 health 0 PRN-field 10 |r| 42134 km lat -0.0 lon 129.4
+[1270.50 s] I12 frame: TOI 274 (corr +1.00) SF2 OK SF3 OK msg 0 | WN 1425 TOW 264114 toec 263100 IODEC 7 health 0 PRN-field 12 |r| 42223 km lat -17.2 lon 115.7
+[1270.94 s] I11 not found (metric 1.7, SNR 10.7 dB, snapshot 1268.58 s)
+[1271.08 s] I09 not found (metric 1.5, SNR 10.1 dB, snapshot 1268.70 s)
+[1273.76 s] I13 not found (metric 1.6, SNR 10.6 dB, snapshot 1271.62 s)
+[1274.22 s] I14 not found (metric 1.4, SNR 9.8 dB, snapshot 1272.04 s)
+[1277.16 s] I02 not found (metric 1.5, SNR 9.7 dB, snapshot 1274.80 s)
+[1277.28 s] I01 not found (metric 1.7, SNR 10.6 dB, snapshot 1274.90 s)
+[1280.64 s] I03 not found (metric 1.4, SNR 9.8 dB, snapshot 1278.50 s)
+[1281.10 s] I04 not found (metric 1.4, SNR 9.9 dB, snapshot 1278.90 s)
+[1287.02 s] I06 not found (metric 1.1, SNR 9.9 dB, snapshot 1284.76 s)
+[1287.22 s] I05 not found (metric 1.4, SNR 10.0 dB, snapshot 1284.90 s)
+[1288.44 s] G01 frame: all-zero data (no navigation message broadcast)
+[1288.44 s] G04 frame: all-zero data (no navigation message broadcast)
+[1288.44 s] G28 frame: all-zero data (no navigation message broadcast)
+[1288.50 s] I10 frame: TOI 275 (corr +1.00) SF2 OK SF3 OK msg 5 | WN 1425 TOW 264132 toec 259200 IODEC 0 health 0 PRN-field 10 |r| 42134 km lat -0.0 lon 129.4
+[1288.50 s] I12 frame: TOI 275 (corr +1.00) SF2 OK SF3 OK msg 51 | WN 1425 TOW 264132 toec 263100 IODEC 7 health 0 PRN-field 12 |r| 42223 km lat -17.2 lon 115.7
+[1290.70 s] I08 not found (metric 1.3, SNR 10.0 dB, snapshot 1288.22 s)
+[1291.26 s] I07 not found (metric 1.4, SNR 9.9 dB, snapshot 1288.62 s)
+[1293.90 s] I11 not found (metric 1.4, SNR 10.0 dB, snapshot 1290.92 s)
+[1294.06 s] I09 not found (metric 1.6, SNR 10.3 dB, snapshot 1291.06 s)
+[1296.20 s] I13 not found (metric 1.7, SNR 10.5 dB, snapshot 1293.74 s)
+[1296.42 s] I14 not found (metric 1.2, SNR 10.0 dB, snapshot 1294.20 s)
+[1299.48 s] I02 not found (metric 1.8, SNR 11.1 dB, snapshot 1297.14 s)
+[1299.62 s] I01 not found (metric 1.3, SNR 10.2 dB, snapshot 1297.26 s)
+[1302.62 s] G32 not found (metric 1.2, SNR 9.7 dB, snapshot 1300.44 s)
+[1302.96 s] I03 not found (metric 1.3, SNR 10.0 dB, snapshot 1300.62 s)
+[1304.30 s] I04 not found (metric 1.4, SNR 9.8 dB, snapshot 1301.08 s)
+[1306.44 s] G01 frame: all-zero data (no navigation message broadcast)
+[1306.44 s] G04 frame: all-zero data (no navigation message broadcast)
+[1306.44 s] G28 frame: all-zero data (no navigation message broadcast)
+[1306.50 s] I10 frame: TOI 276 (corr +1.00) SF2 OK SF3 OK msg 5 | WN 1425 TOW 264150 toec 259200 IODEC 0 health 0 PRN-field 10 |r| 42134 km lat -0.0 lon 129.4
+[1306.50 s] I12 frame: TOI 276 (corr +1.00) SF2 OK SF3 OK msg 0 | WN 1425 TOW 264150 toec 264000 IODEC 8 health 0 PRN-field 12 |r| 42223 km lat -17.1 lon 115.7
+[1309.34 s] I06 not found (metric 1.6, SNR 10.3 dB, snapshot 1307.00 s)
+[1309.54 s] I05 not found (metric 1.3, SNR 10.2 dB, snapshot 1307.20 s)
+[1312.78 s] I08 not found (metric 1.4, SNR 10.6 dB, snapshot 1310.68 s)
+[1313.36 s] I07 not found (metric 1.2, SNR 10.2 dB, snapshot 1311.24 s)
+[1316.24 s] I11 not found (metric 1.4, SNR 10.0 dB, snapshot 1313.88 s)
+[1316.46 s] I09 not found (metric 1.6, SNR 10.7 dB, snapshot 1314.04 s)
+[1318.54 s] I13 not found (metric 1.5, SNR 10.2 dB, snapshot 1316.18 s)
+[1318.72 s] I14 not found (metric 1.1, SNR 10.0 dB, snapshot 1316.40 s)
+---- t 1320.0 s (wall 1320.0 s, x1.00), backlog 0.01 s, ring overflows 0, HackRF drops 0, acq queue 0
+  I10 SYNC C/N0  40.7 PLI  0.98 f    +10.8 Hz ovl sync 1351 VE/P 0.48 VL/P 0.45 FL 0 nav 71 fr SF2 71 SF3 71 TIME
+  I12 SYNC C/N0  46.9 PLI  0.99 f   +636.9 Hz ovl sync 1351 VE/P 0.45 VL/P 0.48 FL 0 nav 71 fr SF2 71 SF3 71 TIME
+  G01 SYNC C/N0  42.9 PLI  0.99 f   -816.4 Hz ovl sync 1357 VE/P 0.47 VL/P 0.52 FL 0 nav 71 fr SF2 71 SF3 71 (null data)
+  G04 SYNC C/N0  39.8 PLI  0.97 f  +1515.8 Hz ovl sync 1356 VE/P 0.44 VL/P 0.46 FL 0 nav 71 fr SF2 71 SF3 71 (null data)
+  G28 SYNC C/N0  39.8 PLI  0.98 f  -2943.7 Hz ovl sync 1357 VE/P 0.52 VL/P 0.49 FL 0 nav 71 fr SF2 71 SF3 71 (null data)
+  C/A G01 NAV      C/N0  43.2 PLI  0.95 f   -818.4 Hz  subframes ok 219 fail 0  EPH  TOW 264181.575
+  C/A G02 NAV      C/N0  43.9 PLI  0.96 f  -1711.8 Hz  subframes ok 219 fail 0  EPH  TOW 264181.573
+  C/A G03 NAV      C/N0  44.3 PLI  0.96 f  +2861.2 Hz  subframes ok 219 fail 0  EPH  TOW 264181.575
+  C/A G04 NAV      C/N0  39.2 PLI  0.87 f  +1507.4 Hz  subframes ok 30 fail 0  EPH  TOW 264181.569
+  C/A G10 NAV      C/N0  39.5 PLI  0.88 f  -3234.4 Hz  subframes ok 219 fail 0  EPH  TOW 264181.567
+  C/A G16 NAV      C/N0  43.9 PLI  0.95 f  +3124.3 Hz  subframes ok 219 fail 0  EPH  TOW 264181.575
+  C/A G26 NAV      C/N0  45.3 PLI  0.96 f   +685.1 Hz  subframes ok 219 fail 0  EPH  TOW 264181.579
+  C/A G28 NAV      C/N0  40.9 PLI  0.91 f  -2935.4 Hz  subframes ok 219 fail 0  EPH  TOW 264181.572
+  C/A G31 NAV      C/N0  43.9 PLI  0.96 f  -2088.8 Hz  subframes ok 219 fail 0  EPH  TOW 264181.579
+  PVT (smoothed)[ISB broadcast] t 1319.9 s: 20.1085225 73.9532930 534.9 m | GPS 9 + NavIC 2, ISB -2.6 m, PDOP 1.84, rms 0.85 m | err E -1.7 N +3.2 U +2.5 m | GPS-only err E -0.8 N +2.7 U -0.2 m
+[1321.74 s] I02 not found (metric 1.6, SNR 10.4 dB, snapshot 1319.46 s)
+[1321.92 s] I01 not found (metric 1.5, SNR 10.1 dB, snapshot 1319.60 s)
+[1324.44 s] G01 frame: all-zero data (no navigation message broadcast)
+[1324.44 s] G04 frame: all-zero data (no navigation message broadcast)
+[1324.44 s] G28 frame: all-zero data (no navigation message broadcast)
+[1324.50 s] I10 frame: TOI 277 (corr +1.00) SF2 OK SF3 OK msg 5 | WN 1425 TOW 264168 toec 259200 IODEC 0 health 0 PRN-field 10 |r| 42134 km lat -0.0 lon 129.4
+[1324.50 s] I12 frame: TOI 277 (corr +1.00) SF2 OK SF3 OK msg 0 | WN 1425 TOW 264168 toec 264000 IODEC 8 health 0 PRN-field 12 |r| 42223 km lat -17.1 lon 115.7
+[1325.50 s] G32 not found (metric 1.6, SNR 10.5 dB, snapshot 1322.60 s)
+[1325.94 s] I03 not found (metric 1.4, SNR 9.7 dB, snapshot 1322.94 s)
+[1327.22 s] I04 not found (metric 1.1, SNR 10.2 dB, snapshot 1324.28 s)
+[1331.60 s] I06 not found (metric 1.7, SNR 10.3 dB, snapshot 1329.32 s)
+[1331.84 s] I05 not found (metric 1.6, SNR 10.4 dB, snapshot 1329.52 s)
+[1334.86 s] I08 not found (metric 1.3, SNR 10.0 dB, snapshot 1332.76 s)
+[1335.46 s] I07 not found (metric 1.5, SNR 10.3 dB, snapshot 1333.34 s)
+[1338.50 s] I11 not found (metric 1.5, SNR 9.9 dB, snapshot 1336.22 s)
+[1338.84 s] I09 not found (metric 1.5, SNR 10.3 dB, snapshot 1336.44 s)
+[1340.88 s] I13 not found (metric 1.5, SNR 10.2 dB, snapshot 1338.52 s)
+[1341.08 s] I14 not found (metric 1.4, SNR 9.8 dB, snapshot 1338.70 s)
+[1342.44 s] G01 frame: all-zero data (no navigation message broadcast)
+[1342.44 s] G04 frame: all-zero data (no navigation message broadcast)
+[1342.44 s] G28 frame: all-zero data (no navigation message broadcast)
+[1342.50 s] I10 frame: TOI 278 (corr +1.00) SF2 OK SF3 OK msg 5 | WN 1425 TOW 264186 toec 259200 IODEC 0 health 0 PRN-field 10 |r| 42134 km lat -0.0 lon 129.4
+[1342.50 s] I12 frame: TOI 278 (corr +1.00) SF2 OK SF3 OK msg 0 | WN 1425 TOW 264186 toec 264000 IODEC 8 health 0 PRN-field 12 |r| 42223 km lat -17.1 lon 115.7
+[1344.06 s] I02 not found (metric 1.5, SNR 10.2 dB, snapshot 1341.72 s)
+[1344.18 s] I01 not found (metric 1.4, SNR 10.1 dB, snapshot 1341.90 s)
+[1347.56 s] G32 not found (metric 1.3, SNR 9.9 dB, snapshot 1345.48 s)
+[1348.24 s] I03 not found (metric 1.5, SNR 10.5 dB, snapshot 1345.92 s)
+[1349.40 s] I04 not found (metric 1.4, SNR 10.0 dB, snapshot 1347.20 s)
+[1353.92 s] I06 not found (metric 1.4, SNR 10.1 dB, snapshot 1351.58 s)
+[1354.14 s] I05 not found (metric 1.4, SNR 9.9 dB, snapshot 1351.82 s)
+[1357.74 s] I08 not found (metric 1.2, SNR 10.3 dB, snapshot 1354.84 s)
+[1358.22 s] I07 not found (metric 1.2, SNR 10.4 dB, snapshot 1355.44 s)
+[1360.44 s] G01 frame: all-zero data (no navigation message broadcast)
+[1360.44 s] G04 frame: all-zero data (no navigation message broadcast)
+[1360.44 s] G28 frame: all-zero data (no navigation message broadcast)
+[1360.50 s] I10 frame: TOI 279 (corr +1.00) SF2 OK SF3 OK msg 5 | WN 1425 TOW 264204 toec 259200 IODEC 0 health 0 PRN-field 10 |r| 42134 km lat -0.0 lon 129.4
+[1360.50 s] I12 frame: TOI 279 (corr +1.00) SF2 OK SF3 OK msg 5 | WN 1425 TOW 264204 toec 264000 IODEC 8 health 0 PRN-field 12 |r| 42224 km lat -17.0 lon 115.7
+[1360.76 s] I11 not found (metric 1.4, SNR 10.2 dB, snapshot 1358.48 s)
+[1361.12 s] I09 not found (metric 1.1, SNR 9.8 dB, snapshot 1358.82 s)
+[1363.22 s] I13 not found (metric 1.4, SNR 9.6 dB, snapshot 1360.86 s)
+[1363.32 s] I14 not found (metric 1.4, SNR 9.7 dB, snapshot 1361.06 s)
+[1366.36 s] I02 not found (metric 1.7, SNR 10.9 dB, snapshot 1364.04 s)
+[1366.44 s] I01 not found (metric 1.4, SNR 9.9 dB, snapshot 1364.16 s)
+[1369.52 s] G32 not found (metric 1.5, SNR 10.3 dB, snapshot 1367.54 s)
+[1370.58 s] I03 not found (metric 1.5, SNR 10.4 dB, snapshot 1368.22 s)
+[1371.42 s] I04 not found (metric 1.5, SNR 9.8 dB, snapshot 1369.38 s)
+[1376.16 s] I06 not found (metric 1.7, SNR 10.8 dB, snapshot 1373.90 s)
+[1376.42 s] I05 not found (metric 1.5, SNR 10.5 dB, snapshot 1374.12 s)
+[1378.44 s] G01 frame: all-zero data (no navigation message broadcast)
+[1378.44 s] G04 frame: all-zero data (no navigation message broadcast)
+[1378.44 s] G28 frame: all-zero data (no navigation message broadcast)
+[1378.50 s] I10 frame: TOI 280 (corr +1.00) SF2 OK SF3 OK msg 10 | WN 1425 TOW 264222 toec 259200 IODEC 0 health 0 PRN-field 10 |r| 42134 km lat -0.0 lon 129.4
+[1378.50 s] I12 frame: TOI 280 (corr +1.00) SF2 OK SF3 OK msg 5 | WN 1425 TOW 264222 toec 264000 IODEC 8 health 0 PRN-field 12 |r| 42224 km lat -17.0 lon 115.7
+[1379.92 s] I08 not found (metric 1.5, SNR 10.3 dB, snapshot 1377.72 s)
+---- t 1380.0 s (wall 1380.0 s, x1.00), backlog 0.01 s, ring overflows 0, HackRF drops 0, acq queue 0
+  I10 SYNC C/N0  41.9 PLI  0.98 f     +9.3 Hz ovl sync  151 VE/P 0.61 VL/P 0.50 FL 0 nav 75 fr SF2 75 SF3 75 TIME
+  I12 SYNC C/N0  46.6 PLI  0.99 f   +638.4 Hz ovl sync  151 VE/P 0.52 VL/P 0.47 FL 0 nav 75 fr SF2 75 SF3 75 TIME
+  G01 SYNC C/N0  43.4 PLI  0.99 f   -847.1 Hz ovl sync  157 VE/P 0.52 VL/P 0.51 FL 0 nav 75 fr SF2 75 SF3 75 (null data)
+  G04 SYNC C/N0  39.0 PLI  0.97 f  +1515.6 Hz ovl sync  156 VE/P 0.57 VL/P 0.43 FL 0 nav 75 fr SF2 75 SF3 75 (null data)
+  G28 SYNC C/N0  39.1 PLI  0.97 f  -2947.1 Hz ovl sync  157 VE/P 0.52 VL/P 0.44 FL 0 nav 75 fr SF2 75 SF3 75 (null data)
+  C/A G01 NAV      C/N0  43.8 PLI  0.96 f   -845.4 Hz  subframes ok 229 fail 0  EPH  TOW 264241.575
+  C/A G02 NAV      C/N0  41.8 PLI  0.94 f  -1719.4 Hz  subframes ok 229 fail 0  EPH  TOW 264241.573
+  C/A G03 NAV      C/N0  44.6 PLI  0.96 f  +2843.7 Hz  subframes ok 229 fail 0  EPH  TOW 264241.575
+  C/A G04 NAV      C/N0  38.4 PLI  0.86 f  +1512.6 Hz  subframes ok 40 fail 0  EPH  TOW 264241.569
+  C/A G10 NAV      C/N0  38.6 PLI  0.83 f  -3254.8 Hz  subframes ok 229 fail 0  EPH  TOW 264241.567
+  C/A G16 NAV      C/N0  43.6 PLI  0.94 f  +3112.0 Hz  subframes ok 229 fail 0  EPH  TOW 264241.575
+  C/A G26 NAV      C/N0  45.3 PLI  0.96 f   +649.5 Hz  subframes ok 229 fail 0  EPH  TOW 264241.579
+  C/A G28 NAV      C/N0  39.1 PLI  0.87 f  -2916.2 Hz  subframes ok 229 fail 0  EPH  TOW 264241.572
+  C/A G31 NAV      C/N0  45.9 PLI  0.96 f  -2100.8 Hz  subframes ok 229 fail 0  EPH  TOW 264241.579
+  PVT (smoothed)[ISB broadcast] t 1379.9 s: 20.1085212 73.9532955 535.5 m | GPS 9 + NavIC 2, ISB -2.6 m, PDOP 1.84, rms 0.93 m | err E -1.4 N +3.0 U +3.1 m | GPS-only err E -0.3 N +2.5 U -0.6 m
+[1380.36 s] I07 not found (metric 1.5, SNR 10.8 dB, snapshot 1378.20 s)
+[1382.94 s] I11 not found (metric 1.6, SNR 10.3 dB, snapshot 1380.74 s)
+[1383.34 s] I09 not found (metric 1.4, SNR 10.2 dB, snapshot 1381.10 s)
+[1385.62 s] I13 not found (metric 1.3, SNR 10.0 dB, snapshot 1383.20 s)
+[1385.70 s] I14 not found (metric 1.5, SNR 10.1 dB, snapshot 1383.30 s)
+[1389.96 s] I02 not found (metric 1.6, SNR 10.4 dB, snapshot 1386.34 s)
+[1390.04 s] I01 not found (metric 1.8, SNR 11.1 dB, snapshot 1386.42 s)
+[1392.14 s] G32 not found (metric 1.7, SNR 10.5 dB, snapshot 1389.50 s)
+[1393.00 s] I03 not found (metric 1.3, SNR 10.2 dB, snapshot 1390.56 s)
+[1394.02 s] I04 not found (metric 1.6, SNR 10.4 dB, snapshot 1391.40 s)
+[1396.44 s] G01 frame: all-zero data (no navigation message broadcast)
+[1396.44 s] G04 frame: all-zero data (no navigation message broadcast)
+[1396.44 s] G28 frame: all-zero data (no navigation message broadcast)
+[1396.50 s] I10 frame: TOI 281 (corr +1.00) SF2 OK SF3 OK msg 51 | WN 1425 TOW 264240 toec 259200 IODEC 0 health 0 PRN-field 10 |r| 42134 km lat -0.0 lon 129.4
+[1396.50 s] I12 frame: TOI 281 (corr +1.00) SF2 OK SF3 OK msg 5 | WN 1425 TOW 264240 toec 264000 IODEC 8 health 0 PRN-field 12 |r| 42224 km lat -17.0 lon 115.7
+[1398.40 s] I06 not found (metric 1.4, SNR 9.9 dB, snapshot 1396.14 s)
+[1398.68 s] I05 not found (metric 1.7, SNR 10.7 dB, snapshot 1396.40 s)
+[1402.10 s] I08 not found (metric 1.3, SNR 9.9 dB, snapshot 1399.90 s)
+[1402.52 s] I07 not found (metric 1.2, SNR 10.0 dB, snapshot 1400.34 s)
+[1405.06 s] I11 not found (metric 1.4, SNR 9.8 dB, snapshot 1402.92 s)
+[1405.52 s] I09 not found (metric 1.6, SNR 10.6 dB, snapshot 1403.32 s)
+[1407.94 s] I13 not found (metric 1.3, SNR 9.8 dB, snapshot 1405.60 s)
+[1408.04 s] I14 not found (metric 1.4, SNR 10.0 dB, snapshot 1405.68 s)
+[1412.22 s] I02 not found (metric 1.3, SNR 9.9 dB, snapshot 1409.94 s)
+[1412.38 s] I01 not found (metric 1.5, SNR 10.3 dB, snapshot 1410.02 s)
+[1414.20 s] G32 not found (metric 1.5, SNR 10.1 dB, snapshot 1412.12 s)
+[1414.44 s] G01 frame: all-zero data (no navigation message broadcast)
+[1414.44 s] G04 frame: all-zero data (no navigation message broadcast)
+[1414.44 s] G28 frame: all-zero data (no navigation message broadcast)
+[1414.50 s] I10 frame: TOI 282 (corr +1.00) SF2 OK SF3 OK msg 8 | WN 1425 TOW 264258 toec 259200 IODEC 0 health 0 PRN-field 10 |r| 42134 km lat -0.0 lon 129.4
+[1414.50 s] I12 frame: TOI 282 (corr +1.00) SF2 OK SF3 OK msg 5 | WN 1425 TOW 264258 toec 264000 IODEC 8 health 0 PRN-field 12 |r| 42224 km lat -16.9 lon 115.7
+[1415.40 s] I03 not found (metric 1.3, SNR 9.6 dB, snapshot 1412.98 s)
+[1416.18 s] I04 not found (metric 1.1, SNR 10.1 dB, snapshot 1414.00 s)
+[1421.26 s] I06 not found (metric 1.3, SNR 10.1 dB, snapshot 1418.38 s)
+[1421.56 s] I05 not found (metric 1.5, SNR 10.0 dB, snapshot 1418.66 s)
+[1424.24 s] I08 not found (metric 1.3, SNR 10.1 dB, snapshot 1422.08 s)
+[1424.66 s] I07 not found (metric 1.4, SNR 10.1 dB, snapshot 1422.50 s)
+[1427.16 s] I11 not found (metric 1.6, SNR 10.5 dB, snapshot 1425.04 s)
+[1427.64 s] I09 not found (metric 1.3, SNR 10.1 dB, snapshot 1425.50 s)
+[1430.24 s] I13 not found (metric 1.6, SNR 10.6 dB, snapshot 1427.92 s)
+[1430.34 s] I14 not found (metric 1.5, SNR 10.6 dB, snapshot 1428.02 s)
+[1432.44 s] G01 frame: all-zero data (no navigation message broadcast)
+[1432.44 s] G04 frame: all-zero data (no navigation message broadcast)
+[1432.44 s] G28 frame: all-zero data (no navigation message broadcast)
+[1432.50 s] I10 frame: TOI 283 (corr +1.00) SF2 OK SF3 OK msg 0 | WN 1425 TOW 264276 toec 259200 IODEC 0 health 0 PRN-field 10 |r| 42134 km lat -0.0 lon 129.4
+[1432.50 s] I12 frame: TOI 283 (corr +1.00) SF2 OK SF3 OK msg 51 | WN 1425 TOW 264276 toec 264000 IODEC 8 health 0 PRN-field 12 |r| 42224 km lat -16.9 lon 115.7
+[1434.46 s] I02 not found (metric 1.3, SNR 9.8 dB, snapshot 1432.20 s)
+[1434.74 s] I01 not found (metric 1.4, SNR 10.3 dB, snapshot 1432.36 s)
+[1436.48 s] G32 not found (metric 1.9, SNR 10.6 dB, snapshot 1434.18 s)
+[1437.84 s] I03 not found (metric 1.2, SNR 10.0 dB, snapshot 1435.38 s)
+[1438.50 s] I04 not found (metric 1.5, SNR 10.5 dB, snapshot 1436.16 s)
+---- t 1440.0 s (wall 1440.0 s, x1.00), backlog 0.01 s, ring overflows 0, HackRF drops 0, acq queue 0
+  I10 SYNC C/N0  42.0 PLI  0.99 f    +12.7 Hz ovl sync  751 VE/P 0.51 VL/P 0.52 FL 0 nav 78 fr SF2 78 SF3 78 TIME
+  I12 SYNC C/N0  45.9 PLI  0.99 f   +641.4 Hz ovl sync  751 VE/P 0.48 VL/P 0.49 FL 0 nav 78 fr SF2 78 SF3 78 TIME
+  G01 SYNC C/N0  44.0 PLI  0.99 f   -874.5 Hz ovl sync  757 VE/P 0.43 VL/P 0.51 FL 0 nav 78 fr SF2 78 SF3 78 (null data)
+  G04 SYNC C/N0  36.3 PLI  0.96 f  +1522.3 Hz ovl sync  756 VE/P 0.56 VL/P 0.56 FL 0 nav 78 fr SF2 78 SF3 78 (null data)
+  G28 SYNC C/N0  39.1 PLI  0.97 f  -2943.5 Hz ovl sync  757 VE/P 0.49 VL/P 0.57 FL 0 nav 78 fr SF2 78 SF3 78 (null data)
+  C/A G01 NAV      C/N0  45.2 PLI  0.97 f   -873.6 Hz  subframes ok 239 fail 0  EPH  TOW 264301.575
+  C/A G02 NAV      C/N0  42.0 PLI  0.94 f  -1744.8 Hz  subframes ok 239 fail 0  EPH  TOW 264301.573
+  C/A G03 NAV      C/N0  44.1 PLI  0.95 f  +2839.9 Hz  subframes ok 239 fail 0  EPH  TOW 264301.575
+  C/A G04 NAV      C/N0  35.6 PLI  0.73 f  +1519.2 Hz  subframes ok 50 fail 0  EPH  TOW 264301.569
+  C/A G10 NAV      C/N0  37.8 PLI  0.81 f  -3307.0 Hz  subframes ok 239 fail 0  EPH  TOW 264301.567
+  C/A G16 NAV      C/N0  44.3 PLI  0.96 f  +3098.8 Hz  subframes ok 239 fail 0  EPH  TOW 264301.575
+  C/A G26 NAV      C/N0  44.9 PLI  0.96 f   +614.2 Hz  subframes ok 239 fail 0  EPH  TOW 264301.579
+  C/A G28 NAV      C/N0  39.8 PLI  0.88 f  -2933.8 Hz  subframes ok 239 fail 0  EPH  TOW 264301.571
+  C/A G31 NAV      C/N0  47.1 PLI  0.98 f  -2137.6 Hz  subframes ok 239 fail 0  EPH  TOW 264301.579
+  PVT (smoothed)[ISB broadcast] t 1439.9 s: 20.1085279 73.9532928 532.0 m | GPS 9 + NavIC 2, ISB -2.6 m, PDOP 1.83, rms 0.87 m | err E -1.7 N +3.8 U -0.4 m | GPS-only err E -0.4 N +3.2 U -4.6 m
+[1443.50 s] I06 not found (metric 1.5, SNR 10.1 dB, snapshot 1441.24 s)
+[1443.82 s] I05 not found (metric 1.4, SNR 10.2 dB, snapshot 1441.54 s)
+[1446.42 s] I08 not found (metric 1.6, SNR 10.6 dB, snapshot 1444.22 s)
+[1446.82 s] I07 not found (metric 1.5, SNR 10.2 dB, snapshot 1444.64 s)
+[1449.36 s] I11 not found (metric 1.5, SNR 10.0 dB, snapshot 1447.14 s)
+[1449.94 s] I09 not found (metric 1.3, SNR 10.1 dB, snapshot 1447.62 s)
+[1450.44 s] G01 frame: all-zero data (no navigation message broadcast)
+[1450.44 s] G04 frame: all-zero data (no navigation message broadcast)
+[1450.44 s] G28 frame: all-zero data (no navigation message broadcast)
+[1450.50 s] I10 frame: TOI 284 (corr +1.00) SF2 OK SF3 OK msg 0 | WN 1425 TOW 264294 toec 259200 IODEC 0 health 0 PRN-field 10 |r| 42134 km lat -0.0 lon 129.4
+[1450.50 s] I12 frame: TOI 284 (corr +1.00) SF2 OK SF3 OK msg 5 | WN 1425 TOW 264294 toec 264000 IODEC 8 health 0 PRN-field 12 |r| 42224 km lat -16.9 lon 115.7
+[1454.72 s] I13 not found (metric 1.4, SNR 10.0 dB, snapshot 1450.22 s)
+[1454.84 s] I14 not found (metric 1.5, SNR 10.5 dB, snapshot 1450.32 s)
+[1457.84 s] I02 not found (metric 1.4, SNR 10.0 dB, snapshot 1454.44 s)
+[1458.00 s] I01 not found (metric 1.6, SNR 10.5 dB, snapshot 1454.72 s)
+[1461.44 s] I03 not found (metric 1.2, SNR 10.0 dB, snapshot 1457.82 s)
+[1461.54 s] G32 not found (metric 1.4, SNR 10.0 dB, snapshot 1456.46 s)
+[1463.20 s] I04 not found (metric 1.7, SNR 11.0 dB, snapshot 1458.48 s)
+[1466.64 s] I06 not found (metric 1.6, SNR 10.2 dB, snapshot 1463.48 s)
+[1467.04 s] I05 not found (metric 1.3, SNR 9.8 dB, snapshot 1463.80 s)
+[1468.44 s] G01 frame: all-zero data (no navigation message broadcast)
+[1468.44 s] G04 frame: all-zero data (no navigation message broadcast)
+[1468.44 s] G28 frame: all-zero data (no navigation message broadcast)
+[1468.50 s] I10 frame: TOI 285 (corr +1.00) SF2 OK SF3 OK msg 0 | WN 1425 TOW 264312 toec 259200 IODEC 0 health 0 PRN-field 10 |r| 42134 km lat -0.0 lon 129.4
+[1468.50 s] I12 frame: TOI 285 (corr +1.00) SF2 OK SF3 OK msg 5 | WN 1425 TOW 264312 toec 264000 IODEC 8 health 0 PRN-field 12 |r| 42224 km lat -16.8 lon 115.7
+[1471.06 s] I08 not found (metric 1.3, SNR 9.6 dB, snapshot 1466.40 s)
+[1471.20 s] I07 not found (metric 1.2, SNR 10.2 dB, snapshot 1466.80 s)
+[1474.78 s] I11 not found (metric 1.7, SNR 11.1 dB, snapshot 1469.34 s)
+[1474.92 s] I09 not found (metric 1.6, SNR 9.8 dB, snapshot 1469.92 s)
+[1479.12 s] I14 not found (metric 1.4, SNR 9.9 dB, snapshot 1474.82 s)
+[1479.28 s] I13 not found (metric 1.4, SNR 9.8 dB, snapshot 1474.70 s)
+[1482.82 s] I02 not found (metric 1.6, SNR 10.4 dB, snapshot 1477.82 s)
+[1483.08 s] I01 not found (metric 1.2, SNR 10.4 dB, snapshot 1477.98 s)
+[1485.90 s] I03 not found (metric 1.1, SNR 10.3 dB, snapshot 1481.42 s)
+[1486.08 s] G32 not found (metric 1.6, SNR 10.3 dB, snapshot 1481.52 s)
+[1486.44 s] G01 frame: all-zero data (no navigation message broadcast)
+[1486.44 s] G04 frame: all-zero data (no navigation message broadcast)
+[1486.44 s] G28 frame: all-zero data (no navigation message broadcast)
+[1486.50 s] I10 frame: TOI 286 (corr +1.00) SF2 OK SF3 OK msg 0 | WN 1425 TOW 264330 toec 259200 IODEC 0 health 0 PRN-field 10 |r| 42134 km lat -0.0 lon 129.4
+[1486.50 s] I12 frame: TOI 286 (corr +1.00) SF2 OK SF3 OK msg 0 | WN 1425 TOW 264330 toec 264000 IODEC 8 health 0 PRN-field 12 |r| 42224 km lat -16.8 lon 115.7
+[1489.34 s] I04 not found (metric 1.5, SNR 10.4 dB, snapshot 1483.18 s)
+[1490.46 s] I06 not found (metric 1.6, SNR 10.3 dB, snapshot 1486.62 s)
+[1491.92 s] I05 not found (metric 1.5, SNR 10.2 dB, snapshot 1487.02 s)
+[1494.56 s] I08 not found (metric 1.7, SNR 10.8 dB, snapshot 1491.04 s)
+[1495.04 s] I07 not found (metric 1.5, SNR 10.3 dB, snapshot 1491.18 s)
+[1498.14 s] I11 not found (metric 1.5, SNR 9.8 dB, snapshot 1494.76 s)
+[1498.20 s] I09 not found (metric 1.5, SNR 10.1 dB, snapshot 1494.90 s)
+---- t 1500.0 s (wall 1500.0 s, x1.00), backlog 0.01 s, ring overflows 0, HackRF drops 0, acq queue 0
+  I10 SYNC C/N0  40.8 PLI  0.98 f    +10.3 Hz ovl sync 1351 VE/P 0.49 VL/P 0.53 FL 0 nav 81 fr SF2 81 SF3 81 TIME
+  I12 SYNC C/N0  47.7 PLI  0.99 f   +645.7 Hz ovl sync 1351 VE/P 0.49 VL/P 0.49 FL 0 nav 81 fr SF2 81 SF3 81 TIME
+  G01 SYNC C/N0  42.9 PLI  0.99 f   -904.2 Hz ovl sync 1357 VE/P 0.49 VL/P 0.47 FL 0 nav 81 fr SF2 81 SF3 81 (null data)
+  G04 SYNC C/N0  40.6 PLI  0.98 f  +1523.4 Hz ovl sync 1356 VE/P 0.43 VL/P 0.65 FL 0 nav 81 fr SF2 81 SF3 81 (null data)
+  G28 SYNC C/N0  39.0 PLI  0.97 f  -2946.8 Hz ovl sync 1357 VE/P 0.43 VL/P 0.53 FL 0 nav 81 fr SF2 81 SF3 81 (null data)
+  C/A G01 NAV      C/N0  44.6 PLI  0.95 f   -900.8 Hz  subframes ok 249 fail 0  EPH  TOW 264361.575
+  C/A G02 NAV      C/N0  42.9 PLI  0.94 f  -1748.9 Hz  subframes ok 249 fail 0  EPH  TOW 264361.573
+  C/A G03 NAV      C/N0  45.4 PLI  0.96 f  +2819.7 Hz  subframes ok 249 fail 0  EPH  TOW 264361.575
+  C/A G04 NAV      C/N0  39.8 PLI  0.89 f  +1536.9 Hz  subframes ok 60 fail 0  EPH  TOW 264361.569
+  C/A G10 NAV      C/N0  34.6 PLI  0.64 f  -3300.1 Hz  subframes ok 249 fail 0  EPH  TOW 264361.567
+  C/A G16 NAV      C/N0  43.4 PLI  0.94 f  +3091.4 Hz  subframes ok 249 fail 0  EPH  TOW 264361.575
+  C/A G26 NAV      C/N0  45.6 PLI  0.97 f   +572.2 Hz  subframes ok 249 fail 0  EPH  TOW 264361.579
+  C/A G28 NAV      C/N0  39.8 PLI  0.87 f  -2947.4 Hz  subframes ok 249 fail 0  EPH  TOW 264361.571
+  C/A G31 NAV      C/N0  45.6 PLI  0.97 f  -2143.5 Hz  subframes ok 249 fail 0  EPH  TOW 264361.579
+  PVT (smoothed)[ISB broadcast] t 1499.9 s: 20.1085317 73.9532987 531.8 m | GPS 8 + NavIC 2, ISB -2.6 m, PDOP 2.15, rms 0.91 m | err E -1.1 N +4.2 U -0.6 m | GPS-only err E +0.7 N +3.5 U -6.7 m
+[1501.74 s] I14 not found (metric 1.6, SNR 10.6 dB, snapshot 1499.10 s)
+[1501.84 s] I13 not found (metric 1.4, SNR 10.3 dB, snapshot 1499.26 s)
+[1504.44 s] G01 frame: all-zero data (no navigation message broadcast)
+[1504.44 s] G04 frame: all-zero data (no navigation message broadcast)
+[1504.44 s] G28 frame: all-zero data (no navigation message broadcast)
+[1504.50 s] I10 frame: TOI 287 (corr +1.00) SF2 OK SF3 OK msg 0 | WN 1425 TOW 264348 toec 259200 IODEC 0 health 0 PRN-field 10 |r| 42134 km lat -0.0 lon 129.4
+[1504.50 s] I12 frame: TOI 287 (corr +1.00) SF2 OK SF3 OK msg 0 | WN 1425 TOW 264348 toec 264000 IODEC 8 health 0 PRN-field 12 |r| 42224 km lat -16.8 lon 115.7
+[1505.48 s] I02 not found (metric 1.6, SNR 10.3 dB, snapshot 1502.80 s)
+[1505.76 s] I01 not found (metric 1.7, SNR 10.3 dB, snapshot 1503.06 s)
+[1508.54 s] I03 not found (metric 1.5, SNR 10.1 dB, snapshot 1505.88 s)
+[1508.74 s] G32 not found (metric 1.1, SNR 9.8 dB, snapshot 1506.06 s)
+[1511.46 s] I04 not found (metric 1.1, SNR 9.6 dB, snapshot 1509.32 s)
+[1512.98 s] I06 not found (metric 1.5, SNR 11.2 dB, snapshot 1510.44 s)
+[1514.06 s] I05 not found (metric 1.4, SNR 9.8 dB, snapshot 1511.90 s)
+[1517.08 s] I08 not found (metric 1.5, SNR 10.2 dB, snapshot 1514.54 s)
+[1517.54 s] I07 not found (metric 1.3, SNR 9.9 dB, snapshot 1515.02 s)
+[1521.78 s] I11 not found (metric 1.4, SNR 10.0 dB, snapshot 1518.12 s)
+[1521.96 s] I09 not found (metric 1.4, SNR 9.8 dB, snapshot 1518.18 s)
+[1522.44 s] G01 frame: all-zero data (no navigation message broadcast)
+[1522.44 s] G04 frame: all-zero data (no navigation message broadcast)
+[1522.44 s] G28 frame: all-zero data (no navigation message broadcast)
+[1522.50 s] I10 frame: TOI 288 (corr +1.00) SF2 OK SF3 OK msg 0 | WN 1425 TOW 264366 toec 259200 IODEC 0 health 0 PRN-field 10 |r| 42134 km lat -0.0 lon 129.4
+[1522.50 s] I12 frame: TOI 288 (corr +1.00) SF2 OK SF3 OK msg 0 | WN 1425 TOW 264366 toec 264000 IODEC 8 health 0 PRN-field 12 |r| 42224 km lat -16.7 lon 115.7
+[1524.40 s] I14 not found (metric 2.0, SNR 11.0 dB, snapshot 1521.72 s)
+[1524.44 s] I13 not found (metric 1.2, SNR 9.6 dB, snapshot 1521.82 s)
+[1527.88 s] I02 not found (metric 1.5, SNR 10.0 dB, snapshot 1525.46 s)
+[1528.24 s] I01 not found (metric 1.7, SNR 10.4 dB, snapshot 1525.74 s)
+[1531.26 s] I03 not found (metric 1.3, SNR 9.7 dB, snapshot 1528.52 s)
+[1531.44 s] G32 not found (metric 1.6, SNR 10.0 dB, snapshot 1528.72 s)
+[1533.20 s] I04 not found (metric 1.6, SNR 10.3 dB, snapshot 1531.44 s)
+[1535.04 s] I06 not found (metric 1.2, SNR 10.0 dB, snapshot 1532.96 s)
+[1536.02 s] I05 not found (metric 1.5, SNR 9.6 dB, snapshot 1534.04 s)
+[1539.46 s] I08 not found (metric 1.6, SNR 10.2 dB, snapshot 1537.06 s)
+[1539.96 s] I07 not found (metric 1.6, SNR 10.5 dB, snapshot 1537.52 s)
+[1540.44 s] G01 frame: all-zero data (no navigation message broadcast)
+[1540.44 s] G04 frame: all-zero data (no navigation message broadcast)
+[1540.44 s] G28 frame: all-zero data (no navigation message broadcast)
+[1540.50 s] I10 frame: TOI 289 (corr +1.00) SF2 OK SF3 OK msg 51 | WN 1425 TOW 264384 toec 259200 IODEC 0 health 0 PRN-field 10 |r| 42134 km lat +0.0 lon 129.4
+[1540.50 s] I12 frame: TOI 289 (corr +1.00) SF2 OK SF3 OK msg 0 | WN 1425 TOW 264384 toec 264000 IODEC 8 health 0 PRN-field 12 |r| 42224 km lat -16.7 lon 115.7
+[1544.68 s] I11 not found (metric 1.4, SNR 10.3 dB, snapshot 1541.76 s)
+[1544.84 s] I09 not found (metric 1.3, SNR 9.6 dB, snapshot 1541.94 s)
+[1547.34 s] I14 not found (metric 1.5, SNR 10.1 dB, snapshot 1544.38 s)
+[1547.36 s] I13 not found (metric 1.3, SNR 10.0 dB, snapshot 1544.42 s)
+[1550.66 s] I02 not found (metric 1.4, SNR 9.9 dB, snapshot 1547.86 s)
+[1550.96 s] I01 not found (metric 1.4, SNR 10.2 dB, snapshot 1548.22 s)
+[1554.32 s] I03 not found (metric 1.7, SNR 10.6 dB, snapshot 1551.24 s)
+[1554.66 s] G32 not found (metric 1.7, SNR 10.6 dB, snapshot 1551.42 s)
+[1556.82 s] I04 not found (metric 1.7, SNR 10.8 dB, snapshot 1553.18 s)
+[1557.88 s] I06 not found (metric 1.4, SNR 10.3 dB, snapshot 1555.02 s)
+[1558.44 s] G01 frame: all-zero data (no navigation message broadcast)
+[1558.44 s] G04 frame: all-zero data (no navigation message broadcast)
+[1558.44 s] G28 frame: all-zero data (no navigation message broadcast)
+[1558.50 s] I10 frame: TOI 290 (corr +1.00) SF2 OK SF3 OK msg 5 | WN 1425 TOW 264402 toec 259200 IODEC 0 health 0 PRN-field 10 |r| 42134 km lat +0.0 lon 129.4
+[1558.50 s] I12 frame: TOI 290 (corr +1.00) SF2 OK SF3 OK msg 0 | WN 1425 TOW 264402 toec 264000 IODEC 8 health 0 PRN-field 12 |r| 42224 km lat -16.7 lon 115.7
+[1558.86 s] I05 not found (metric 1.1, SNR 10.1 dB, snapshot 1556.00 s)
+---- t 1560.0 s (wall 1560.0 s, x1.00), backlog 0.01 s, ring overflows 0, HackRF drops 0, acq queue 0
+  I10 SYNC C/N0  42.4 PLI  0.98 f     +8.5 Hz ovl sync  151 VE/P 0.49 VL/P 0.60 FL 0 nav 85 fr SF2 85 SF3 85 TIME
+  I12 SYNC C/N0  45.5 PLI  0.99 f   +646.0 Hz ovl sync  151 VE/P 0.47 VL/P 0.48 FL 0 nav 85 fr SF2 85 SF3 85 TIME
+  G01 SYNC C/N0  43.7 PLI  0.98 f   -935.1 Hz ovl sync  157 VE/P 0.47 VL/P 0.52 FL 0 nav 85 fr SF2 85 SF3 85 (null data)
+  G04 SYNC C/N0  39.9 PLI  0.96 f  +1525.4 Hz ovl sync  156 VE/P 0.52 VL/P 0.36 FL 0 nav 85 fr SF2 85 SF3 85 (null data)
+  G28 SYNC C/N0  37.3 PLI  0.97 f  -2948.1 Hz ovl sync  157 VE/P 0.59 VL/P 0.50 FL 0 nav 85 fr SF2 85 SF3 85 (null data)
+  C/A G01 NAV      C/N0  44.0 PLI  0.96 f   -923.4 Hz  subframes ok 259 fail 0  EPH  TOW 264421.575
+  C/A G02 NAV      C/N0  42.7 PLI  0.93 f  -1760.6 Hz  subframes ok 259 fail 0  EPH  TOW 264421.572
+  C/A G03 NAV      C/N0  44.7 PLI  0.96 f  +2806.5 Hz  subframes ok 259 fail 0  EPH  TOW 264421.575
+  C/A G04 NAV      C/N0  38.7 PLI  0.86 f  +1525.2 Hz  subframes ok 70 fail 0  EPH  TOW 264421.569
+  C/A G10 NAV      C/N0  35.4 PLI  0.65 f  -3311.2 Hz  subframes ok 259 fail 0  EPH  TOW 264421.567
+  C/A G16 NAV      C/N0  44.2 PLI  0.96 f  +3073.5 Hz  subframes ok 259 fail 0  EPH  TOW 264421.575
+  C/A G26 NAV      C/N0  45.7 PLI  0.97 f   +536.1 Hz  subframes ok 259 fail 0  EPH  TOW 264421.579
+  C/A G28 NAV      C/N0  37.6 PLI  0.80 f  -2953.5 Hz  subframes ok 259 fail 0  EPH  TOW 264421.571
+  C/A G31 NAV      C/N0  46.5 PLI  0.96 f  -2168.5 Hz  subframes ok 259 fail 0  EPH  TOW 264421.579
+  PVT (smoothed)[ISB broadcast] t 1559.9 s: 20.1085292 73.9532999 529.7 m | GPS 8 + NavIC 2, ISB -2.6 m, PDOP 2.16, rms 1.08 m | err E -0.9 N +3.9 U -2.7 m | GPS-only err E +1.5 N +3.1 U -11.2 m
+[1561.74 s] I08 not found (metric 1.3, SNR 9.8 dB, snapshot 1559.44 s)
+[1562.22 s] I07 not found (metric 1.2, SNR 10.1 dB, snapshot 1559.94 s)
+[1567.00 s] I11 not found (metric 1.5, SNR 10.5 dB, snapshot 1564.66 s)
+[1567.20 s] I09 not found (metric 1.2, SNR 10.0 dB, snapshot 1564.82 s)
+[1570.16 s] I14 not found (metric 1.8, SNR 10.9 dB, snapshot 1567.32 s)
+[1570.16 s] I13 not found (metric 1.5, SNR 10.3 dB, snapshot 1567.34 s)
+[1573.10 s] I02 not found (metric 1.8, SNR 10.4 dB, snapshot 1570.64 s)
+[1573.38 s] I01 not found (metric 1.6, SNR 10.1 dB, snapshot 1570.94 s)
+[1576.44 s] G01 frame: all-zero data (no navigation message broadcast)
+[1576.44 s] G04 frame: all-zero data (no navigation message broadcast)
+[1576.44 s] G28 frame: all-zero data (no navigation message broadcast)
+[1576.50 s] I10 frame: TOI 291 (corr +1.00) SF2 OK SF3 OK msg 5 | WN 1425 TOW 264420 toec 259200 IODEC 0 health 0 PRN-field 10 |r| 42134 km lat +0.0 lon 129.4
+[1576.50 s] I12 frame: TOI 291 (corr +1.00) SF2 OK SF3 OK msg 51 | WN 1425 TOW 264420 toec 264000 IODEC 8 health 0 PRN-field 12 |r| 42224 km lat -16.6 lon 115.7
+[1576.98 s] I03 not found (metric 1.2, SNR 10.1 dB, snapshot 1574.30 s)
+[1577.54 s] G32 not found (metric 1.3, SNR 9.8 dB, snapshot 1574.64 s)
+[1579.20 s] I04 not found (metric 1.6, SNR 10.5 dB, snapshot 1576.80 s)
+[1580.48 s] I06 not found (metric 1.4, SNR 9.9 dB, snapshot 1577.86 s)
+[1581.32 s] I05 not found (metric 1.3, SNR 9.7 dB, snapshot 1578.84 s)
+[1584.90 s] I08 not found (metric 1.7, SNR 10.3 dB, snapshot 1581.72 s)
+[1585.44 s] I07 not found (metric 1.5, SNR 10.2 dB, snapshot 1582.20 s)
+[1589.56 s] I11 not found (metric 1.1, SNR 9.7 dB, snapshot 1586.98 s)
+[1589.74 s] I09 not found (metric 1.4, SNR 10.0 dB, snapshot 1587.18 s)
+[1593.00 s] I13 not found (metric 1.4, SNR 10.1 dB, snapshot 1590.14 s)
+[1593.00 s] I14 not found (metric 1.3, SNR 10.1 dB, snapshot 1590.14 s)
+[1594.44 s] G01 frame: all-zero data (no navigation message broadcast)
+[1594.44 s] G04 frame: all-zero data (no navigation message broadcast)
+[1594.44 s] G28 frame: all-zero data (no navigation message broadcast)
+[1594.50 s] I10 frame: TOI 292 (corr +1.00) SF2 OK SF3 OK msg 5 | WN 1425 TOW 264438 toec 259200 IODEC 0 health 0 PRN-field 10 |r| 42134 km lat +0.0 lon 129.4
+[1594.50 s] I12 frame: TOI 292 (corr +1.00) SF2 OK SF3 OK msg 0 | WN 1425 TOW 264438 toec 264000 IODEC 8 health 0 PRN-field 12 |r| 42224 km lat -16.6 lon 115.7
+[1595.86 s] I02 not found (metric 1.7, SNR 10.6 dB, snapshot 1593.08 s)
+[1596.38 s] I01 not found (metric 1.4, SNR 10.1 dB, snapshot 1593.36 s)
+[1601.34 s] I03 not found (metric 1.4, SNR 9.9 dB, snapshot 1596.96 s)
+[1602.38 s] G32 not found (metric 1.3, SNR 9.9 dB, snapshot 1597.52 s)
+[1605.70 s] I04 not found (metric 1.6, SNR 10.2 dB, snapshot 1599.18 s)
+[1606.64 s] I06 not found (metric 1.3, SNR 10.0 dB, snapshot 1600.46 s)
+[1610.40 s] I05 not found (metric 1.4, SNR 10.0 dB, snapshot 1601.32 s)
+[1611.38 s] I08 not found (metric 1.4, SNR 10.1 dB, snapshot 1604.88 s)
+[1612.44 s] G01 frame: all-zero data (no navigation message broadcast)
+[1612.44 s] G04 frame: all-zero data (no navigation message broadcast)
+[1612.44 s] G28 frame: all-zero data (no navigation message broadcast)
+[1612.50 s] I10 frame: TOI 293 (corr +1.00) SF2 OK SF3 OK msg 5 | WN 1425 TOW 264456 toec 259200 IODEC 0 health 0 PRN-field 10 |r| 42134 km lat +0.0 lon 129.4
+[1612.50 s] I12 frame: TOI 293 (corr +1.00) SF2 OK SF3 OK msg 0 | WN 1425 TOW 264456 toec 264000 IODEC 8 health 0 PRN-field 12 |r| 42224 km lat -16.6 lon 115.7
+[1615.40 s] I07 not found (metric 1.3, SNR 10.1 dB, snapshot 1605.68 s)
+[1616.94 s] I11 not found (metric 1.3, SNR 9.7 dB, snapshot 1609.54 s)
+[1619.96 s] I09 not found (metric 1.5, SNR 10.3 dB, snapshot 1610.38 s)
+---- t 1620.0 s (wall 1620.0 s, x1.00), backlog 0.01 s, ring overflows 0, HackRF drops 0, acq queue 2
+  I10 SYNC C/N0  41.2 PLI  0.98 f    +11.3 Hz ovl sync  751 VE/P 0.44 VL/P 0.54 FL 0 nav 88 fr SF2 88 SF3 88 TIME
+  I12 SYNC C/N0  46.9 PLI  0.99 f   +649.9 Hz ovl sync  751 VE/P 0.48 VL/P 0.48 FL 0 nav 88 fr SF2 88 SF3 88 TIME
+  G01 SYNC C/N0  42.9 PLI  0.98 f   -962.8 Hz ovl sync  757 VE/P 0.49 VL/P 0.42 FL 0 nav 88 fr SF2 88 SF3 88 (null data)
+  G04 SYNC C/N0  40.3 PLI  0.97 f  +1532.3 Hz ovl sync  756 VE/P 0.57 VL/P 0.33 FL 0 nav 88 fr SF2 88 SF3 88 (null data)
+  G28 SYNC C/N0  39.6 PLI  0.98 f  -2948.8 Hz ovl sync  757 VE/P 0.48 VL/P 0.39 FL 0 nav 88 fr SF2 88 SF3 88 (null data)
+  C/A G01 NAV      C/N0  43.0 PLI  0.96 f   -956.0 Hz  subframes ok 269 fail 0  EPH  TOW 264481.575
+  C/A G02 NAV      C/N0  42.7 PLI  0.94 f  -1757.4 Hz  subframes ok 269 fail 0  EPH  TOW 264481.572
+  C/A G03 NAV      C/N0  44.6 PLI  0.96 f  +2784.7 Hz  subframes ok 269 fail 0  EPH  TOW 264481.576
+  C/A G04 NAV      C/N0  39.0 PLI  0.89 f  +1547.2 Hz  subframes ok 80 fail 0  EPH  TOW 264481.569
+  C/A G10 NAV      C/N0  35.6 PLI  0.67 f  -3335.8 Hz  subframes ok 269 fail 0  EPH  TOW 264481.567
+  C/A G16 NAV      C/N0  44.6 PLI  0.96 f  +3057.8 Hz  subframes ok 269 fail 0  EPH  TOW 264481.575
+  C/A G26 NAV      C/N0  45.7 PLI  0.97 f   +491.6 Hz  subframes ok 269 fail 0  EPH  TOW 264481.579
+  C/A G28 NAV      C/N0  40.7 PLI  0.91 f  -2940.9 Hz  subframes ok 269 fail 0  EPH  TOW 264481.571
+  C/A G31 NAV      C/N0  46.3 PLI  0.98 f  -2188.2 Hz  subframes ok 269 fail 0  EPH  TOW 264481.579
+  PVT (smoothed)[ISB broadcast] t 1619.9 s: 20.1085308 73.9533020 530.8 m | GPS 8 + NavIC 2, ISB -2.6 m, PDOP 2.16, rms 1.12 m | err E -0.7 N +4.1 U -1.6 m | GPS-only err E +1.6 N +3.3 U -10.0 m
+[1621.08 s] I13 not found (metric 1.5, SNR 9.9 dB, snapshot 1612.98 s)
+[1623.50 s] I14 not found (metric 1.4, SNR 10.3 dB, snapshot 1615.38 s)
+[1624.36 s] I02 not found (metric 1.5, SNR 10.2 dB, snapshot 1616.92 s)
+[1626.56 s] I01 not found (metric 1.3, SNR 10.6 dB, snapshot 1619.94 s)
+[1627.62 s] I03 not found (metric 1.4, SNR 10.3 dB, snapshot 1621.32 s)
+[1630.32 s] G32 not found (metric 1.3, SNR 9.9 dB, snapshot 1623.48 s)
+[1630.44 s] G01 frame: all-zero data (no navigation message broadcast)
+[1630.44 s] G04 frame: all-zero data (no navigation message broadcast)
+[1630.44 s] G28 frame: all-zero data (no navigation message broadcast)
+[1630.50 s] I10 frame: TOI 294 (corr +1.00) SF2 OK SF3 OK msg 5 | WN 1425 TOW 264474 toec 259200 IODEC 0 health 0 PRN-field 10 |r| 42134 km lat +0.0 lon 129.4
+[1630.50 s] I12 frame: TOI 294 (corr +1.00) SF2 OK SF3 OK msg 0 | WN 1425 TOW 264474 toec 264000 IODEC 8 health 0 PRN-field 12 |r| 42224 km lat -16.5 lon 115.7
+[1631.80 s] I04 not found (metric 1.6, SNR 10.7 dB, snapshot 1625.68 s)
+[1634.16 s] I06 not found (metric 1.2, SNR 9.9 dB, snapshot 1626.62 s)
+[1635.24 s] I05 not found (metric 1.5, SNR 10.2 dB, snapshot 1630.38 s)
+[1637.22 s] I08 not found (metric 1.5, SNR 10.0 dB, snapshot 1631.36 s)
+[1639.12 s] I07 not found (metric 1.4, SNR 10.7 dB, snapshot 1635.38 s)
+[1641.14 s] I11 not found (metric 1.4, SNR 10.3 dB, snapshot 1636.92 s)
+[1643.30 s] I09 not found (metric 1.3, SNR 9.9 dB, snapshot 1639.94 s)
+[1644.12 s] I13 not found (metric 1.5, SNR 9.9 dB, snapshot 1641.06 s)
+[1646.08 s] I14 not found (metric 1.1, SNR 9.7 dB, snapshot 1643.48 s)
+[1646.76 s] I02 not found (metric 1.3, SNR 9.8 dB, snapshot 1644.34 s)
+[1648.44 s] G01 frame: all-zero data (no navigation message broadcast)
+[1648.44 s] G04 frame: all-zero data (no navigation message broadcast)
+[1648.44 s] G28 frame: all-zero data (no navigation message broadcast)
+[1648.50 s] I10 frame: TOI 295 (corr +1.00) SF2 OK SF3 OK msg 5 | WN 1425 TOW 264492 toec 259200 IODEC 0 health 0 PRN-field 10 |r| 42134 km lat +0.0 lon 129.4
+[1648.50 s] I12 frame: TOI 295 (corr +1.00) SF2 OK SF3 OK msg 5 | WN 1425 TOW 264492 toec 264000 IODEC 8 health 0 PRN-field 12 |r| 42225 km lat -16.5 lon 115.6
+[1648.52 s] C/A G10 lost
+[1648.82 s] I01 not found (metric 1.6, SNR 10.1 dB, snapshot 1646.54 s)
+[1650.56 s] I03 not found (metric 1.5, SNR 10.2 dB, snapshot 1647.60 s)
+[1652.86 s] G32 not found (metric 1.3, SNR 9.9 dB, snapshot 1650.30 s)
+[1654.66 s] I04 not found (metric 1.7, SNR 11.0 dB, snapshot 1651.78 s)
+[1658.18 s] I06 not found (metric 1.5, SNR 10.0 dB, snapshot 1654.14 s)
+[1660.24 s] I05 not found (metric 1.4, SNR 9.9 dB, snapshot 1655.22 s)
+[1662.72 s] I08 not found (metric 1.5, SNR 10.3 dB, snapshot 1657.20 s)
+[1664.26 s] I07 not found (metric 1.2, SNR 9.7 dB, snapshot 1659.10 s)
+[1666.44 s] G01 frame: all-zero data (no navigation message broadcast)
+[1666.44 s] G04 frame: all-zero data (no navigation message broadcast)
+[1666.44 s] G28 frame: all-zero data (no navigation message broadcast)
+[1666.50 s] I10 frame: TOI 296 (corr +1.00) SF2 OK SF3 OK msg 17 | WN 1425 TOW 264510 toec 259200 IODEC 0 health 0 PRN-field 10 |r| 42134 km lat +0.0 lon 129.4
+[1666.50 s] I12 frame: TOI 296 (corr +1.00) SF2 OK SF3 OK msg 5 | WN 1425 TOW 264510 toec 264000 IODEC 8 health 0 PRN-field 12 |r| 42225 km lat -16.5 lon 115.6
+[1667.42 s] I11 not found (metric 1.0, SNR 10.1 dB, snapshot 1661.12 s)
+[1669.14 s] I09 not found (metric 1.4, SNR 9.9 dB, snapshot 1663.28 s)
+[1672.46 s] I13 not found (metric 1.4, SNR 10.1 dB, snapshot 1664.10 s)
+[1674.34 s] I14 not found (metric 1.2, SNR 9.7 dB, snapshot 1666.06 s)
+[1677.36 s] I02 not found (metric 1.3, SNR 10.3 dB, snapshot 1667.40 s)
+[1679.34 s] I01 not found (metric 1.5, SNR 9.8 dB, snapshot 1669.12 s)
+---- t 1680.0 s (wall 1680.1 s, x1.00), backlog 0.01 s, ring overflows 0, HackRF drops 0, acq queue 2
+  I10 SYNC C/N0  41.6 PLI  0.98 f    +10.3 Hz ovl sync 1351 VE/P 0.48 VL/P 0.53 FL 0 nav 91 fr SF2 91 SF3 91 TIME
+  I12 SYNC C/N0  48.2 PLI  0.99 f   +652.4 Hz ovl sync 1351 VE/P 0.47 VL/P 0.46 FL 0 nav 91 fr SF2 91 SF3 91 TIME
+  G01 SYNC C/N0  44.2 PLI  0.99 f   -991.2 Hz ovl sync 1357 VE/P 0.54 VL/P 0.45 FL 0 nav 91 fr SF2 91 SF3 91 (null data)
+  G04 SYNC C/N0  38.5 PLI  0.96 f  +1537.9 Hz ovl sync 1356 VE/P 0.44 VL/P 0.61 FL 0 nav 91 fr SF2 91 SF3 91 (null data)
+  G28 SYNC C/N0  41.9 PLI  0.98 f  -2947.3 Hz ovl sync 1357 VE/P 0.56 VL/P 0.44 FL 0 nav 91 fr SF2 91 SF3 91 (null data)
+  C/A G01 NAV      C/N0  44.2 PLI  0.95 f   -998.4 Hz  subframes ok 279 fail 0  EPH  TOW 264541.575
+  C/A G02 NAV      C/N0  43.3 PLI  0.94 f  -1779.4 Hz  subframes ok 279 fail 0  EPH  TOW 264541.572
+  C/A G03 NAV      C/N0  45.0 PLI  0.96 f  +2757.0 Hz  subframes ok 279 fail 0  EPH  TOW 264541.576
+  C/A G04 NAV      C/N0  38.8 PLI  0.84 f  +1529.1 Hz  subframes ok 90 fail 0  EPH  TOW 264541.569
+  C/A G16 NAV      C/N0  42.9 PLI  0.94 f  +3049.0 Hz  subframes ok 279 fail 0  EPH  TOW 264541.575
+  C/A G26 NAV      C/N0  45.7 PLI  0.97 f   +461.4 Hz  subframes ok 279 fail 0  EPH  TOW 264541.579
+  C/A G28 NAV      C/N0  42.6 PLI  0.94 f  -2951.7 Hz  subframes ok 279 fail 0  EPH  TOW 264541.571
+  C/A G31 NAV      C/N0  45.9 PLI  0.97 f  -2209.5 Hz  subframes ok 279 fail 0  EPH  TOW 264541.579
+  PVT (smoothed)[ISB broadcast] t 1679.9 s: 20.1085254 73.9532984 532.7 m | GPS 8 + NavIC 2, ISB -2.6 m, PDOP 2.16, rms 0.94 m | err E -1.1 N +3.5 U +0.3 m | GPS-only err E +0.5 N +2.8 U -5.4 m
+[1682.32 s] I03 not found (metric 1.3, SNR 10.1 dB, snapshot 1672.44 s)
+[1684.44 s] G01 frame: all-zero data (no navigation message broadcast)
+[1684.44 s] G04 frame: all-zero data (no navigation message broadcast)
+[1684.44 s] G28 frame: all-zero data (no navigation message broadcast)
+[1684.50 s] I10 frame: TOI 297 (corr +1.00) SF2 OK SF3 OK msg 51 | WN 1425 TOW 264528 toec 259200 IODEC 0 health 0 PRN-field 10 |r| 42134 km lat +0.0 lon 129.4
+[1684.50 s] I12 frame: TOI 297 (corr +1.00) SF2 OK SF3 OK msg 5 | WN 1425 TOW 264528 toec 264000 IODEC 8 health 0 PRN-field 12 |r| 42225 km lat -16.5 lon 115.6
+[1685.18 s] G32 not found (metric 1.3, SNR 10.3 dB, snapshot 1674.32 s)
+[1688.02 s] I04 not found (metric 1.8, SNR 10.7 dB, snapshot 1677.34 s)
+[1688.90 s] I06 not found (metric 1.5, SNR 10.6 dB, snapshot 1679.32 s)
+[1692.02 s] I05 not found (metric 1.4, SNR 10.4 dB, snapshot 1682.30 s)
+[1693.12 s] I08 not found (metric 1.5, SNR 9.9 dB, snapshot 1685.16 s)
+[1696.04 s] I07 not found (metric 1.6, SNR 10.4 dB, snapshot 1688.00 s)
+[1696.98 s] I11 not found (metric 1.5, SNR 9.8 dB, snapshot 1688.88 s)
+[1699.94 s] I09 not found (metric 1.5, SNR 9.9 dB, snapshot 1692.00 s)
+[1700.90 s] I13 not found (metric 1.2, SNR 9.9 dB, snapshot 1693.10 s)
+[1702.44 s] G01 frame: all-zero data (no navigation message broadcast)
+[1702.44 s] G04 frame: all-zero data (no navigation message broadcast)
+[1702.44 s] G28 frame: all-zero data (no navigation message broadcast)
+[1702.50 s] I10 frame: TOI 298 (corr +1.00) SF2 OK SF3 OK msg 0 | WN 1425 TOW 264546 toec 259200 IODEC 0 health 0 PRN-field 10 |r| 42134 km lat +0.0 lon 129.4
+[1702.50 s] I12 frame: TOI 298 (corr +1.00) SF2 OK SF3 OK msg 5 | WN 1425 TOW 264546 toec 264000 IODEC 8 health 0 PRN-field 12 |r| 42225 km lat -16.4 lon 115.6
+[1704.30 s] I14 not found (metric 1.2, SNR 9.8 dB, snapshot 1696.02 s)
+[1705.46 s] I02 not found (metric 1.5, SNR 10.4 dB, snapshot 1697.34 s)
+[1708.10 s] I01 not found (metric 1.3, SNR 9.8 dB, snapshot 1699.92 s)
+[1708.98 s] I03 not found (metric 1.4, SNR 9.9 dB, snapshot 1702.30 s)
+[1711.26 s] G32 not found (metric 1.6, SNR 10.4 dB, snapshot 1705.16 s)
+[1712.50 s] I04 not found (metric 1.4, SNR 10.5 dB, snapshot 1708.00 s)
+[1716.34 s] I06 not found (metric 1.7, SNR 10.5 dB, snapshot 1708.88 s)
+[1718.32 s] I05 not found (metric 1.6, SNR 10.5 dB, snapshot 1712.00 s)
+[1720.44 s] G01 frame: all-zero data (no navigation message broadcast)
+[1720.44 s] G04 frame: all-zero data (no navigation message broadcast)
+[1720.44 s] G28 frame: all-zero data (no navigation message broadcast)
+[1720.50 s] I10 frame: TOI 299 (corr +1.00) SF2 OK SF3 OK msg 0 | WN 1425 TOW 264564 toec 259200 IODEC 0 health 0 PRN-field 10 |r| 42134 km lat +0.0 lon 129.4
+[1720.50 s] I12 frame: TOI 299 (corr +1.00) SF2 OK SF3 OK msg 51 | WN 1425 TOW 264564 toec 264000 IODEC 8 health 0 PRN-field 12 |r| 42225 km lat -16.4 lon 115.6
+[1721.14 s] I08 not found (metric 1.2, SNR 9.6 dB, snapshot 1713.10 s)
+[1722.48 s] I07 not found (metric 1.2, SNR 10.5 dB, snapshot 1716.02 s)
+[1724.56 s] I11 not found (metric 1.1, SNR 10.4 dB, snapshot 1716.96 s)
+[1726.18 s] I09 not found (metric 1.6, SNR 10.4 dB, snapshot 1719.92 s)
+[1727.96 s] I13 not found (metric 1.4, SNR 10.4 dB, snapshot 1721.12 s)
+[1729.36 s] I14 not found (metric 1.4, SNR 10.1 dB, snapshot 1724.28 s)
+[1731.24 s] I02 not found (metric 1.4, SNR 10.2 dB, snapshot 1725.44 s)
+[1732.90 s] I01 not found (metric 1.2, SNR 10.2 dB, snapshot 1728.08 s)
+[1734.72 s] I03 not found (metric 1.4, SNR 10.1 dB, snapshot 1728.96 s)
+[1736.14 s] G32 not found (metric 1.6, SNR 10.1 dB, snapshot 1731.24 s)
+[1737.56 s] I04 not found (metric 1.4, SNR 10.1 dB, snapshot 1732.48 s)
+[1738.44 s] G01 frame: all-zero data (no navigation message broadcast)
+[1738.44 s] G04 frame: all-zero data (no navigation message broadcast)
+[1738.44 s] G28 frame: all-zero data (no navigation message broadcast)
+[1738.50 s] I10 frame: TOI 300 (corr +1.00) SF2 OK SF3 OK msg 0 | WN 1425 TOW 264582 toec 259200 IODEC 0 health 0 PRN-field 10 |r| 42134 km lat +0.0 lon 129.4
+[1738.50 s] I12 frame: TOI 300 (corr +1.00) SF2 OK SF3 OK msg 5 | WN 1425 TOW 264582 toec 264000 IODEC 8 health 0 PRN-field 12 |r| 42225 km lat -16.4 lon 115.6
+[1739.12 s] I06 not found (metric 1.4, SNR 10.0 dB, snapshot 1736.32 s)
+---- t 1740.0 s (wall 1740.0 s, x1.00), backlog 0.01 s, ring overflows 0, HackRF drops 0, acq queue 0
+  I10 SYNC C/N0  40.5 PLI  0.97 f    +13.4 Hz ovl sync  151 VE/P 0.59 VL/P 0.45 FL 0 nav 95 fr SF2 95 SF3 95 TIME
+  I12 SYNC C/N0  46.6 PLI  0.99 f   +655.1 Hz ovl sync  151 VE/P 0.52 VL/P 0.44 FL 0 nav 95 fr SF2 95 SF3 95 TIME
+  G01 SYNC C/N0  44.0 PLI  0.99 f  -1018.5 Hz ovl sync  157 VE/P 0.54 VL/P 0.43 FL 0 nav 95 fr SF2 95 SF3 95 (null data)
+  G04 SYNC C/N0  37.7 PLI  0.97 f  +1538.2 Hz ovl sync  156 VE/P 0.53 VL/P 0.45 FL 0 nav 95 fr SF2 95 SF3 95 (null data)
+  G28 SYNC C/N0  39.4 PLI  0.97 f  -2949.3 Hz ovl sync  157 VE/P 0.54 VL/P 0.50 FL 0 nav 95 fr SF2 95 SF3 95 (null data)
+  C/A G01 NAV      C/N0  44.1 PLI  0.96 f  -1015.6 Hz  subframes ok 289 fail 0  EPH  TOW 264601.575
+  C/A G02 NAV      C/N0  42.6 PLI  0.94 f  -1784.4 Hz  subframes ok 289 fail 0  EPH  TOW 264601.572
+  C/A G03 NAV      C/N0  44.8 PLI  0.96 f  +2751.8 Hz  subframes ok 289 fail 0  EPH  TOW 264601.576
+  C/A G04 NAV      C/N0  40.0 PLI  0.87 f  +1540.4 Hz  subframes ok 100 fail 0  EPH  TOW 264601.569
+  C/A G16 NAV      C/N0  42.7 PLI  0.94 f  +3034.3 Hz  subframes ok 289 fail 0  EPH  TOW 264601.576
+  C/A G26 NAV      C/N0  44.8 PLI  0.96 f   +418.2 Hz  subframes ok 289 fail 0  EPH  TOW 264601.579
+  C/A G28 NAV      C/N0  40.4 PLI  0.89 f  -2938.9 Hz  subframes ok 289 fail 0  EPH  TOW 264601.571
+  C/A G31 NAV      C/N0  46.3 PLI  0.97 f  -2224.6 Hz  subframes ok 289 fail 0  EPH  TOW 264601.579
+  PVT (smoothed)[ISB broadcast] t 1739.9 s: 20.1085232 73.9532987 533.6 m | GPS 8 + NavIC 2, ISB -2.6 m, PDOP 2.16, rms 0.92 m | err E -1.1 N +3.3 U +1.2 m | GPS-only err E +0.3 N +2.6 U -3.7 m
+[1740.72 s] I05 not found (metric 1.8, SNR 10.9 dB, snapshot 1738.30 s)
+[1744.30 s] I08 not found (metric 1.0, SNR 10.2 dB, snapshot 1741.12 s)
+[1745.76 s] I07 not found (metric 1.4, SNR 9.8 dB, snapshot 1742.46 s)
+[1747.40 s] I11 not found (metric 1.2, SNR 9.6 dB, snapshot 1744.54 s)
+[1750.94 s] I09 not found (metric 1.6, SNR 10.0 dB, snapshot 1746.16 s)
+[1753.16 s] I13 not found (metric 1.3, SNR 9.8 dB, snapshot 1747.94 s)
+[1754.18 s] I14 not found (metric 1.6, SNR 10.3 dB, snapshot 1749.34 s)
+[1756.44 s] C/A G01 ephemeris: week 2449 IODE 221 toe 271776 health 0 sqrtA 5153.725 e 0.00240
+[1756.44 s] G01 frame: all-zero data (no navigation message broadcast)
+[1756.44 s] G04 frame: all-zero data (no navigation message broadcast)
+[1756.44 s] G28 frame: all-zero data (no navigation message broadcast)
+[1756.50 s] I10 frame: TOI 301 (corr +1.00) SF2 OK SF3 OK msg 0 | WN 1425 TOW 264600 toec 259200 IODEC 0 health 0 PRN-field 10 |r| 42134 km lat +0.0 lon 129.4
+[1756.50 s] I12 frame: TOI 301 (corr +1.00) SF2 OK SF3 OK msg 5 | WN 1425 TOW 264600 toec 264000 IODEC 8 health 0 PRN-field 12 |r| 42225 km lat -16.3 lon 115.6
+[1756.58 s] I02 not found (metric 1.4, SNR 10.0 dB, snapshot 1751.22 s)
+[1757.12 s] I01 not found (metric 1.5, SNR 9.8 dB, snapshot 1752.88 s)
+[1759.74 s] I03 not found (metric 1.3, SNR 10.0 dB, snapshot 1754.70 s)
+[1760.12 s] G32 not found (metric 1.1, SNR 9.9 dB, snapshot 1756.12 s)
+[1762.38 s] I04 not found (metric 1.4, SNR 10.1 dB, snapshot 1757.54 s)
+[1762.58 s] I06 not found (metric 1.2, SNR 10.1 dB, snapshot 1759.10 s)
+[1764.20 s] I05 not found (metric 1.0, SNR 9.6 dB, snapshot 1760.70 s)
+[1766.78 s] I08 not found (metric 1.6, SNR 10.0 dB, snapshot 1764.28 s)
+[1768.60 s] I07 not found (metric 1.4, SNR 10.2 dB, snapshot 1765.74 s)
+[1770.02 s] I11 not found (metric 1.2, SNR 9.6 dB, snapshot 1767.38 s)
+[1772.86 s] I09 not found (metric 1.6, SNR 10.0 dB, snapshot 1770.92 s)
+[1774.44 s] G01 frame: all-zero data (no navigation message broadcast)
+[1774.44 s] G04 frame: all-zero data (no navigation message broadcast)
+[1774.44 s] G28 frame: all-zero data (no navigation message broadcast)
+[1774.50 s] I10 frame: TOI 302 (corr +1.00) SF2 OK SF3 OK msg 0 | WN 1425 TOW 264618 toec 259200 IODEC 0 health 0 PRN-field 10 |r| 42134 km lat +0.0 lon 129.4
+[1774.50 s] I12 frame: TOI 302 (corr +1.00) SF2 OK SF3 OK msg 8 | WN 1425 TOW 264618 toec 264000 IODEC 8 health 0 PRN-field 12 |r| 42225 km lat -16.3 lon 115.6
+[1775.62 s] I13 not found (metric 1.4, SNR 10.2 dB, snapshot 1773.14 s)
+[1776.68 s] I14 not found (metric 1.5, SNR 10.3 dB, snapshot 1774.16 s)
+[1779.50 s] I02 not found (metric 1.6, SNR 10.4 dB, snapshot 1776.56 s)
+[1780.22 s] I01 not found (metric 1.4, SNR 10.2 dB, snapshot 1777.10 s)
+[1783.50 s] I03 not found (metric 1.2, SNR 10.5 dB, snapshot 1779.72 s)
+[1784.32 s] G32 not found (metric 1.5, SNR 10.3 dB, snapshot 1780.10 s)
+[1787.10 s] I04 not found (metric 1.4, SNR 10.8 dB, snapshot 1782.36 s)
+[1787.52 s] I06 not found (metric 1.3, SNR 10.0 dB, snapshot 1782.56 s)
+[1789.94 s] I05 not found (metric 1.1, SNR 10.0 dB, snapshot 1784.18 s)
+[1790.38 s] I08 not found (metric 1.3, SNR 9.9 dB, snapshot 1786.76 s)
+[1792.44 s] G01 frame: all-zero data (no navigation message broadcast)
+[1792.44 s] G04 frame: all-zero data (no navigation message broadcast)
+[1792.44 s] G28 frame: all-zero data (no navigation message broadcast)
+[1792.50 s] I10 frame: TOI 303 (corr +1.00) SF2 OK SF3 OK msg 0 | WN 1425 TOW 264636 toec 259200 IODEC 0 health 0 PRN-field 10 |r| 42134 km lat +0.0 lon 129.4
+[1792.50 s] I12 frame: TOI 303 (corr +1.00) SF2 OK SF3 OK msg 10 | WN 1425 TOW 264636 toec 264000 IODEC 8 health 0 PRN-field 12 |r| 42225 km lat -16.3 lon 115.6
+[1792.88 s] I07 not found (metric 1.3, SNR 10.0 dB, snapshot 1788.58 s)
+[1793.34 s] I11 not found (metric 1.6, SNR 10.2 dB, snapshot 1790.00 s)
+[1794.82 s] I09 not found (metric 1.4, SNR 10.1 dB, snapshot 1792.84 s)
+[1797.82 s] I13 not found (metric 1.4, SNR 10.0 dB, snapshot 1795.60 s)
+[1798.92 s] I14 not found (metric 1.3, SNR 10.2 dB, snapshot 1796.66 s)
+---- t 1800.0 s (wall 1800.0 s, x1.00), backlog 0.01 s, ring overflows 0, HackRF drops 0, acq queue 0
+  I10 SYNC C/N0  42.1 PLI  0.98 f    +11.5 Hz ovl sync  751 VE/P 0.53 VL/P 0.48 FL 0 nav 98 fr SF2 98 SF3 98 TIME
+  I12 SYNC C/N0  46.3 PLI  0.99 f   +657.0 Hz ovl sync  751 VE/P 0.51 VL/P 0.52 FL 0 nav 98 fr SF2 98 SF3 98 TIME
+  G01 SYNC C/N0  45.1 PLI  0.99 f  -1048.3 Hz ovl sync  757 VE/P 0.55 VL/P 0.48 FL 0 nav 98 fr SF2 98 SF3 98 (null data)
+  G04 SYNC C/N0  40.6 PLI  0.97 f  +1546.1 Hz ovl sync  756 VE/P 0.51 VL/P 0.41 FL 0 nav 98 fr SF2 98 SF3 98 (null data)
+  G28 SYNC C/N0  39.5 PLI  0.98 f  -2948.3 Hz ovl sync  757 VE/P 0.49 VL/P 0.52 FL 0 nav 98 fr SF2 98 SF3 98 (null data)
+  C/A G01 NAV      C/N0  45.1 PLI  0.97 f  -1046.5 Hz  subframes ok 299 fail 0  EPH  TOW 264661.575
+  C/A G02 NAV      C/N0  42.2 PLI  0.93 f  -1799.5 Hz  subframes ok 299 fail 0  EPH  TOW 264661.572
+  C/A G03 NAV      C/N0  44.7 PLI  0.97 f  +2741.3 Hz  subframes ok 299 fail 0  EPH  TOW 264661.576
+  C/A G04 NAV      C/N0  39.7 PLI  0.89 f  +1540.1 Hz  subframes ok 110 fail 0  EPH  TOW 264661.569
+  C/A G16 NAV      C/N0  44.9 PLI  0.96 f  +3022.4 Hz  subframes ok 299 fail 0  EPH  TOW 264661.576
+  C/A G26 NAV      C/N0  44.7 PLI  0.96 f   +377.2 Hz  subframes ok 299 fail 0  EPH  TOW 264661.579
+  C/A G28 NAV      C/N0  40.7 PLI  0.91 f  -2940.1 Hz  subframes ok 299 fail 0  EPH  TOW 264661.571
+  C/A G31 NAV      C/N0  46.7 PLI  0.97 f  -2243.4 Hz  subframes ok 299 fail 0  EPH  TOW 264661.579
+  PVT (smoothed)[ISB broadcast] t 1799.9 s: 20.1085240 73.9533019 533.9 m | GPS 8 + NavIC 2, ISB -2.6 m, PDOP 2.16, rms 0.89 m | err E -0.7 N +3.4 U +1.5 m | GPS-only err E +1.0 N +2.6 U -4.6 m
+done: 1800.0 s of signal in 1801.2 s wall, 16262123 channel-epochs

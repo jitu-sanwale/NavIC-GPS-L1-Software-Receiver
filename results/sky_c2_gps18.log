@@ -1,0 +1,7 @@
+acq gps PRN18: metric 24.4 snr 20.3 dB dopp +1160 code start sample 48020
+  t=  5.0s f=+1224.02 Hz |P|=  201579 ang=+171.9 [34s]
+  t= 10.0s f=+1226.95 Hz |P|=  189038 ang=  +3.9 [73s]
+  t= 15.0s f=+1224.98 Hz |P|=  189439 ang=  -4.4 [112s]
+  t= 20.0s f=+1227.03 Hz |P|=  179321 ang=-176.8 [151s]
+false-lock corrections: []
+saved results/sky_c2_gps18.npz: 2499 epochs in 180s
