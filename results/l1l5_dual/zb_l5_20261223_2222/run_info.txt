@@ -1,0 +1,2 @@
+start 2026-12-23T22:22:14+05:30 dur 31066s; zero-baseline L5: A=r10 78d0, B=r7 f77c, L5 lna 40, vga A 38 B 34, splitter, LNA powered, antenna power off
+exit A 0 B 0 at 2026-12-24T07:00:05+05:30

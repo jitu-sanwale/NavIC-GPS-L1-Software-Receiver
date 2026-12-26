@@ -1,0 +1,4 @@
+start_utc,2026-12-19T16:07:23Z
+start_type,cold
+restart_from,
+options,--file recordings/live_L5_20261207_234412_Fs16MHz_IF0.bin --fs 16e6 --mode both --lo-offset 4.81 --thr 8 --log results/l1l5_scalar_20261207_234412 

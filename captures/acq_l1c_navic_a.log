@@ -1,0 +1,25 @@
+== GPS L1C pilot (BOC(1,1) narrowband replica, 10 ms coherent x 3) ==
+  gps_l1cp PRN 5 metric  1.20 snr   7.4 dB dopp   -2900 code  4760.02 chips
+  gps_l1cd PRN 5 metric  1.36 snr   7.4 dB dopp   -3300 code  6483.65 chips
+  gps_l1cp PRN10 metric  1.12 snr   7.2 dB dopp   +1925 code    89.90 chips
+  gps_l1cd PRN10 metric  1.22 snr   7.3 dB dopp   +2125 code  4298.65 chips
+  gps_l1cp PRN15 metric  1.22 snr   7.4 dB dopp    +425 code  1160.98 chips
+  gps_l1cd PRN15 metric  1.05 snr   6.8 dB dopp    +250 code   413.16 chips
+* gps_l1cp PRN18 metric 34.90 snr  21.9 dB dopp   +1200 code   814.18 chips
+* gps_l1cd PRN18 metric 21.65 snr  20.1 dB dopp   +1200 code   814.18 chips
+* gps_l1cp PRN20 metric  8.08 snr  16.3 dB dopp   -1675 code  1139.62 chips
+* gps_l1cd PRN20 metric  6.80 snr  15.0 dB dopp   -1675 code  1139.62 chips
+* gps_l1cp PRN23 metric 28.54 snr  20.8 dB dopp    +925 code  8149.60 chips
+* gps_l1cd PRN23 metric 18.14 snr  18.9 dB dopp    +925 code  8149.60 chips
+  gps_l1cp PRN25 metric  1.19 snr   7.7 dB dopp   -2575 code  9389.48 chips
+  gps_l1cd PRN25 metric  1.24 snr   7.4 dB dopp   -2900 code  1629.51 chips
+  gps_l1cp PRN29 metric  1.00 snr   6.7 dB dopp    +100 code  4936.10 chips
+  gps_l1cd PRN29 metric  1.29 snr   7.5 dB dopp     +50 code  4499.15 chips
+== NavIC L1 pilot, PRN 1-64, Doppler +-3 kHz ==
+* navic_l1p PRN10 metric  8.43 snr  17.0 dB dopp     -40 code  7082.10  [35s]
+* navic_l1p PRN12 metric 17.58 snr  20.4 dB dopp    -480 code  3525.77  [42s]
+  navic_l1p PRN16 metric  1.41 snr   8.8 dB dopp     +40 code  8540.64  [56s]
+  navic_l1p PRN29 metric  1.90 snr  10.1 dB dopp   +1800 code  7154.73  [97s]
+  navic_l1p PRN32 metric  1.46 snr   9.5 dB dopp    -240 code  3408.12  [107s]
+  navic_l1p PRN48 metric  1.52 snr   9.0 dB dopp   -1640 code  4095.20  [158s]
+  navic_l1p PRN64 metric  1.29 snr   9.2 dB dopp   -2720 code  1058.04  [210s]

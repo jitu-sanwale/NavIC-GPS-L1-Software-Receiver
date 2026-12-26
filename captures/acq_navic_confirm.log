@@ -1,0 +1,8 @@
+t=0.2s navic_l1p PRN10 metric 13.26 snr  18.4 dB dopp    -20 code  7082.10
+t=0.2s navic_l1d PRN10 metric  9.37 snr  16.4 dB dopp    -20 code  7082.10
+t=0.2s navic_l1p PRN12 metric 27.44 snr  20.5 dB dopp   -490 code  3525.77
+t=0.2s navic_l1d PRN12 metric 27.40 snr  20.8 dB dopp   -560 code  3525.90
+t=1.2s navic_l1p PRN10 metric  9.83 snr  16.4 dB dopp    +40 code  7082.10
+t=1.2s navic_l1d PRN10 metric 17.86 snr  18.7 dB dopp    -20 code  7082.10
+t=1.2s navic_l1p PRN12 metric 28.94 snr  20.9 dB dopp   -530 code  3526.15
+t=1.2s navic_l1d PRN12 metric 37.47 snr  22.8 dB dopp   -560 code  3526.15

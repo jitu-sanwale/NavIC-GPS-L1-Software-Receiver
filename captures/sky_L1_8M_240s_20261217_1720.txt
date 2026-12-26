@@ -1,0 +1,11 @@
+NavIC L1 / GPS L1 sky recording
+file:        sky_L1_8M_240s_20261217_1720.cs8
+format:      complex int8 (I,Q interleaved), 8.000 Msps, centre 1575.420 MHz (IF 0)
+front end:   HackRF One r7, 7-MHz baseband filter, RF amp on, LNA 32 dB, VGA 30 dB, antenna power off
+antenna:     rooftop multi-band active antenna, 25 m HLF-400, bias-T + inline LNA (as in the paper)
+reference:   20.108493703 N, 73.953308936 E, 532.373 m (ITRF2020, epoch 2026.930, CSRS-PPP)
+start (host clock): 2026-12-17T17:20:57+05:30
+end   (host clock): 2026-12-17T17:24:57+05:30
+duration:    240 s, size 3840000000 bytes, 2-s windows below full rate: 0
+sha256:      7eb56c2e114191a9a40c3c6c3de18c78ba0e5bae32f6f9ac2ef3e5ad5717a021
+replay:      l1_rx --file sky_L1_8M_240s_20261217_1720.cs8 --fs 8e6

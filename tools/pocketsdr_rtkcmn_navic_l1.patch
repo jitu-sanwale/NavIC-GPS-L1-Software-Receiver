@@ -1,0 +1,12 @@
+diff --git a/lib/RTKLIB/src/rtkcmn.c b/lib/RTKLIB/src/rtkcmn.c
+index 11c9d8a..5067e96 100644
+--- a/lib/RTKLIB/src/rtkcmn.c
++++ b/lib/RTKLIB/src/rtkcmn.c
+@@ -685,6 +685,7 @@ static int code2freq_IRN(uint8_t code, double *freq)
+     switch (obs[0]) {
+         case '5': *freq=FREQ5; return 0; /* L5 */
+         case '9': *freq=FREQ9; return 1; /* S */
++        case '1': *freq=FREQ1; return 2; /* L1 SPS (local diagnostic patch: emit NavIC L1 obs) */
+     }
+     return -1;
+ }

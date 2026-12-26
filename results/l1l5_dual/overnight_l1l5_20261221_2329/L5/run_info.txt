@@ -1,0 +1,4 @@
+start_utc,2026-12-21T17:59:53Z
+start_type,cold
+restart_from,
+options,--fs 16e6 --log results/overnight_l1l5_20261221_2329/L5 --no-display --hackrf --serial 000000000000000078d063dc2b0d4c67 --dur 21600 --lna 40 --vga 38 --if 0 --mode both --thr 8 

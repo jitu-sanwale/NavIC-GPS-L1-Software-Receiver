@@ -25,10 +25,11 @@ CASES = [  # run, file A, file ref, t0, t1, label
 ]
 
 
-def load(p, t0, t1):
+def load(p, t0, t1, combined=False):
     d = {}
     for x in csv.DictReader(open(p)):
         t = float(x["t_s"])
+        if combined and x.get("n_navic", "1") == "0": continue   # GPS-only start-up rows of the combined file
         if t0 <= t <= t1 and abs(t - round(t)) < 0.05:          # 1 Hz
             d[int(round(t))] = (float(x["err_e_m"]), float(x["err_n_m"]), float(x["err_u_m"]))
     return d
@@ -49,7 +50,7 @@ def rmsv(e): return np.sqrt(np.mean(e[..., 2] ** 2, axis=-1))
 
 
 for run, fa, fr, t0, t1, lab in CASES:
-    a, b = load(R / run / fa, t0, t1), load(R / run / fr, t0, t1)
+    a, b = load(R / run / fa, t0, t1, combined=True), load(R / run / fr, t0, t1)
     ts = sorted(set(a) & set(b)); A = np.array([a[t] for t in ts]); B = np.array([b[t] for t in ts]); n = len(ts)
     dH, dV = rmsh(A) - rmsh(B), rmsv(A) - rmsv(B)
     q = (A[:, 0] ** 2 + A[:, 1] ** 2) - (B[:, 0] ** 2 + B[:, 1] ** 2)

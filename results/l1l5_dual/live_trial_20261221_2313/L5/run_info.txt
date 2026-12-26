@@ -1,0 +1,4 @@
+start_utc,2026-12-21T17:43:44Z
+start_type,cold
+restart_from,
+options,--fs 16e6 --log results/live_trial_20261221_2313/L5 --no-display --hackrf --serial 000000000000000078d063dc2b0d4c67 --dur 600 --lna 40 --vga 38 --if 0 --mode both --thr 8 

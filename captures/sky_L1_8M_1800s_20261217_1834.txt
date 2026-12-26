@@ -1,0 +1,14 @@
+NavIC L1 / GPS L1 sky recording
+file:        sky_L1_8M_1800s_20261217_1834.cs8
+format:      complex int8 (I,Q interleaved), 8.000 Msps, centre 1575.420 MHz (IF 0)
+front end:   HackRF One r7, 7-MHz baseband filter, RF amp on, LNA 32 dB, VGA 30 dB, antenna power off
+antenna:     rooftop multi-band active antenna, 25 m HLF-400, bias-T + inline LNA (as in the paper)
+reference:   20.108493703 N, 73.953308936 E, 532.373 m (ITRF2020, epoch 2026.930, CSRS-PPP)
+start (host clock): 2026-12-17T18:34:04+05:30
+duration:    1800 s of samples (28,800,000,000 bytes) over 1801.8 s of wall time
+written:     straight to the SD card through a 3-GB RAM buffer (tools/record_sd_buffered.sh); buffer peak 196 MiB, never full
+DISCONTINUITIES: two USB-side sample losses (hackrf_transfer readings 334 and 1635 of the .transfer.log:
+             12.1 MiB in 2.000 s and 23.3 MiB in 2.000 s instead of ~32 MiB): about 1.3 s of signal missing
+             near 331 s and about 0.55 s near 1641 s of file time; samples are continuous between them.
+             l1_rx flags both ("channels jumped at once: input discontinuity" at 331.4 s and 1641.1 s).
+replay:      l1_rx --file sky_L1_8M_1800s_20261217_1834.cs8 --fs 8e6 (expect jumps of all channels near 331 s and 1641 s)

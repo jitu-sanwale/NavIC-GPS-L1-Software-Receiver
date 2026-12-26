@@ -1,0 +1,5 @@
+start 2026-12-24T23:59:19+05:30 dur 86400s; side-peak monitor; LNA powered; splitter; antenna power off both; L1=r7 f77c, L5=r10 78d0, L5 VGA 38
+satellite check at 1800 s: NavIC PRN 10 and 12 tracked on L1 and L5
+exit 0 at 2026-12-25T13:12:55+05:30
+both HackRFs stopped delivering samples at stream 47110 s (13:04:29 25 Dec); L5 exited on no-sample timeout, L1 stopped by SIGINT at 13:12; continued by an 11-h run
+cause (user, 25 Dec): electrical/connection fault in the RF/power setup, fixed before the 11-h run

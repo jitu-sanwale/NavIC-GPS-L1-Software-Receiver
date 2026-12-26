@@ -1,0 +1,4 @@
+start 2026-12-25T13:13:37+05:30 dur 39600s; side-peak monitor; LNA powered; splitter; antenna power off both; L1=r7 f77c, L5=r10 78d0, L5 VGA 38
+satellite check at 1800 s: NavIC PRN 10 and 12 tracked on L1 and L5
+exit 0 at 2026-12-25T14:41:39+05:30
+L5 HackRF 78d0 USB disconnect/re-enumerate at ~14:36:15 (dmesg usb 3-2), l5_rx stopped on no-sample timeout at stream 4955 s; L1 stopped by SIGINT 14:41:39; paired L1+L5 valid 13:13-14:36

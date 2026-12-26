@@ -1,0 +1,76 @@
+call hackrf_set_sample_rate(8000000 Hz/8.000 MHz)
+call hackrf_set_baseband_filter_bandwidth(7000000 Hz/7.000 MHz)
+call hackrf_set_hw_sync_mode(0)
+call hackrf_set_freq(1575420000 Hz/1575.420 MHz)
+call hackrf_set_amp_enable(1)
+samples_to_xfer 480000000/480Mio
+Stop with Ctrl-C
+15.7 MiB / 1.000 sec = 15.7 MiB/second, average power -11.3 dBfs
+16.3 MiB / 1.000 sec = 16.3 MiB/second, average power -11.4 dBfs
+15.7 MiB / 1.000 sec = 15.7 MiB/second, average power -11.4 dBfs
+16.3 MiB / 1.000 sec = 16.3 MiB/second, average power -11.4 dBfs
+16.0 MiB / 1.000 sec = 16.0 MiB/second, average power -11.4 dBfs
+16.0 MiB / 1.000 sec = 16.0 MiB/second, average power -11.5 dBfs
+16.0 MiB / 1.000 sec = 16.0 MiB/second, average power -11.5 dBfs
+16.0 MiB / 1.000 sec = 16.0 MiB/second, average power -11.5 dBfs
+16.0 MiB / 1.000 sec = 16.0 MiB/second, average power -11.5 dBfs
+16.0 MiB / 1.000 sec = 16.0 MiB/second, average power -11.5 dBfs
+16.0 MiB / 1.000 sec = 16.0 MiB/second, average power -11.5 dBfs
+16.0 MiB / 1.000 sec = 16.0 MiB/second, average power -11.5 dBfs
+16.0 MiB / 1.000 sec = 16.0 MiB/second, average power -11.5 dBfs
+16.0 MiB / 1.000 sec = 16.0 MiB/second, average power -11.5 dBfs
+16.0 MiB / 1.000 sec = 16.0 MiB/second, average power -11.5 dBfs
+16.0 MiB / 1.000 sec = 16.0 MiB/second, average power -11.5 dBfs
+16.0 MiB / 1.000 sec = 16.0 MiB/second, average power -11.5 dBfs
+16.0 MiB / 1.000 sec = 16.0 MiB/second, average power -11.5 dBfs
+16.0 MiB / 1.000 sec = 16.0 MiB/second, average power -11.5 dBfs
+14.2 MiB / 1.000 sec = 14.2 MiB/second, average power -11.5 dBfs
+10.5 MiB / 1.000 sec = 10.5 MiB/second, average power -11.5 dBfs
+16.0 MiB / 1.000 sec = 16.0 MiB/second, average power -11.5 dBfs
+16.0 MiB / 1.000 sec = 16.0 MiB/second, average power -11.5 dBfs
+16.0 MiB / 1.000 sec = 16.0 MiB/second, average power -11.6 dBfs
+16.0 MiB / 1.000 sec = 16.0 MiB/second, average power -11.6 dBfs
+16.3 MiB / 1.000 sec = 16.3 MiB/second, average power -11.6 dBfs
+16.0 MiB / 1.000 sec = 16.0 MiB/second, average power -11.6 dBfs
+16.0 MiB / 1.000 sec = 16.0 MiB/second, average power -11.6 dBfs
+16.0 MiB / 1.000 sec = 16.0 MiB/second, average power -11.6 dBfs
+16.0 MiB / 1.000 sec = 16.0 MiB/second, average power -11.6 dBfs
+16.0 MiB / 1.000 sec = 16.0 MiB/second, average power -11.5 dBfs
+16.0 MiB / 1.000 sec = 16.0 MiB/second, average power -11.3 dBfs
+16.0 MiB / 1.000 sec = 16.0 MiB/second, average power -11.2 dBfs
+16.0 MiB / 1.000 sec = 16.0 MiB/second, average power -11.2 dBfs
+16.0 MiB / 1.000 sec = 16.0 MiB/second, average power -11.3 dBfs
+16.0 MiB / 1.000 sec = 16.0 MiB/second, average power -11.2 dBfs
+16.0 MiB / 1.000 sec = 16.0 MiB/second, average power -11.2 dBfs
+16.0 MiB / 1.000 sec = 16.0 MiB/second, average power -11.2 dBfs
+16.0 MiB / 1.000 sec = 16.0 MiB/second, average power -11.5 dBfs
+16.0 MiB / 1.000 sec = 16.0 MiB/second, average power -11.6 dBfs
+16.0 MiB / 1.000 sec = 16.0 MiB/second, average power -11.6 dBfs
+16.0 MiB / 1.000 sec = 16.0 MiB/second, average power -11.6 dBfs
+16.0 MiB / 1.000 sec = 16.0 MiB/second, average power -11.6 dBfs
+16.0 MiB / 1.000 sec = 16.0 MiB/second, average power -11.6 dBfs
+16.0 MiB / 1.000 sec = 16.0 MiB/second, average power -11.6 dBfs
+16.0 MiB / 1.000 sec = 16.0 MiB/second, average power -11.6 dBfs
+16.0 MiB / 1.000 sec = 16.0 MiB/second, average power -11.6 dBfs
+16.0 MiB / 1.000 sec = 16.0 MiB/second, average power -11.6 dBfs
+16.0 MiB / 1.000 sec = 16.0 MiB/second, average power -11.6 dBfs
+16.0 MiB / 1.000 sec = 16.0 MiB/second, average power -11.6 dBfs
+16.0 MiB / 1.000 sec = 16.0 MiB/second, average power -11.6 dBfs
+16.0 MiB / 1.000 sec = 16.0 MiB/second, average power -11.6 dBfs
+16.0 MiB / 1.000 sec = 16.0 MiB/second, average power -11.6 dBfs
+ 8.9 MiB / 1.000 sec =  8.9 MiB/second, average power -11.6 dBfs
+16.0 MiB / 1.000 sec = 16.0 MiB/second, average power -11.6 dBfs
+16.0 MiB / 1.000 sec = 16.0 MiB/second, average power -11.6 dBfs
+16.0 MiB / 1.000 sec = 16.0 MiB/second, average power -11.6 dBfs
+16.0 MiB / 1.000 sec = 16.0 MiB/second, average power -11.6 dBfs
+16.0 MiB / 1.000 sec = 16.0 MiB/second, average power -11.7 dBfs
+16.0 MiB / 1.000 sec = 16.0 MiB/second, average power -11.7 dBfs
+14.9 MiB / 0.924 sec = 16.2 MiB/second, average power -11.7 dBfs
+
+Exiting...
+Total time: 60.92443 s
+hackrf_stop_rx() done
+hackrf_close() done
+hackrf_exit() done
+fclose() done
+exit
