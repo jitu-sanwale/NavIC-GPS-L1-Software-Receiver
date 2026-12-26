@@ -1,0 +1,3 @@
+# Pocket SDR v0.23 (github.com/tomojitakasu/PocketSDR, commit b7e4013), run on the Raspberry Pi 5 from the repository root.
+# With tools/pocketsdr_rtkcmn_navic_l1.patch and max_acq = 10; sample-loss recovery and range comparison over the whole recording. First 240 s ran alongside another replay.
+pocket_trk -opt tools/pocket_trk_navic_l1.conf -fmt CS8 -f 8 -fo 1575.42 -sig L1CA -prn 1-32 -sig I1SD -prn 1-14 -sig I1SP -prn 1-14 -ti 0 -log $O/trk.log captures/sky_L1_8M_1800s_20261217_1834.cs8
