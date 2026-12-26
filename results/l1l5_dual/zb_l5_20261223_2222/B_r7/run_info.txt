@@ -1,0 +1,4 @@
+start_utc,2026-12-23T16:52:19Z
+start_type,cold
+restart_from,
+options,--fs 16e6 --no-display --hackrf --lna 40 --if 0 --mode both --thr 8 --vga 34 --serial 0000000000000000f77c60dc263868c3 --log results/zb_l5_20261223_2222/B_r7 --dur 31066 
