@@ -5,7 +5,7 @@
 
 Same style as make_figures.py (Okabe-Ito colours, Computer Modern, 7-8 pt). Drawn 6.0 in wide for the
 supplement (A4, 15-mm margins) and included at 0.85 textwidth, i.e. printed 1:1.
-Numbers (n_eff, standard error) are computed exactly as in analysis/l1l5_uncertainty.py.
+Numbers (n_eff, standard error) are computed exactly as in l1l5_uncertainty.py.
 """
 from pathlib import Path
 import numpy as np
@@ -13,7 +13,7 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
-R = Path.home() / "Desktop" / "NavIC L1-L5 Receiver" / "results"
+R = Path(__file__).resolve().parents[1] / "results" / "l1l5"   # l1l5_paired.csv of the dual L1+L5 receiver runs
 RUNS = [("21/22 Dec, 5.96 h", R / "overnight_l1l5_20261221_2329", "#E69F00"),
         ("23 Dec, 1.93 h", R / "matched_l1l5_20261223_2012", "#009E73"),
         ("24 Dec, 1.75 h", R / "matched_l1l5_20261224_1917", "#CC79A7"),

@@ -14,7 +14,7 @@ import csv, sys
 from pathlib import Path
 import numpy as np
 
-R = Path.home() / "Desktop" / "NavIC L1" / "results"
+R = Path(__file__).resolve().parents[1] / "results"          # repository results/
 rng = np.random.default_rng(7)
 CASES = [  # run, file A, file ref, t0, t1, label
     ("live_long_20261216_0040", "pvt.csv", "pvt_gps.csv", 0, 1e9, "4.3 h raw, NavIC+GPS"),

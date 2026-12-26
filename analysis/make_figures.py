@@ -128,8 +128,10 @@ Fp, Fd = np.fft.fft(pc), np.fft.fft(dc)
 acf = np.fft.ifft(Fp * np.conj(Fp)).real / pc.size
 xcf = np.fft.ifft(Fp * np.conj(Fd)).real / pc.size
 lag = np.arange(pc.size); lag = np.where(lag > pc.size // 2, lag - pc.size, lag); o = np.argsort(lag)
-cache = OUT / "acf_I12_measured.npz"
+cache = DUMP / "acf_I12_measured.npz"           # measured curve, computed once from the raw capture
 if not cache.exists():
+    if not REC.exists():
+        sys.exit(f"{cache} is missing and the raw capture {REC} is not available to recompute it")
     fs = 8e6
     d = np.fromfile(DUMP / "dump_I12.bin", dtype=DT)
     raw = np.memmap(REC, dtype=np.int8, mode="r")
